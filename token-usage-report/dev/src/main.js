@@ -21,6 +21,7 @@ import * as stars from './scene/stars.js';
 import * as galaxy from './scene/galaxy.js';
 import * as cosmos from './scene/cosmos.js';
 import * as signalsLayer from './scene/signals.js';
+import * as visitorsLayer from './scene/visitors.js';
 import * as reach from './scene/reach.js';
 
 import * as director from './story/director.js';
@@ -46,15 +47,19 @@ import * as rankClient from './rank/client.js';
 import * as rankPayload from './rank/payload.js';
 import * as video from './export/video.js';
 
+import * as missionStore from './missions/store.js';
+import * as visitors from './missions/visitors.js';
+import * as missions from './missions/missions.js';
+
 // 등록 순서. 그리는 순서는 renderOrder 와 카메라 거리로 정해진다(engine/layers.js): 배경은 맨 뒤, 도달(줄과 고리)은 맨 앞.
-const SCENE = { backdrop, desk, home, street, city, region, earth, moon, solar, stars, galaxy, cosmos, signals: signalsLayer, reach };
+const SCENE = { backdrop, desk, home, street, city, region, earth, moon, solar, stars, galaxy, cosmos, signals: signalsLayer, visitors: visitorsLayer, reach };
 // init 순서: 랭킹 클라이언트 → 디렉터 → 뼈대(app.ui 구현) → 자막 → 나머지 UI → 패널들.
 // 뼈대보다 먼저 초기화되는 모듈이 app.ui.registerPanel 을 불러도 된다(뼈대가 뜰 때 등록된다). toast · announce · openPanel 은 뼈대가 뜬 뒤에만 동작한다.
 const MODULES = {
-  'rank/client': rankClient, 'rank/payload': rankPayload, 'passport/stamps': stamps, 'passport/badges': badges, 'export/video': video,
+  'missions/store': missionStore, 'rank/client': rankClient, 'rank/payload': rankPayload, 'passport/stamps': stamps, 'passport/badges': badges, 'export/video': video,
   'story/director': director, 'story/timeline': timeline, 'story/countup': countup, 'ui/shell': shell, 'story/captions': captions,
   'ui/rail': rail, 'ui/explore': explore, 'ui/settings': settings, 'ui/export': exportPanel, 'ui/share': share,
-  'web/page': webPage, 'web/signals': webSignals,
+  'web/page': webPage, 'web/signals': webSignals, 'missions/visitors': visitors, 'missions/missions': missions,
   'ui/panels/data': dataPanel, 'ui/panels/passport': passportPanel, 'ui/panels/rank': rankPanel,
 };
 
