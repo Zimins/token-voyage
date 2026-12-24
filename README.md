@@ -9,6 +9,7 @@ How far do your AI tokens reach? Token Voyage adds up the tokens that AI coding 
 - Try it with made-up data: https://2026tokenworld.lightsoft.dev/demo/
 - Send your own voyage to somebody as a web link, also by email
 - See the voyages other people shared: https://2026tokenworld.lightsoft.dev/signals
+- Somebody lives out there. If you just pass through, you will not see them. Drift back and forth
 
 ## Install
 
@@ -39,7 +40,7 @@ Good places to start reading: [`dev/SPEC.md`](token-usage-report/dev/SPEC.md) fo
 
 ## Contributing
 
-Pull requests are welcome: a new agent, a better translation, a landmark you miss in the universe. See [CONTRIBUTING.md](CONTRIBUTING.md).
+Pull requests are welcome: a new agent, a better translation, a landmark you miss in the universe. Everyone whose pull request is merged can have a star with their name in the report. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Licence
 

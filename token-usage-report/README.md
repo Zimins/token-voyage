@@ -12,6 +12,7 @@ Each token becomes one character, 1 cm wide. Printed in one line, your tokens le
 - **Share link:** one button makes a web link to your voyage, and you can send it by email. Whoever opens it does not need to install anything. You can also save a summary card as an image and an MP4 video.
 - **Signals from others:** the voyages of people who chose to be shown, without names. https://2026tokenworld.lightsoft.dev/signals
 - **Rank:** an anonymous ranking, only for people who choose to take part.
+- **Secret missions:** seven visitors are hiding in space. What you find is written down at the end of the passport and stays in your browser.
 - **14 languages:** Korean, English, Japanese, Chinese (simplified and traditional), Spanish, French, German, Portuguese, Russian, Vietnamese, Indonesian, Hindi and Arabic.
 
 Source code: https://github.com/Zimins/token-voyage

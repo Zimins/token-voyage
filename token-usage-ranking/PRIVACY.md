@@ -1,6 +1,6 @@
 # 개인정보 안내 / Privacy
 
-버전 10 · 2026-12-24 / Version 10 · 2026-12-24<br>
+버전 11 · 2026-12-24 / Version 11 · 2026-12-24<br>
 운영자 / Operator: **Lightsoft** (https://lightsoft.dev), contact@lightsoft.dev<br>
 서비스 주소 / Service address: https://2026tokenworld.lightsoft.dev
 
@@ -82,6 +82,12 @@ IP 주소와 브라우저 정보도 함께 도착합니다(아래 "IP 주소" �
   있습니다. 누구의 숫자인지는 나오지 않습니다.
 - 계정이 없어서 누구나 참여할 수 있습니다. 그러니 통계는 공개된 것이나 마찬가지입니다.
 - 운영자는 저장된 줄을 볼 수 있지만, 거기에는 누구인지 알려 주는 내용이 없습니다.
+
+### 브라우저에만 남는 것
+
+리포트와 웹페이지는 고른 언어와 설정, 비밀 임무에서 찾은 것을 브라우저의 저장 공간에 적어 둡니다. 비밀 임무에 GitHub 이름을
+적었다면 그 이름도 여기에 있습니다. 이 기록은 이 서비스로 보내지 않습니다. 랭킹 ID와 공유용 키도 같은 곳에 있고, 버튼을 눌러
+제출하거나 링크를 만들고 바꾸고 지울 때만 서버로 갑니다.
 
 ### 지우기
 
@@ -177,6 +183,13 @@ When you create a link in the report, the following becomes **public** on a web 
   out another participant's rounded number in this way. It is not shown whose number it is.
 - There are no accounts, so anyone can take part. Treat the statistics as public.
 - The operator can see the stored rows, but nothing in them says who you are.
+
+### What stays in the browser
+
+The report and the web pages keep the language and settings you chose and what you found in the secret missions in the
+storage of your browser. If you typed your GitHub name for the secret missions, it is there too. None of this is sent to
+this service. The ID of the ranking and the key for sharing are kept in the same place, and go to the server only when you press a button to
+submit, or to make, change or delete a link.
 
 ### Deleting
 

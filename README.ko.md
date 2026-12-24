@@ -9,6 +9,7 @@
 - 지어낸 데이터로 먼저 보기: https://2026tokenworld.lightsoft.dev/demo/
 - 내 여행을 웹 링크나 이메일로 다른 사람에게 보내기
 - 다른 사람들이 공개한 여행 보기: https://2026tokenworld.lightsoft.dev/signals
+- 우주 어딘가에 누가 숨어 있습니다. 그냥 지나가면 보이지 않으니 왔다 갔다 해 보세요
 
 ## 설치
 
@@ -37,7 +38,7 @@ curl -fsSL https://2026tokenworld.lightsoft.dev/token-usage-report.zip -o /tmp/t
 
 ## 함께 만들기
 
-PR을 환영합니다. 새 에이전트 지원, 더 자연스러운 번역, 우주에 빠진 이정표 모두 좋습니다. [CONTRIBUTING.md](CONTRIBUTING.md)를 보세요.
+PR을 환영합니다. 새 에이전트 지원, 더 자연스러운 번역, 우주에 빠진 이정표 모두 좋습니다. PR이 병합된 사람은 리포트의 우주에 자기 이름이 붙은 별을 가질 수 있습니다. [CONTRIBUTING.md](CONTRIBUTING.md)를 보세요.
 
 ## 라이선스
 
