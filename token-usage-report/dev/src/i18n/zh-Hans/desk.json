@@ -1,0 +1,11 @@
+{
+  "desk.computer": "你的电脑",
+  "desk.computerFact": "线从这里开始：你用掉的每个 Token 都印成{length}长的文字。",
+  "desk.keys": "键盘",
+  "desk.keysFact": "一个 Token 大约是{characters}个字符。用{points}磅的字印出来，就是{length}长的文字。",
+  "desk.edge": "书桌边缘",
+  "desk.edgeFact": "线在离屏幕{distance}的地方越过书桌边缘：最初的{tokens}个 Token 到此为止。",
+  "desk.sourceLine": "这份报告使用的比例",
+  "desk.sourceToken": "按打字机大小的英文文字得出的经验值",
+  "desk.sourceTypical": "一张典型的书桌，不是你书桌的实测尺寸"
+}

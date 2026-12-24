@@ -1,0 +1,36 @@
+{
+  "signals.meta.title": "Token signals from others",
+  "signals.meta.text": "How far did other people’s AI tokens reach in 2026? Travel between the desk and deep space and find their signals.",
+  "signals.title": "Signals from others",
+  "signals.loading": "Listening for signals…",
+  "signals.count": {
+    "one": "{n} signal found.",
+    "other": "{n} signals found."
+  },
+  "signals.empty": "No public signals yet. They appear here when someone creates a link in their report and chooses to show it in “Signals from others”.",
+  "signals.error": "The signals could not be loaded.",
+  "signals.retry": "Try again",
+  "signals.list": "List",
+  "signals.kind": "Signal from someone else",
+  "signals.name": {
+    "one": "About {tokens} token",
+    "other": "About {tokens} tokens"
+  },
+  "signals.fact": "At 1 cm per token, that is {distance}.",
+  "signals.models": "Top models: {models}",
+  "signals.go": "Go to this signal",
+  "signals.note": "Only people who chose to be shown appear here. There are no names, the token counts are rounded, and the direction has no meaning.",
+  "signals.home": "To signals",
+  "signals.homeTitle": "Go to where most signals are",
+  "signals.guide": "Each glowing point is one person’s signal. Scroll to travel between the desk and deep space, and click a point to see more.",
+  "signals.guideTouch": "Each glowing point is one person’s signal. Swipe up or down to travel between the desk and deep space, and tap a point to see more.",
+  "signals.hint.swipe": "Swipe up or down with one finger to travel, sideways to look around",
+  "signals.hint.keys": "Keyboard: + and − zoom, the arrow keys turn the view, 0 returns to where most signals are",
+  "signals.view.here": {
+    "one": "{n} signal in this view",
+    "other": "{n} signals in this view"
+  },
+  "signals.view.beyond": "The signals are farther out",
+  "signals.view.within": "All signals are far inside this view",
+  "signals.view.none": "No signals around here"
+}

@@ -1,0 +1,13 @@
+{
+  "region.city": "Votre ville",
+  "region.pair": "L’autre ville",
+  "region.pair.sub": "{height} sous la ligne",
+  "region.drop": "Sol : {height} plus bas",
+  "region.mark.marathon": "Un marathon",
+  "region.fact.city": "Cette ville est inventée et mesure environ {width} d’un bout à l’autre. Token Voyage lit uniquement votre fuseau horaire, jamais votre position : il dessine donc une ville type là où serait la vôtre.",
+  "region.fact.pair": "La ligne est droite et la Terre est ronde. Au bout de {distance}, le sol s’est déjà incurvé : il se trouve {height} sous la ligne.",
+  "region.fact.drop": "À {distance} de votre clavier, le sol est {height} sous la ligne. La ligne reste droite tandis que la Terre s’incurve.",
+  "region.fact.marathon": "Un marathon fait {length}. Votre ligne a franchi cette marque à {tokens} tokens de votre clavier.",
+  "region.fact.pairAhead": "La Terre est ronde et la ligne est droite. Une ligne qui irait jusqu’ici, soit {distance}, passerait {height} au-dessus du sol.",
+  "region.source": "Token Voyage : un pays type généré à partir d’une graine fixe, pas une carte"
+}

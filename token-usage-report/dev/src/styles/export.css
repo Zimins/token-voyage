@@ -1,0 +1,90 @@
+/* export: 영상 내보내기 서랍(.export)과, 만드는 동안 화면을 덮는 막(.export__curtain). 강조색은 줄의 청백색이다(금색은 업적 전용). */
+.export { display: grid; gap: 14px; overflow-wrap: anywhere; }
+.export .panel__text, .export .panel__note, .export .panel__error { margin: 0; }
+.export__lead { color: var(--muted); }
+
+/* 모양 고르기: 라디오 두 개를 카드로 보여 준다. 고른 것은 테두리 색만이 아니라 채워진 점으로도 알린다. */
+.export__sizes { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; min-width: 0; margin: 0; padding: 0; border: 0; }
+.export__legend { grid-column: 1 / -1; padding: 0; margin-bottom: 8px; font-size: 13px; color: var(--muted); }
+.export__size { position: relative; display: block; min-width: 0; cursor: pointer; }
+.export__card { position: relative; display: grid; grid-template-rows: auto auto 1fr auto; justify-items: center; gap: 2px; height: 100%; padding: 14px 10px 12px; border: 1px solid var(--border); border-radius: var(--radius); background: rgba(255, 255, 255, 0.03); text-align: center; transition: border-color 0.15s, background-color 0.15s, box-shadow 0.15s; }
+.export__card::after { content: ""; position: absolute; top: 9px; inset-inline-end: 9px; width: 14px; height: 14px; border: 1.5px solid var(--muted); border-radius: 50%; }
+.export__size:hover .export__card { background: var(--hover); }
+.export__radio:checked + .export__card { border-color: var(--line-glow); background: rgba(53, 201, 255, 0.09); box-shadow: 0 0 0 1px rgba(53, 201, 255, 0.35), 0 0 22px rgba(53, 201, 255, 0.12); }
+.export__radio:checked + .export__card::after { border-color: var(--line); background: radial-gradient(circle, var(--line) 0 3.5px, transparent 4.2px); }
+.export__radio:focus-visible + .export__card { outline: 2px solid var(--focus); outline-offset: 2px; }
+/* 화면 모양 그림: 테두리 상자 안에 토큰 줄 한 가닥 */
+.export__shape-box { display: grid; place-items: center; height: 58px; margin-bottom: 6px; }
+.export__shape { position: relative; display: block; border: 1.5px solid var(--muted); border-radius: 5px; background: rgba(5, 6, 10, 0.6); overflow: hidden; }
+.export__shape--portrait { width: 31px; height: 55px; }
+.export__shape--landscape { width: 62px; height: 35px; }
+.export__shape::before { content: ""; position: absolute; inset-inline: 22% 0; top: 58%; height: 1.5px; background: linear-gradient(to right, var(--line), rgba(191, 243, 255, 0.15)); }
+[dir="rtl"] .export__shape::before { background: linear-gradient(to left, var(--line), rgba(191, 243, 255, 0.15)); }
+.export__shape::after { content: ""; position: absolute; inset-inline-start: calc(22% - 2px); top: calc(58% - 1.75px); width: 5px; height: 5px; border-radius: 50%; background: var(--line); }
+.export__radio:checked + .export__card .export__shape { border-color: var(--line); box-shadow: 0 0 12px rgba(53, 201, 255, 0.35); }
+.export__size-name { font-weight: 700; font-size: 14px; }
+.export__size-use { font-size: 12px; line-height: 1.35; color: var(--muted); overflow-wrap: anywhere; }
+.export__size-pixels { margin-top: 4px; font-size: 12px; font-variant-numeric: tabular-nums; color: var(--muted); direction: ltr; }
+.export__radio:checked + .export__card .export__size-pixels { color: var(--line); }
+
+/* 길이 · 크기 · 형식 */
+.export__facts { display: grid; margin: 0; border: 1px solid var(--border); border-radius: var(--radius); background: rgba(255, 255, 255, 0.03); }
+.export__fact { display: flex; align-items: baseline; justify-content: space-between; gap: 14px; padding: 9px 14px; }
+.export__fact + .export__fact { border-top: 1px solid var(--border); }
+.export__fact-label { flex: none; font-size: 13px; color: var(--muted); }
+.export__fact-value { margin: 0; font-size: 13px; text-align: end; font-variant-numeric: tabular-nums; }
+
+.export .export__primary, .export .export__secondary { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; padding: 9px 16px; font-weight: 700; text-decoration: none; }
+.export .export__primary { border-color: rgba(53, 201, 255, 0.6); background: rgba(53, 201, 255, 0.16); color: var(--fg); }
+.export .export__primary:hover:not(:disabled) { background: rgba(53, 201, 255, 0.28); }
+.export .export__primary .icon, .export .export__secondary .icon { flex: none; }
+.export__blocked { margin: 0; padding: 12px 14px; border: 1px solid var(--border); border-radius: var(--radius); background: rgba(255, 255, 255, 0.03); color: var(--fg); }
+.export__stale { border-color: rgba(255, 180, 94, 0.45); } /* 남아 있는 영상이 예전 스토리일 때의 안내 */
+.export__note { font-size: 13px; }
+.export__privacy { display: flex; gap: 8px; align-items: flex-start; }
+.export__privacy .icon { flex: none; width: 16px; height: 16px; margin-top: 2px; }
+
+/* 만드는 중 */
+.export__work { display: grid; gap: 10px; padding: 16px 16px 14px; border: 1px solid var(--border); border-radius: var(--radius); background: rgba(255, 255, 255, 0.03); }
+.export__status { margin: 0; font-weight: 600; }
+.export__bar { height: 6px; border-radius: 3px; background: rgba(255, 255, 255, 0.1); overflow: hidden; }
+.export__bar-fill { display: block; height: 100%; border-radius: 3px; background: linear-gradient(to right, var(--line-glow), var(--line)); transform: scaleX(0); transform-origin: left center; }
+[dir="rtl"] .export__bar-fill { transform-origin: right center; background: linear-gradient(to left, var(--line-glow), var(--line)); }
+.export__count { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin: 0; }
+.export__percent { font-size: 26px; font-weight: 700; line-height: 1.1; font-variant-numeric: tabular-nums; color: var(--line); }
+.export__frames { font-size: 12px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.export .export__cancel { min-height: 44px; }
+
+/* 결과 */
+.export__screen { display: grid; place-items: center; padding: 10px; border: 1px solid var(--border); border-radius: var(--radius); background: #000; }
+.export__video { display: block; width: auto; max-width: 100%; height: auto; max-height: min(34vh, 360px); border-radius: 8px; background: #000; } /* 낮은 화면에서도 내려받기 단추가 함께 보이게 높이를 묶는다 */
+.export__done { margin: 0; font-size: 16px; font-weight: 700; }
+.export__meta { display: flex; flex-wrap: wrap; gap: 4px 0; margin: -8px 0 0; padding: 0; list-style: none; font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.export__meta-item { display: flex; align-items: baseline; white-space: nowrap; } /* 가운뎃점은 글자 방향과 상관없이 항목의 앞쪽에 놓인다 */
+.export__meta-item + .export__meta-item::before { content: "·"; margin-inline: 7px; }
+.export__actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.export__actions .export__primary, .export__actions .export__secondary { flex: 1 1 132px; white-space: nowrap; } /* 자리가 모자라면 낱말을 쪼개지 않고 단추를 아래로 내린다 */
+.export .export__again { justify-self: start; min-height: 40px; background: transparent; color: var(--muted); }
+.export .export__again:hover { color: var(--fg); }
+
+/* 아주 좁은 화면(320px): 카드 이름과 결과 줄이 한 줄에 들어가게 조금 줄인다 */
+@media (max-width: 360px) {
+  .export__card { padding-inline: 6px; }
+  .export__size-name { font-size: 13px; }
+  .export__meta { font-size: 12px; }
+  .export__meta-item + .export__meta-item::before { margin-inline: 5px; }
+}
+
+/* 막: 서랍 바로 아래에서 화면 전체를 덮는다. 미리보기는 서랍 옆에 두고, 세로로 긴 좁은 화면에서만 서랍 아래에 둔다
+   (--export-top = 서랍이 끝나는 높이, ui/export.js 가 잰다). 가로로 누운 휴대폰은 아래에 자리가 없으므로 옆에 둔다. */
+.export__curtain { position: absolute; inset: 0; z-index: calc(var(--z-panel) - 1); display: grid; grid-template: minmax(0, 1fr) / minmax(0, 1fr); place-items: center; padding: calc(var(--bar-h) + 20px) 28px calc(var(--tabbar-h) + 28px); padding-inline-end: 420px; background: var(--bg) radial-gradient(ellipse at 40% 45%, rgba(53, 201, 255, 0.07), rgba(53, 201, 255, 0) 60%); cursor: progress; }
+.export__preview { display: block; min-width: 0; min-height: 0; max-width: 100%; max-height: 100%; border-radius: 14px; background: var(--bg); box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.12), 0 30px 80px rgba(0, 0, 0, 0.6), 0 0 70px rgba(53, 201, 255, 0.14); }
+html[data-rm="1"] .export__preview { visibility: hidden; }
+@media (max-width: 860px) and (orientation: portrait) {
+  .export__curtain { padding: calc(var(--export-top, calc(var(--bar-h) + 300px)) + 16px) 16px calc(var(--tabbar-h) + 16px); }
+  .export__preview { border-radius: 10px; }
+}
+@media (max-width: 860px) and (orientation: landscape) {
+  .export__curtain { padding: calc(var(--bar-h) + 8px) 16px calc(var(--tabbar-h) + 12px); padding-inline-end: calc(min(380px, 100% - 24px) + 28px); }
+  .export__preview { border-radius: 10px; }
+}

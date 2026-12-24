@@ -1,0 +1,191 @@
+{
+  "share.title": "Chia sẻ",
+  "share.about": "Hình ảnh cho thấy tổng số token của bạn, dòng chữ của bạn vươn xa tới đâu, các mô hình và agent hàng đầu, kỷ lục và con dấu của bạn. Hình không có tên người, địa điểm, múi giờ hay tên dự án nào, trừ khi nằm trong tên mô hình do chính bạn đặt.",
+  "share.aboutRank": "Vì bạn đã tham gia xếp hạng, hình cũng cho thấy phân vị của bạn cùng khoảng giá trị có nhiều khả năng nhất.",
+  "share.size.label": "Kích thước hình",
+  "share.size.post": "Bài đăng",
+  "share.size.story": "Story",
+  "share.size.pixels": "{w} × {h} px",
+  "share.preview.alt": "Thẻ tóm tắt ({ratio}). {summary}",
+  "share.download": "Tải PNG",
+  "share.copy": "Sao chép hình",
+  "share.send": "Chia sẻ…",
+  "share.done.download": "Đã lưu thành {file}",
+  "share.done.copy": "Hình đã nằm trong bảng nhớ tạm.",
+  "share.fail.copy": "Trình duyệt này không cho phép sao chép. Hãy tải PNG thay thế.",
+  "share.fail.send": "Chia sẻ không thành công. Hãy tải PNG thay thế.",
+  "share.fail.render": "Không thể tạo hình trong trình duyệt này.",
+  "share.note.downloadOnly": "Từ đây, trình duyệt này không thể sao chép hình hay chuyển hình sang ứng dụng khác, nên hình được cung cấp dưới dạng tệp tải về.",
+  "share.note.noCopy": "Từ đây, trình duyệt này không thể sao chép hình, nên nút đó được lược bỏ.",
+  "share.note.noSend": "Từ đây, trình duyệt này không thể chuyển hình sang ứng dụng khác, nên nút đó được lược bỏ.",
+  "share.card.kicker": "Token đã dùng cùng AI agent",
+  "share.card.allTime": "Toàn bộ thời gian",
+  "share.card.range": "{from} – {to}",
+  "share.card.tokens": {
+    "other": "token"
+  },
+  "share.card.tokensCompact": "token ({compact})",
+  "share.card.atLeast": "Ít nhất",
+  "share.card.reachLabel": "In thành một dòng chữ, mỗi token 1 cm",
+  "share.card.empty": "Không có token nào được ghi lại trong khoảng thời gian này.",
+  "share.card.start": "Dòng chữ chỉ vừa rời khỏi bàn phím.",
+  "share.card.next": {
+    "other": "Điểm dừng tiếp theo: {stage} (còn {tokens} token)"
+  },
+  "share.card.end": "Mọi điểm dừng trên bản đồ đều đã ở phía sau bạn.",
+  "share.card.you": "Bạn ở đây",
+  "share.card.logScale": "Thang log",
+  "share.card.models": "Mô hình hàng đầu",
+  "share.card.tools": "Agent hàng đầu",
+  "share.card.unknownModel": "Mô hình không tên",
+  "share.card.outOf": "trên {n}",
+  "share.card.under": "dưới {value}",
+  "share.card.bestDay": "Ngày bận rộn nhất",
+  "share.card.streak": "Chuỗi dài nhất",
+  "share.card.activeDays": "Ngày hoạt động",
+  "share.card.activeOf": "trong quãng {days}",
+  "share.card.from": "từ ngày {date}",
+  "share.card.stamps": "Con dấu",
+  "share.card.stampsCount": "{n} trên {total}",
+  "share.card.stampBy": "muộn nhất {date}",
+  "share.card.nextTag": "Tiếp theo",
+  "share.card.rank.top": "Top {percent}",
+  "share.card.rank.label": "Mức sử dụng trong 30 ngày, trong số những người chia sẻ mức sử dụng AI agent",
+  "share.card.rank.range": "Nhiều khả năng: {lo} – {hi}",
+  "share.card.rank.basis.prior": "Ước tính từ các con số công khai",
+  "share.card.rank.basis.blend": "Ước tính từ các con số công khai và dữ liệu được chia sẻ",
+  "share.card.rank.basis.empirical": "Từ dữ liệu mọi người đã chia sẻ",
+  "share.card.tagline": "1 token ≈ 1 cm chữ in",
+  "share.axis.desk": "Bàn",
+  "share.axis.city": "Thành phố",
+  "share.axis.earth": "Trái Đất",
+  "share.axis.moon": "Mặt Trăng",
+  "share.axis.sun": "Mặt Trời",
+  "share.axis.star": "Sao gần nhất",
+  "share.axis.galaxy": "Thiên hà",
+  "share.axis.universe": "Vũ trụ",
+  "share.far.desk": {
+    "other": "Đủ dài để băng qua bàn của bạn {n} lần"
+  },
+  "share.far.room": {
+    "other": "Đủ dài để băng qua căn phòng {n} lần"
+  },
+  "share.far.home": {
+    "other": "Đủ dài để băng qua nhà của bạn {n} lần"
+  },
+  "share.far.street": {
+    "other": "Đủ dài để đi hết con phố của bạn {n} lần"
+  },
+  "share.far.neighbourhood": {
+    "other": "Đủ dài để băng qua khu phố {n} lần"
+  },
+  "share.far.town": {
+    "other": "Đủ dài để băng qua một thị trấn nhỏ {n} lần"
+  },
+  "share.far.city": {
+    "other": "Đủ dài để băng qua một thành phố lớn {n} lần"
+  },
+  "share.far.metro": {
+    "other": "Đủ dài để băng qua một vùng đô thị {n} lần"
+  },
+  "share.far.country": {
+    "other": "Đủ dài để đi hết chiều dài một đất nước {n} lần"
+  },
+  "share.far.continent": {
+    "other": "Đủ dài để băng qua một lục địa {n} lần"
+  },
+  "share.far.earth-diameter": {
+    "other": "Dài bằng {n} lần đường kính Trái Đất"
+  },
+  "share.far.earth-circumference": {
+    "other": "Đủ dài để quấn quanh Trái Đất {n} vòng"
+  },
+  "share.far.moon": {
+    "other": "Đủ dài để tới Mặt Trăng {n} lần"
+  },
+  "share.far.venus": {
+    "other": "Đủ dài để tới quỹ đạo Sao Kim {n} lần"
+  },
+  "share.far.mars": {
+    "other": "Đủ dài để tới quỹ đạo Sao Hỏa {n} lần"
+  },
+  "share.far.sun": {
+    "other": "Đủ dài để tới Mặt Trời {n} lần"
+  },
+  "share.far.jupiter": {
+    "other": "Đủ dài để tới quỹ đạo Sao Mộc {n} lần"
+  },
+  "share.far.saturn": {
+    "other": "Đủ dài để tới quỹ đạo Sao Thổ {n} lần"
+  },
+  "share.far.uranus": {
+    "other": "Đủ dài để tới quỹ đạo Sao Thiên Vương {n} lần"
+  },
+  "share.far.neptune": {
+    "other": "Đủ dài để tới quỹ đạo Sao Hải Vương {n} lần"
+  },
+  "share.far.light-day": {
+    "other": "Xa đến mức ánh sáng cần {n} ngày để đi hết"
+  },
+  "share.far.oort": {
+    "other": "Đủ dài để tới Đám mây Oort {n} lần"
+  },
+  "share.far.light-year": {
+    "other": "Xa đến mức ánh sáng cần {n} năm để đi hết"
+  },
+  "share.far.karman": {
+    "other": "Đủ dài để tới ranh giới vũ trụ {n} lần"
+  },
+  "share.far.iss": {
+    "other": "Đủ dài để tới trạm vũ trụ {n} lần"
+  },
+  "share.far.l2": {
+    "other": "Đủ dài để tới kính viễn vọng Webb {n} lần"
+  },
+  "share.far.light-minute": {
+    "other": "Xa đến mức ánh sáng cần {n} phút để đi hết"
+  },
+  "share.far.solar-system": {
+    "other": "Đủ dài để băng qua quỹ đạo của mọi hành tinh {n} lần"
+  },
+  "share.far.proxima": {
+    "other": "Đủ dài để tới ngôi sao gần nhất {n} lần"
+  },
+  "share.link.about": "Liên kết sẽ đưa hành trình token năm 2026 của bạn lên một trang web. Ai có liên kết đều xem được mà không cần cài đặt gì.",
+  "share.link.sends": "Những gì được đưa lên mạng",
+  "share.link.total": "Tổng số token năm 2026 của bạn: {tokens}",
+  "share.link.models": "Tên mô hình cùng số token của từng mô hình: {n} mô hình",
+  "share.link.not": "Ngày tháng, tên agent, chi phí và nội dung trò chuyện vẫn ở lại trên máy tính này.",
+  "share.link.name": "Tên (không bắt buộc)",
+  "share.link.nameHint": "Để trống nếu muốn chia sẻ mà không kèm tên.",
+  "share.link.nameBad": "Chỉ dùng chữ cái, chữ số, dấu cách và - _ ' & ·, tối đa 20 ký tự.",
+  "share.link.listed": "Hiện cả tôi trong “Tín hiệu từ người khác”",
+  "share.link.listedHint": "Không kèm tên hay liên kết của bạn: chỉ có số token đã làm tròn và tối đa ba mô hình bạn dùng nhiều nhất.",
+  "share.link.make": "Tạo và sao chép liên kết",
+  "share.link.making": "Đang tạo liên kết…",
+  "share.link.unsure": "Máy chủ không trả lời, nên không rõ liên kết đã mở được hay chưa. Bạn có thể tạo lại hoặc xóa liên kết.",
+  "share.link.address": "Liên kết chia sẻ",
+  "share.link.copy": "Sao chép liên kết",
+  "share.link.send": "Gửi sang ứng dụng khác",
+  "share.link.email": "Gửi qua email",
+  "share.email.make": "Tạo hành trình của riêng bạn: {url}",
+  "share.email.source": "Mã nguồn (GitHub): {url}",
+  "share.link.open": "Mở liên kết",
+  "share.link.stale": "Liên kết hiện cho thấy {before} token. Báo cáo này có {now} token.",
+  "share.link.update": "Cập nhật số liệu và sao chép",
+  "share.link.save": "Lưu thay đổi",
+  "share.link.saved": "Đã lưu thay đổi. Liên kết vẫn giữ nguyên.",
+  "share.link.remove": "Xóa liên kết",
+  "share.link.removeAsk": "Xóa liên kết? Những người đã nhận sẽ không mở được nữa.",
+  "share.link.keep": "Giữ lại",
+  "share.link.removing": "Đang xóa liên kết…",
+  "share.link.removed": "Đã xóa liên kết. Liên kết không còn mở được nữa.",
+  "share.link.copied": "Đã sao chép liên kết. Hãy dán vào nơi bạn muốn.",
+  "share.link.copyFail": "Không thể tự động sao chép liên kết. Hãy sao chép địa chỉ ở trên.",
+  "share.link.error.offline": "Không kết nối được với máy chủ. Hãy kiểm tra kết nối internet rồi thử lại.",
+  "share.link.error.rate": "Có quá nhiều yêu cầu. Hãy thử lại sau một phút.",
+  "share.link.error.rejected": "Máy chủ không chấp nhận nội dung này. Hãy thử một tên khác.",
+  "share.link.error.server": "Máy chủ gặp sự cố. Hãy thử lại sau giây lát.",
+  "share.link.error.storage": "Trình duyệt này không lưu được thông tin, nên chưa có liên kết nào được tạo: nếu tạo, sau này bạn sẽ không xóa được. Hãy thử Chrome hoặc Edge.",
+  "share.image.title": "Lưu thành hình ảnh"
+}

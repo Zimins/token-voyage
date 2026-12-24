@@ -1,0 +1,133 @@
+{
+  "passport.title": "पासपोर्ट",
+  "passport.about": "आपकी लाइन ने जो भी दूरी पार की, उसके लिए एक मुहर।",
+  "passport.empty": "अभी कोई टोकन दर्ज नहीं है। आपकी लाइन पहले टोकन से शुरू होती है।",
+  "passport.tokens": {
+    "one": "{n} टोकन",
+    "other": "{n} टोकन"
+  },
+  "passport.toGo": {
+    "one": "{n} टोकन बाकी",
+    "other": "{n} टोकन बाकी"
+  },
+  "passport.stampAt": "{distance} पर मुहर",
+  "passport.reachedOn": "{date} को पहुँचे",
+  "passport.reachedBy": "{date} तक पहुँच चुके थे",
+  "passport.earnedOn": "{date} को मिला",
+  "passport.earnedBy": "{date} तक मिल चुका था",
+  "passport.gold": "गोल्ड",
+  "passport.share": "सारांश कार्ड शेयर करें",
+  "passport.cover.eyebrow": "अब तक की आपकी लाइन",
+  "passport.cover.eyebrow.period": "{year} में आपकी लाइन",
+  "passport.cover.atLeast": {
+    "one": "कम से कम {n} टोकन",
+    "other": "कम से कम {n} टोकन"
+  },
+  "passport.cover.furthest": "सबसे दूर की मुहर: {stage}",
+  "passport.cover.next": "अगला पड़ाव: {stage}",
+  "passport.cover.have": "{need} में से {have} टोकन",
+  "passport.cover.complete": "सारी मुहरें जमा हो चुकी हैं।",
+  "passport.cover.stamps": "{total} में से {n} मुहरें",
+  "passport.cover.badges": "{total} में से {n} बैज",
+  "passport.stamps.title": "मुहरें",
+  "passport.stamps.count": "{total} में से {n} मिलीं",
+  "passport.stamp.next": "अगली मुहर",
+  "passport.locked.title": "अभी आगे हैं",
+  "passport.locked.count": {
+    "one": "{n} और मुहर आगे इंतज़ार कर रही है।",
+    "other": "{n} और मुहरें आगे इंतज़ार कर रही हैं।"
+  },
+  "passport.locked.item": "{distance} वाली मुहर, अभी लॉक है",
+  "passport.history.note": "हो सकता है कि {date} से पहले का Claude Code इतिहास इस कंप्यूटर से मिट गया हो। इसलिए मुमकिन है कि मुहरें और बैज दिखाई गई तारीखों से पहले ही मिल गए हों।",
+  "passport.period.note": "सिर्फ़ {year} दिखाया जा रहा है। मुहरें और बैज केवल उसी साल के टोकन गिनते हैं, शून्य से शुरू करके।",
+  "passport.badges.title": "बैज",
+  "passport.badges.count": "{total} में से {n} मिले",
+  "passport.tier.of": "स्तर {tier}/{total}",
+  "passport.tier.none": "अभी नहीं मिला",
+  "passport.tier.max": "सबसे ऊँचा स्तर हासिल",
+  "passport.tier.next": "अगला स्तर: {target}",
+  "passport.tier.nextToGo": "अगला स्तर: {target} ({missing} बाकी)",
+  "passport.tier.nextOn": "अगला स्तर: {target}, {date} को",
+  "passport.tier.first": "पाने के लिए: {target}",
+  "passport.tier.firstToGo": "पाने के लिए: {target} ({missing} बाकी)",
+  "passport.tier.firstOn": "पाने के लिए: {target}, {date} को",
+  "passport.badge.rank.name": "इस्तेमाल की रैंक",
+  "passport.badge.rank.value": "टॉप {percent}",
+  "passport.badge.rank.detail": "संभवतः टॉप {lo} और टॉप {hi} के बीच",
+  "passport.badge.rank.target": "टॉप {percent}",
+  "passport.badge.rank.basis.prior": "सार्वजनिक आँकड़ों से लगाया अनुमान, मापा हुआ डेटा नहीं",
+  "passport.badge.rank.basis.blend": "सार्वजनिक आँकड़ों और अब तक शेयर हुए डेटा से लगाया अनुमान",
+  "passport.badge.rank.basis.empirical": "लोगों के शेयर किए हुए डेटा से",
+  "passport.badge.first.name": "पहला टोकन",
+  "passport.badge.first.value": "पहली बार दर्ज: {date}",
+  "passport.badge.first.target": {
+    "one": "दर्ज किया गया {n} टोकन",
+    "other": "दर्ज किए गए {n} टोकन"
+  },
+  "passport.badge.anniversary.name": "सालगिरह",
+  "passport.badge.anniversary.value": "आपके पहले दर्ज टोकन से अब तक {days}",
+  "passport.badge.streak.name": "सबसे लंबा सिलसिला",
+  "passport.badge.streak.value": "लगातार {days}",
+  "passport.badge.streak.target": "लगातार {days}",
+  "passport.badge.activeDays.name": "सक्रिय दिन",
+  "passport.badge.activeDays.value": "टोकन के साथ {days}",
+  "passport.badge.months.name": "सक्रिय महीने",
+  "passport.badge.months.value": "टोकन के साथ {months}",
+  "passport.badge.weekend.name": "वीकेंड की शिफ़्ट",
+  "passport.badge.weekend.value": {
+    "one": "टोकन के साथ {n} वीकेंड",
+    "other": "टोकन के साथ {n} वीकेंड"
+  },
+  "passport.badge.weekend.target": {
+    "one": "{n} वीकेंड",
+    "other": "{n} वीकेंड"
+  },
+  "passport.badge.bigDay.name": "सबसे व्यस्त दिन",
+  "passport.badge.bigDay.value": {
+    "one": "एक दिन में {n} टोकन",
+    "other": "एक दिन में {n} टोकन"
+  },
+  "passport.badge.bigDay.detail": "{date} को {distance} लंबी लाइन",
+  "passport.badge.bigDay.target": "एक दिन में {distance}",
+  "passport.badge.author.name": "उपन्यासकार",
+  "passport.badge.author.value": {
+    "one": "लगभग {n} उपन्यास जितना आउटपुट",
+    "other": "लगभग {n} उपन्यासों जितना आउटपुट"
+  },
+  "passport.badge.author.words": {
+    "one": "लगभग {n} शब्द जितना आउटपुट",
+    "other": "लगभग {n} शब्दों जितना आउटपुट"
+  },
+  "passport.badge.author.detail": "अनुमान: प्रति टोकन {perToken} शब्द, प्रति उपन्यास {perNovel} शब्द",
+  "passport.badge.author.target": {
+    "one": "{n} उपन्यास",
+    "other": "{n} उपन्यास"
+  },
+  "passport.badge.cache.name": "कैश से बचत",
+  "passport.badge.cache.value": "{percent} टोकन कैश से पढ़े गए",
+  "passport.badge.cache.target": "{percent} कैश से",
+  "passport.badge.models.name": "मॉडल खोजी",
+  "passport.badge.models.value": {
+    "one": "{n} मॉडल इस्तेमाल किया",
+    "other": "{n} मॉडल इस्तेमाल किए"
+  },
+  "passport.badge.models.target": {
+    "one": "{n} मॉडल",
+    "other": "{n} मॉडल"
+  },
+  "passport.badge.agents.name": "एजेंट टीम",
+  "passport.badge.agents.value": {
+    "one": "{n} एजेंट इस्तेमाल किया",
+    "other": "{n} एजेंट इस्तेमाल किए"
+  },
+  "passport.badge.agents.detail": "डेटा में एजेंट की {n} एंट्री हैं। अलग-अलग रास्तों से चलाया गया एक ही टूल एक बार गिना जाता है।",
+  "passport.badge.agents.target": {
+    "one": "{n} एजेंट",
+    "other": "{n} एजेंट"
+  },
+  "passport.card.title": "सारांश कार्ड",
+  "passport.card.about": "आपके सफ़र की एक तस्वीर, सेव या शेयर करने के लिए तैयार।",
+  "passport.card.alt": "सारांश कार्ड की झलक। दूरी: {distance}। टोकन: {tokens}। सबसे दूर की मुहर: {stage}।",
+  "passport.card.pending": "सारांश कार्ड अभी तैयार नहीं है।",
+  "passport.card.noStamp": "अभी कोई नहीं"
+}

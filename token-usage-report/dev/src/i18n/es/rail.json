@@ -1,0 +1,27 @@
+{
+  "rail.label": "Altitud: radio visible",
+  "rail.value.about": "{distance}, más o menos aquí: {stage}",
+  "rail.value.past": "{distance}, más allá de: {stage}",
+  "rail.value.short": "{distance}, antes de: {stage}",
+  "rail.near.about": "Más o menos aquí: {stage}",
+  "rail.near.past": "Más allá de: {stage}",
+  "rail.near.short": "Antes de: {stage}",
+  "rail.stageReached": "{distance} · alcanzado el {date}",
+  "rail.stageReachedBy": "{distance} · alcanzado el {date} o antes",
+  "rail.stageNext": {
+    "one": "{distance} · siguiente, falta {tokens} token",
+    "many": "{distance} · siguiente, faltan {tokens} de tokens",
+    "other": "{distance} · siguiente, faltan {tokens} tokens"
+  },
+  "rail.stageAhead": "{distance} · sin alcanzar todavía",
+  "rail.ring": {
+    "one": "{tokens} token · {distance}",
+    "many": "{tokens} de tokens · {distance}",
+    "other": "{tokens} tokens · {distance}"
+  },
+  "rail.ringEstimate": {
+    "one": "alrededor de {tokens} token · {distance} (estimación)",
+    "many": "unos {tokens} de tokens · {distance} (estimación)",
+    "other": "unos {tokens} tokens · {distance} (estimación)"
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "passport.title": "パスポート",
+  "passport.about": "通過した距離ごとに、スタンプが1つ押されます。",
+  "passport.empty": "トークンの記録がまだありません。最初のトークンから、あなたの線が始まります。",
+  "passport.tokens": {
+    "other": "{n}トークン"
+  },
+  "passport.toGo": {
+    "other": "あと{n}トークン"
+  },
+  "passport.stampAt": "位置：{distance}",
+  "passport.reachedOn": "{date}に到達",
+  "passport.reachedBy": "{date}までに到達",
+  "passport.earnedOn": "{date}に獲得",
+  "passport.earnedBy": "{date}までに獲得",
+  "passport.gold": "ゴールド",
+  "passport.share": "サマリーカードを共有",
+  "passport.cover.eyebrow": "これまでのあなたの線",
+  "passport.cover.eyebrow.period": "{year}のあなたの線",
+  "passport.cover.atLeast": {
+    "other": "少なくとも{n}トークン"
+  },
+  "passport.cover.furthest": "最も遠いスタンプ：{stage}",
+  "passport.cover.next": "次の目的地：{stage}",
+  "passport.cover.have": "{need}トークン中{have}",
+  "passport.cover.complete": "すべてのスタンプを集めました。",
+  "passport.cover.stamps": "スタンプ {total}個中{n}個",
+  "passport.cover.badges": "バッジ {total}個中{n}個",
+  "passport.stamps.title": "スタンプ",
+  "passport.stamps.count": "{total}個中{n}個を獲得",
+  "passport.stamp.next": "次のスタンプ",
+  "passport.locked.title": "この先のスタンプ",
+  "passport.locked.count": {
+    "other": "さらに遠くで、あと{n}個のスタンプが待っています。"
+  },
+  "passport.locked.item": "未獲得のスタンプ：{distance}",
+  "passport.history.note": "このコンピューターでは、{date}より前のClaude Codeの履歴が消去されている可能性があり、スタンプやバッジは、表示の日付より早く獲得していたかもしれません。",
+  "passport.period.note": "{year}だけを表示しています。スタンプとバッジは、その年のトークンだけをゼロから数えています。",
+  "passport.badges.title": "バッジ",
+  "passport.badges.count": "{total}個中{n}個を獲得",
+  "passport.tier.of": "レベル {tier} / {total}",
+  "passport.tier.none": "未獲得",
+  "passport.tier.max": "最高レベルに到達",
+  "passport.tier.next": "次のレベル：{target}",
+  "passport.tier.nextToGo": "次のレベル：{target}（あと{missing}）",
+  "passport.tier.nextOn": "次のレベル：{target}（{date}）",
+  "passport.tier.first": "獲得条件：{target}",
+  "passport.tier.firstToGo": "獲得条件：{target}（あと{missing}）",
+  "passport.tier.firstOn": "獲得条件：{target}（{date}）",
+  "passport.badge.rank.name": "使用量の順位",
+  "passport.badge.rank.value": "上位{percent}",
+  "passport.badge.rank.detail": "上位{lo}から上位{hi}の間である可能性が高い",
+  "passport.badge.rank.target": "上位{percent}",
+  "passport.badge.rank.basis.prior": "公開された数値からの推定で、実測データではありません",
+  "passport.badge.rank.basis.blend": "公開された数値と、これまでに共有されたデータからの推定",
+  "passport.badge.rank.basis.empirical": "参加者が共有したデータに基づく値",
+  "passport.badge.first.name": "最初のトークン",
+  "passport.badge.first.value": "最初の記録：{date}",
+  "passport.badge.first.target": {
+    "other": "記録されたトークン{n}個"
+  },
+  "passport.badge.anniversary.name": "記念日",
+  "passport.badge.anniversary.value": "最初のトークンの記録から{days}",
+  "passport.badge.streak.name": "最長連続日数",
+  "passport.badge.streak.value": "{days}連続",
+  "passport.badge.streak.target": "{days}連続",
+  "passport.badge.activeDays.name": "使用日数",
+  "passport.badge.activeDays.value": "トークンを使った日：{days}",
+  "passport.badge.months.name": "使用月数",
+  "passport.badge.months.value": "トークンを使った月：{months}",
+  "passport.badge.weekend.name": "週末シフト",
+  "passport.badge.weekend.value": {
+    "other": "トークンを使った週末：{n}回"
+  },
+  "passport.badge.weekend.target": {
+    "other": "週末{n}回"
+  },
+  "passport.badge.bigDay.name": "最も使った日",
+  "passport.badge.bigDay.value": {
+    "other": "1日に{n}トークン"
+  },
+  "passport.badge.bigDay.detail": "{date}の線の長さ：{distance}",
+  "passport.badge.bigDay.target": "1日に{distance}",
+  "passport.badge.author.name": "小説家",
+  "passport.badge.author.value": {
+    "other": "出力の量：小説約{n}冊分"
+  },
+  "passport.badge.author.words": {
+    "other": "出力の量：約{n}語分"
+  },
+  "passport.badge.author.detail": "推定：1トークン{perToken}語、小説1冊{perNovel}語で計算",
+  "passport.badge.author.target": {
+    "other": "小説{n}冊分"
+  },
+  "passport.badge.cache.name": "キャッシュ節約家",
+  "passport.badge.cache.value": "キャッシュから読み取ったトークン：{percent}",
+  "passport.badge.cache.target": "キャッシュから{percent}",
+  "passport.badge.models.name": "モデル探検家",
+  "passport.badge.models.value": {
+    "other": "使ったモデル：{n}種類"
+  },
+  "passport.badge.models.target": {
+    "other": "{n}種類"
+  },
+  "passport.badge.agents.name": "エージェントチーム",
+  "passport.badge.agents.value": {
+    "other": "使ったエージェント：{n}種類"
+  },
+  "passport.badge.agents.detail": "データ上のエージェント項目は{n}件。経路が違うだけの同じツールは1つと数えます。",
+  "passport.badge.agents.target": {
+    "other": "{n}種類"
+  },
+  "passport.card.title": "サマリーカード",
+  "passport.card.about": "あなたの旅を1枚の画像にまとめました。そのまま保存や共有ができます。",
+  "passport.card.alt": "サマリーカードのプレビュー。距離：{distance}。トークン：{tokens}。最も遠いスタンプ：{stage}。",
+  "passport.card.pending": "サマリーカードはまだ準備できていません。",
+  "passport.card.noStamp": "まだなし"
+}

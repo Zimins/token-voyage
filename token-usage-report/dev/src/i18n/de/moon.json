@@ -1,0 +1,11 @@
+{
+  "moon.moon": "Mond",
+  "moon.moon.sub": "{distance} von der Erde",
+  "moon.moon.fact": "Der Mond ist im Mittel {distance} entfernt und hat {diameter} Durchmesser. Die blassen Ringe auf dem Weg sind jeweils so groß wie die Erde: Etwa {earths} passen nebeneinander.",
+  "moon.earth": "Erde",
+  "moon.earth.sub": "{diameter} Durchmesser",
+  "moon.earth.fact": "Die Erde hat {diameter} Durchmesser. Der kleine Ring um sie ist die geostationäre Umlaufbahn, {altitude} über dem Äquator.",
+  "moon.webb": "Webb-Teleskop",
+  "moon.webb.sub": "{distance} von der Erde",
+  "moon.webb.fact": "Das James-Webb-Weltraumteleskop kreist um den Punkt L2 im System Sonne–Erde, den der kleine Ring markiert. L2 ist {distance} von der Erde entfernt, genau auf der sonnenabgewandten Seite, in der Richtung deiner Linie. Die Schleife ist ungefähr so breit wie die Umlaufbahn des Mondes."
+}

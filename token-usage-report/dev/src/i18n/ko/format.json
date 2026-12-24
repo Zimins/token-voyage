@@ -1,0 +1,10 @@
+{
+  "format.ly": "{n}광년",
+  "format.lyShort": "{n}광년",
+  "format.ld": "{n}광일",
+  "format.ldShort": "{n}광일",
+  "format.big.16": "{n}경",
+  "format.big.20": "{n}해",
+  "format.big.24": "{n}자",
+  "format.big.28": "{n}양"
+}

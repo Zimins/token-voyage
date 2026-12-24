@@ -1,0 +1,150 @@
+{
+  "story.period.all": "Depuis le début",
+  "story.period.range": "{from} – {to}",
+  "story.intro.kicker": "Token Voyage · {period}",
+  "story.intro.title": "Imprimez tous vos tokens sur une seule ligne de texte.",
+  "story.intro.note": "Un token imprimé fait environ 1 cm. La ligne commence à votre clavier.",
+  "story.empty.title": "Pas encore de tokens.",
+  "story.empty.note": "Aucune utilisation n’est enregistrée pour cette période.",
+  "story.total.context": "{period} : vous avez utilisé",
+  "story.total.contextAtLeast": "{period} : vous avez utilisé au moins",
+  "story.total.note": {
+    "one": "token ({compact})",
+    "other": "tokens ({compact})"
+  },
+  "story.total.unit": {
+    "one": "token",
+    "other": "tokens"
+  },
+  "story.total.days": {
+    "one": "{n} jour actif",
+    "other": "{n} jours actifs"
+  },
+  "story.zoom.context": "Imprimée bout à bout, votre ligne mesure",
+  "story.zoom.note": {
+    "one": "{tokens} token sur une seule ligne",
+    "many": "{tokens} de tokens sur une seule ligne",
+    "other": "Tokens sur une seule ligne : {tokens}"
+  },
+  "story.here.context": "La dernière étape franchie par votre ligne",
+  "story.here.date": "Atteinte le {date}.",
+  "story.here.dateBy": "Atteinte au plus tard le {date}.",
+  "story.here.end": "Vous avez franchi toutes les étapes de la carte.",
+  "story.here.first.context": "Votre ligne se dirige vers sa première étape",
+  "story.here.first.note": {
+    "one": "Encore {tokens} token pour y arriver.",
+    "many": "Encore {tokens} de tokens pour y arriver.",
+    "other": "Encore {tokens} tokens pour y arriver."
+  },
+  "story.here.next": "Prochaine étape",
+  "story.here.toGo": {
+    "one": "{percent} du chemin · encore {tokens} token",
+    "many": "{percent} du chemin · encore {tokens} de tokens",
+    "other": "{percent} du chemin · encore {tokens} tokens"
+  },
+  "story.here.count": "Étape {n} sur {total}",
+  "story.books.context": "Si chaque token était de la prose anglaise, cela ferait environ",
+  "story.books.novels": {
+    "one": "{n} roman",
+    "many": "{n} de romans",
+    "other": "{n} romans"
+  },
+  "story.books.pages": {
+    "one": "{n} page",
+    "many": "{n} de pages",
+    "other": "{n} pages"
+  },
+  "story.books.words": {
+    "one": "{n} mot",
+    "many": "{n} de mots",
+    "other": "{n} mots"
+  },
+  "story.books.note": "Environ {time} de lecture sans pause.",
+  "story.books.list": "Les mêmes tokens sous forme de texte",
+  "story.books.row.novels": "Romans",
+  "story.books.row.pages": "Pages",
+  "story.books.row.words": "Mots",
+  "story.books.row.characters": "Caractères",
+  "story.model.context": "Votre modèle le plus utilisé",
+  "story.model.share": "{share} de tous vos tokens",
+  "story.model.only": "Tous les tokens sont passés par ce seul modèle.",
+  "story.model.list": "Principaux modèles",
+  "story.agents.context": {
+    "one": "Votre agent le plus utilisé ({n} agent)",
+    "other": "Votre agent le plus utilisé, parmi {n}"
+  },
+  "story.agents.list": "Agents",
+  "story.records.context": "Votre journée record : {date}",
+  "story.records.onlyDay": "Tout s’est passé en une journée : {date}",
+  "story.records.hero": {
+    "one": "{tokens} token",
+    "many": "{tokens} de tokens",
+    "other": "{tokens} tokens"
+  },
+  "story.records.streak": {
+    "one": "Plus longue série : {n} jour, {from} – {to}",
+    "other": "Plus longue série : {n} jours d’affilée, {from} – {to}"
+  },
+  "story.records.best": "Record personnel",
+  "story.records.bestOf": "Record de {period}",
+  "story.records.list": "Records",
+  "story.records.row.month": "Mois record",
+  "story.records.row.active": "Jours actifs",
+  "story.records.days": {
+    "one": "{n} jour",
+    "other": "{n} jours"
+  },
+  "story.rank.context": "Votre utilisation sur 30 jours, parmi les participants",
+  "story.rank.band": "Quelque part entre le top {lo} et le top {hi}.",
+  "story.rank.list": "Ce qu’utilisent les participants",
+  "story.beyond.context": "Reculons encore. D’autres lignes s’arrêtent par ici.",
+  "story.beyond.contextPassed": "Reculons encore. Les autres lignes s’arrêtent toutes avant la fin de la vôtre.",
+  "story.beyond.contextPlain": "Continuons de reculer.",
+  "story.beyond.horizon": "L’horizon qu’aucune ligne n’a atteint",
+  "story.beyond.list": "À côté de votre ligne",
+  "story.beyond.you": "Votre ligne",
+  "story.beyond.tokens": {
+    "one": "{tokens} token",
+    "many": "{tokens} de tokens",
+    "other": "Tokens : {tokens}"
+  },
+  "story.beyond.tokensAbout": {
+    "one": "environ {tokens} token",
+    "many": "environ {tokens} de tokens",
+    "other": "Tokens : environ {tokens}"
+  },
+  "story.beyond.passed": "Dépassée",
+  "story.beyond.times": "×{n}",
+  "story.beyond.timesAbout": "environ ×{n}",
+  "story.summary.title": "Votre voyage · {period}",
+  "story.summary.hero": {
+    "one": "{tokens} token · {distance}",
+    "many": "{tokens} de tokens · {distance}",
+    "other": "{tokens} tokens · {distance}"
+  },
+  "story.summary.heroAtLeast": {
+    "one": "Au moins {tokens} token · {distance}",
+    "many": "Au moins {tokens} de tokens · {distance}",
+    "other": "Au moins {tokens} tokens · {distance}"
+  },
+  "story.summary.next": {
+    "one": "Prochaine étape : {stage} (encore {tokens} token)",
+    "many": "Prochaine étape : {stage} (encore {tokens} de tokens)",
+    "other": "Prochaine étape : {stage} (encore {tokens} tokens)"
+  },
+  "story.summary.end": "Vous avez franchi toutes les étapes de la carte.",
+  "story.summary.list": "Ce voyage",
+  "story.summary.row.stops": "Étapes franchies",
+  "story.summary.row.model": "Modèle principal",
+  "story.summary.row.busiest": "Journée record",
+  "story.summary.row.active": "Jours actifs",
+  "story.summary.stops": "{n} sur {total}",
+  "story.spoken.list": "{title} : {items}.",
+  "story.spoken.row": "{name} {value}",
+  "story.spoken.ring": "{name} ({amount}, {value})",
+  "story.actions.label": "Après le récit",
+  "story.actions.share": "Enregistrer la carte",
+  "story.actions.explore": "Explorer",
+  "story.actions.replay": "Revoir",
+  "story.actions.link": "Partager un lien"
+}

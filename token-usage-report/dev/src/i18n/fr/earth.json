@@ -1,0 +1,20 @@
+{
+  "earth.home": "Vous êtes ici",
+  "earth.home.sub": "placé selon le fuseau horaire",
+  "earth.home.subGuessed": "placé selon la langue",
+  "earth.home.fact": "Ce point est la ville principale du fuseau horaire de votre ordinateur, pas votre adresse. Le rapport lit uniquement le fuseau horaire, qui ne quitte jamais cette page.",
+  "earth.home.factGuessed": "Le fuseau horaire de votre ordinateur ne désigne aucun lieu : ce point n’est donc qu’une ville par défaut pour la langue de ce rapport. Ce n’est pas votre adresse, et rien de ce qui concerne votre position ne quitte cette page.",
+  "earth.earth": "Terre",
+  "earth.earth.sub": "{diameter} de diamètre",
+  "earth.earth.fact": "La Terre mesure {diameter} de diamètre. Votre ligne part de son sommet et file tout droit : le sol arrondi s’éloigne donc peu à peu en dessous.",
+  "earth.karman": "Ligne de Kármán",
+  "earth.karman.fact": "Par convention, l’espace commence à {altitude} au-dessus du niveau de la mer. Une ligne droite s’éloigne d’une planète ronde : à {distance} de votre bureau, votre ligne est déjà à cette hauteur.",
+  "earth.iss": "Station spatiale",
+  "earth.iss.fact": "La Station spatiale internationale vole à environ {altitude} d’altitude et fait le tour de la Terre toutes les {period}. Ici, elle se déplace {speed} fois plus vite que la vraie.",
+  "earth.iss.factStill": "La Station spatiale internationale vole à environ {altitude} d’altitude et fait le tour de la Terre toutes les {period}.",
+  "earth.geostationary": "Satellites géostationnaires",
+  "earth.geostationary.fact": "À {altitude} au-dessus de l’équateur, un satellite fait un tour par jour : il reste donc au-dessus d’un même point. Les satellites météo et de télédiffusion se trouvent sur cet anneau.",
+  "earth.altitudeSub": "{altitude} d’altitude",
+  "earth.altitude": "{distance} au-dessus du sol",
+  "earth.altitude.fact": "Votre ligne est droite et la Terre est ronde. Au bout de la ligne, à {reach} de votre bureau, le sol est {distance} plus bas."
+}

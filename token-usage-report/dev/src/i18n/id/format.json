@@ -1,0 +1,15 @@
+{
+  "format.ly": {
+    "other": "{n} tahun cahaya"
+  },
+  "format.lyShort": "{n} tahun cahaya",
+  "format.ld": {
+    "other": "{n} hari cahaya"
+  },
+  "format.ldShort": "{n} hari cahaya",
+  "format.big.15": "{n} kuadriliun",
+  "format.big.18": "{n} kuintiliun",
+  "format.big.21": "{n} sekstiliun",
+  "format.big.24": "{n} septiliun",
+  "format.big.27": "{n} oktiliun"
+}

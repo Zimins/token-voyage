@@ -1,0 +1,12 @@
+{
+  "street.street": "The street outside",
+  "street.streetFact": "Each garden along the street is {distance} wide: the line needs {tokens} tokens to pass one.",
+  "street.park": "Park",
+  "street.parkFact": "From gate to gate the park is {distance} across: the line needs {tokens} tokens to cross it.",
+  "street.road": "Onto the road",
+  "street.roadFact": "After {distance} the line reaches the next road and runs down the middle of it: {tokens} tokens so far.",
+  "street.walk": "{duration} on foot",
+  "street.walkFact": "At an easy walking pace this spot is {duration} from your desk: {distance}, or {tokens} tokens of line.",
+  "street.sourceTypical": "an archetype neighbourhood, not a map of yours",
+  "street.sourceWalk": "an unhurried walking pace"
+}

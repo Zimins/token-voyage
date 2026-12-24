@@ -1,0 +1,102 @@
+/* 여권 패널. 자기 클래스는 .passport · .passport__… 로 시작한다.
+   그림(.passport__art)은 캔버스이고, 네온 번짐이 잘리지 않게 그림보다 조금 크다 → 음수 여백으로 간격을 되찾는다. */
+.passport { display: grid; gap: 30px; padding-bottom: 16px; min-width: 0; overflow-wrap: anywhere; }
+.passport__art { display: block; flex: none; aspect-ratio: 1; }
+.passport__art--hero { width: 212px; height: 212px; margin: -10px; }
+.passport__art--stamp { width: 124px; height: 124px; margin: -4px 0 -3px; }
+.passport__art--lock { width: 64px; height: 64px; }
+.passport__art--badge { width: 104px; height: 104px; margin: -6px -2px; }
+
+/* 표지 */
+.passport__cover { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 8px 30px; align-items: center; padding: 22px 28px; border: 1px solid var(--border); border-radius: 20px;
+  background: radial-gradient(120% 150% at 0% 0%, rgba(53, 201, 255, 0.11), rgba(53, 201, 255, 0) 62%), rgba(255, 255, 255, 0.025); }
+[dir="rtl"] .passport__cover { background: radial-gradient(120% 150% at 100% 0%, rgba(53, 201, 255, 0.11), rgba(53, 201, 255, 0) 62%), rgba(255, 255, 255, 0.025); }
+.passport__hero { display: grid; place-items: center; }
+.passport__facts { min-width: 0; }
+.passport__headline { margin: 0; font-size: inherit; font-weight: inherit; }
+.passport__eyebrow { display: block; font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+/* 한글 · 가나 · 한자에는 대문자가 없다: 대문자 꾸밈이 섞여 있는 낱말만 바꾸지 않게 한다 ("Token 总量" → "TOKEN 总量") */
+.tv-ui:is(:lang(ko), :lang(ja), :lang(zh)) .passport__eyebrow { text-transform: none; }
+.passport__reach { display: block; margin: 2px 0 0; font-size: clamp(30px, 5.4vw, 46px); line-height: 1.1; font-weight: 800; letter-spacing: -0.02em; color: var(--line); text-shadow: 0 0 22px rgba(53, 201, 255, 0.45); overflow-wrap: anywhere; }
+.passport__total { margin: 4px 0 0; font-size: 17px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.passport__period { margin: 8px 0 0; font-size: 13px; color: var(--muted); max-width: 60ch; }
+.passport__empty { margin: 10px 0 0; color: var(--amber); max-width: 52ch; }
+.passport__line { margin: 12px 0 0; display: flex; flex-wrap: wrap; gap: 2px 12px; align-items: baseline; }
+.passport__line-main { font-weight: 600; }
+.passport__line-sub { font-size: 13px; color: var(--muted); }
+.passport__next { margin: 14px 0 0; padding-top: 14px; border-top: 1px solid var(--border); }
+.passport__next-name { margin: 0 0 8px; font-weight: 700; }
+.passport__next-have { margin: 6px 0 0; font-size: 12px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.passport__next-gap { margin: 4px 0 0; display: flex; flex-wrap: wrap; gap: 2px 12px; align-items: baseline; }
+.passport__next-togo { font-size: 18px; font-weight: 700; color: var(--line); }
+.passport__next-at { font-size: 13px; color: var(--muted); }
+.passport__actions { margin-top: 16px; display: flex; flex-wrap: wrap; gap: 10px 18px; align-items: center; }
+.passport__share { display: inline-flex; align-items: center; gap: 8px; min-height: 40px; font-weight: 600; }
+.passport__tally { margin: 0; display: flex; flex-wrap: wrap; gap: 2px 14px; font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; }
+
+/* 진행 막대 (장식: 같은 내용이 옆의 글자에 있다) */
+.passport__bar { height: 8px; border-radius: 999px; background: rgba(255, 255, 255, 0.09); overflow: hidden; }
+.passport__bar-fill { display: block; height: 100%; min-width: 6px; border-radius: 999px; background: linear-gradient(90deg, var(--line-glow), var(--line)); box-shadow: 0 0 12px rgba(53, 201, 255, 0.7); }
+[dir="rtl"] .passport__bar-fill { background: linear-gradient(270deg, var(--line-glow), var(--line)); }
+.passport__bar--thin { height: 4px; margin: 7px 0 5px; }
+.passport__badge:not(.is-earned) .passport__bar-fill { background: var(--muted); box-shadow: none; }
+.passport__badge--gold .passport__bar-fill { background: linear-gradient(90deg, #c98a1b, var(--gold)); box-shadow: 0 0 10px rgba(255, 211, 106, 0.6); }
+
+/* 플렉스 칸이 된 span · h4 는 base.css 의 plaintext 규칙(p · li …) 밖이다: 아직 번역되지 않아 영어로 보이는 문장이 오른쪽→왼쪽 언어에서 뒤집히지 않게 한다. */
+.passport__line > span, .passport__next-gap > *, .passport__tally > span, .passport__stamp > span, .passport__lock-at, .passport__badge-name, .passport__badge-name > span, .passport__badge-meta > span, .passport__eyebrow, .passport__reach { unicode-bidi: plaintext; }
+
+/* 구획 */
+.passport__section { min-width: 0; }
+.passport__section-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 2px 12px; margin: 0 0 4px; }
+.passport__section-title { margin: 0; font-size: 20px; font-weight: 800; }
+.passport__section-count { margin: 0; font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.passport__lede { margin: 0 0 14px; font-size: 14px; color: var(--muted); max-width: 60ch; }
+.passport__sub { margin: 24px 0 2px; font-size: 15px; font-weight: 700; }
+.passport__note { margin: 18px 0 0; font-size: 12.5px; color: var(--muted); max-width: 72ch; }
+.passport__chip { display: inline-block; padding: 1px 8px; border: 1px solid rgba(191, 243, 255, 0.5); border-radius: 999px; font-size: 11px; font-weight: 700; line-height: 1.5; color: var(--line); white-space: nowrap; }
+.passport__chip--gold { border-color: rgba(255, 211, 106, 0.65); color: var(--gold); }
+
+/* 스탬프 */
+.passport__stamps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(132px, 1fr)); gap: 16px 6px; }
+.passport__stamp { display: flex; flex-direction: column; align-items: center; gap: 2px; min-width: 0; text-align: center; }
+.passport__stamp-name { font-size: 13px; font-weight: 650; line-height: 1.25; overflow-wrap: anywhere; text-wrap: balance; }
+.passport__stamp-detail { font-size: 12px; line-height: 1.3; color: var(--muted); font-variant-numeric: tabular-nums; text-wrap: balance; }
+.passport__stamp--next .passport__chip { margin: 0 0 3px; }
+.passport__stamp-detail--gap { color: var(--line); font-weight: 600; }
+.passport__locked { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(70px, 1fr)); gap: 8px 2px; }
+.passport__lock { display: flex; flex-direction: column; align-items: center; min-width: 0; }
+.passport__lock-at { font-size: 11px; line-height: 1.3; color: var(--muted); text-align: center; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+
+/* 배지 */
+.passport__badges { list-style: none; margin: 10px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 380px), 1fr)); gap: 10px; }
+.passport__badge { display: flex; align-items: center; gap: 10px; min-width: 0; padding: 8px 18px 8px 6px; border: 1px solid var(--border); border-radius: 16px; background: rgba(255, 255, 255, 0.025); }
+[dir="rtl"] .passport__badge { padding: 8px 6px 8px 18px; }
+.passport__badge--gold { border-color: rgba(255, 211, 106, 0.55); background: linear-gradient(135deg, rgba(255, 211, 106, 0.11), rgba(255, 255, 255, 0.02) 62%); box-shadow: inset 0 0 26px rgba(255, 211, 106, 0.07); }
+.passport__badge-text { flex: 1; min-width: 0; }
+.passport__badge-name { margin: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; font-size: 15px; font-weight: 700; }
+.passport__badge-value { margin: 2px 0 0; font-size: 14px; overflow-wrap: anywhere; font-variant-numeric: tabular-nums; }
+.passport__badge-detail { margin: 2px 0 0; font-size: 12px; color: var(--muted); }
+.passport__badge-meta { margin: 5px 0 0; display: flex; flex-wrap: wrap; gap: 0 12px; font-size: 12px; line-height: 1.45; color: var(--muted); font-variant-numeric: tabular-nums; }
+.passport__badge-next { margin: 0; font-size: 12px; line-height: 1.45; color: var(--muted); font-variant-numeric: tabular-nums; }
+.passport__badge-tier { color: var(--fg); font-weight: 600; }
+.passport__badge:not(.is-earned) .passport__badge-name, .passport__badge:not(.is-earned) .passport__badge-value { color: var(--muted); }
+.passport__badge:not(.is-earned) .passport__badge-tier { color: var(--muted); }
+
+/* 요약 카드 */
+.passport__card { display: flex; flex-wrap: wrap; align-items: center; gap: 18px 30px; padding: 20px 26px; border: 1px solid var(--border); border-radius: 20px; background: rgba(255, 255, 255, 0.025); }
+.passport__card-text { flex: 1 1 260px; min-width: 0; }
+.passport__card-image { flex: none; width: min(230px, 100%); height: auto; border: 1px solid var(--border); border-radius: 14px; box-shadow: 0 14px 40px rgba(0, 0, 0, 0.5); }
+.passport__card-blank { flex: none; width: 150px; aspect-ratio: 4 / 5; margin: 0; display: grid; place-items: center; padding: 12px; border: 1px dashed var(--border); border-radius: 14px; font-size: 12.5px; color: var(--muted); text-align: center; }
+
+@media (max-width: 720px) {
+  .passport { gap: 26px; }
+  .passport__cover { grid-template-columns: minmax(0, 1fr); padding: 14px 18px 20px; gap: 0; }
+  .passport__art--hero { width: 184px; height: 184px; margin: -8px; }
+  .passport__art--stamp { width: 110px; height: 110px; }
+  .passport__art--badge { width: 92px; height: 92px; }
+  .passport__stamps { grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); gap: 14px 4px; }
+  .passport__locked { grid-template-columns: repeat(auto-fill, minmax(64px, 1fr)); }
+  .passport__art--lock { width: 60px; height: 60px; }
+  .passport__badge { padding: 8px 14px 8px 4px; gap: 6px; }
+  .passport__card { padding: 18px; }
+}

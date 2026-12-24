@@ -1,0 +1,40 @@
+{
+  "format.ly": {
+    "one": "{n} année-lumière",
+    "many": "{n} d’années-lumière",
+    "other": "{n} années-lumière"
+  },
+  "format.lyShort": {
+    "one": "{n} al",
+    "other": "{n} al"
+  },
+  "format.ld": {
+    "one": "{n} jour-lumière",
+    "many": "{n} de jours-lumière",
+    "other": "{n} jours-lumière"
+  },
+  "format.ldShort": {
+    "one": "{n} jl",
+    "other": "{n} jl"
+  },
+  "format.big.15": {
+    "one": "{n} billiard",
+    "other": "{n} billiards"
+  },
+  "format.big.18": {
+    "one": "{n} trillion",
+    "other": "{n} trillions"
+  },
+  "format.big.21": {
+    "one": "{n} trilliard",
+    "other": "{n} trilliards"
+  },
+  "format.big.24": {
+    "one": "{n} quatrillion",
+    "other": "{n} quatrillions"
+  },
+  "format.big.27": {
+    "one": "{n} quatrilliard",
+    "other": "{n} quatrilliards"
+  }
+}

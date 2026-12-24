@@ -1,0 +1,32 @@
+{
+  "reach.you": "Deine Reichweite",
+  "reach.ringSub": {
+    "one": "{tokens} Token · {distance}",
+    "other": "{tokens} Tokens · {distance}"
+  },
+  "reach.ringSubEstimate": {
+    "one": "etwa {tokens} Token · {distance} (Schätzung)",
+    "other": "etwa {tokens} Tokens · {distance} (Schätzung)"
+  },
+  "reach.fact.stage": {
+    "one": "Eine Linie aus {tokens} Token reicht bis hierher: {distance}.",
+    "other": "Eine Linie aus {tokens} Tokens reicht bis hierher: {distance}."
+  },
+  "reach.fact.stageReached": {
+    "one": "Eine Linie aus {tokens} Token reicht bis hierher: {distance}. Deine Linie ist am {date} hier vorbeigekommen.",
+    "other": "Eine Linie aus {tokens} Tokens reicht bis hierher: {distance}. Deine Linie ist am {date} hier vorbeigekommen."
+  },
+  "reach.fact.stageReachedBy": {
+    "one": "Eine Linie aus {tokens} Token reicht bis hierher: {distance}. Deine Linie ist spätestens am {date} hier vorbeigekommen.",
+    "other": "Eine Linie aus {tokens} Tokens reicht bis hierher: {distance}. Deine Linie ist spätestens am {date} hier vorbeigekommen."
+  },
+  "reach.fact.ring": {
+    "one": "Eine Linie aus {tokens} Token würde hier enden: {distance}.",
+    "other": "Eine Linie aus {tokens} Tokens würde hier enden: {distance}."
+  },
+  "reach.fact.ringEstimate": {
+    "one": "Eine Linie aus etwa {tokens} Token würde hier enden: {distance}. Die Zahl der Tokens ist eine Schätzung.",
+    "other": "Eine Linie aus etwa {tokens} Tokens würde hier enden: {distance}. Die Zahl der Tokens ist eine Schätzung."
+  },
+  "reach.ringKicker": "{kind} · {basis}"
+}

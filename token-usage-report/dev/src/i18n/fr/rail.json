@@ -1,0 +1,27 @@
+{
+  "rail.label": "Altitude : rayon visible",
+  "rail.value.about": "{distance}, à peu près ici : {stage}",
+  "rail.value.past": "{distance}, plus loin que : {stage}",
+  "rail.value.short": "{distance}, moins loin que : {stage}",
+  "rail.near.about": "À peu près ici : {stage}",
+  "rail.near.past": "Plus loin que : {stage}",
+  "rail.near.short": "Moins loin que : {stage}",
+  "rail.stageReached": "{distance} · atteinte le {date}",
+  "rail.stageReachedBy": "{distance} · atteinte au plus tard le {date}",
+  "rail.stageNext": {
+    "one": "{distance} · prochaine étape, encore {tokens} token",
+    "many": "{distance} · prochaine étape, encore {tokens} de tokens",
+    "other": "{distance} · prochaine étape, encore {tokens} tokens"
+  },
+  "rail.stageAhead": "{distance} · pas encore atteinte",
+  "rail.ring": {
+    "one": "{tokens} token · {distance}",
+    "many": "{tokens} de tokens · {distance}",
+    "other": "{tokens} tokens · {distance}"
+  },
+  "rail.ringEstimate": {
+    "one": "environ {tokens} token · {distance} (estimation)",
+    "many": "environ {tokens} de tokens · {distance} (estimation)",
+    "other": "environ {tokens} tokens · {distance} (estimation)"
+  }
+}

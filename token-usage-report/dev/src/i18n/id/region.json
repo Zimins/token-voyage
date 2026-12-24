@@ -1,0 +1,13 @@
+{
+  "region.city": "Kota Anda",
+  "region.pair": "Kota lain",
+  "region.pair.sub": "{height} di bawah garis",
+  "region.drop": "Permukaan tanah: {height} di bawah",
+  "region.mark.marathon": "Satu maraton",
+  "region.fact.city": "Kota ini rekaan, lebarnya sekitar {width}. Token Voyage hanya membaca zona waktu Anda, tidak pernah lokasi Anda, jadi yang digambar di tempat kota Anda adalah kota contoh.",
+  "region.fact.pair": "Garisnya lurus dan Bumi bulat. Setelah {distance}, permukaan tanah sudah melengkung {height} di bawah garis.",
+  "region.fact.drop": "Pada jarak {distance} dari keyboard Anda, permukaan tanah berada {height} di bawah garis. Garis tetap lurus sementara Bumi melengkung menjauh.",
+  "region.fact.marathon": "Panjang maraton {length}. Garis Anda melewati jarak itu pada {tokens} token dari keyboard Anda.",
+  "region.fact.pairAhead": "Bumi bulat dan garisnya lurus. Garis yang mencapai tempat sejauh ini, {distance}, akan berada {height} di atas permukaan tanah di sini.",
+  "region.source": "Token Voyage: negeri contoh yang dibuat dari seed tetap, bukan peta"
+}

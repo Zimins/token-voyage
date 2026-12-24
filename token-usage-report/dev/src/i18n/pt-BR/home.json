@@ -1,0 +1,10 @@
+{
+  "home.home": "Casa",
+  "home.homeFact": "Uma casa térrea típica, com {width} de largura. O relatório não conhece sua casa de verdade, então esta fica no lugar dela.",
+  "home.wall": "Fora da casa",
+  "home.wallFact": "A linha sai da casa a {distance} da tela: {tokens} tokens, cerca de {pages} páginas de um livro de bolso.",
+  "home.gate": "Portão do jardim",
+  "home.gateFact": "No portão do jardim, a linha tem {distance}: {tokens} tokens, cerca de {pages} páginas de um livro de bolso.",
+  "home.sourceTypical": "uma casa de exemplo, não o seu endereço",
+  "home.sourcePages": "uma regra aproximada para prosa em inglês"
+}

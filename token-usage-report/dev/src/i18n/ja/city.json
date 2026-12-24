@@ -1,0 +1,11 @@
+{
+  "city.downtown": "中心街",
+  "city.river": "川",
+  "city.mark.burj": "横に倒したブルジュ・ハリファ",
+  "city.mark.everest": "横に倒したエベレスト",
+  "city.fact.downtown": "この街は架空の街です。近くの世界は、お住まいの場所の地図ではなく、典型的な姿を描いたものです。いちばん高い塔の高さは{height}で、{tokens}トークンの線と同じ長さです。",
+  "city.fact.river": "このあたりの川幅は約{width}です。{tokens}トークンの線があれば、向こう岸に届きます。",
+  "city.fact.burj": "世界一高い建物の高さは{length}です。あなたの線に沿って横に倒すと、キーボードから{tokens}トークンのこの位置で終わります。",
+  "city.fact.everest": "エベレストの山頂は海抜{length}です。その高さをあなたの線に沿って横に倒すと、キーボードから{tokens}トークンのこの位置で終わります。",
+  "city.source": "Token Voyage：固定のシード値から生成した典型的な街であり、地図ではありません"
+}

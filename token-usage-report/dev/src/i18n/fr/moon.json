@@ -1,0 +1,11 @@
+{
+  "moon.moon": "Lune",
+  "moon.moon.sub": "à {distance} de la Terre",
+  "moon.moon.fact": "La Lune est à {distance} en moyenne et mesure {diameter} de diamètre. Les anneaux pâles sur le trajet ont chacun la taille de la Terre : on peut en aligner environ {earths} côte à côte.",
+  "moon.earth": "Terre",
+  "moon.earth.sub": "{diameter} de diamètre",
+  "moon.earth.fact": "La Terre mesure {diameter} de diamètre. Le petit anneau qui l’entoure est l’orbite géostationnaire, à {altitude} au-dessus de l’équateur.",
+  "moon.webb": "Télescope Webb",
+  "moon.webb.sub": "à {distance} de la Terre",
+  "moon.webb.fact": "Le télescope spatial James-Webb tourne autour du point L2 du système Soleil–Terre, marqué par le petit anneau. L2 est à {distance} de la Terre, exactement à l’opposé du Soleil, dans la direction de votre ligne. La boucle est à peu près aussi large que l’orbite de la Lune."
+}

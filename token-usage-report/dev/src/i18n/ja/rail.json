@@ -1,0 +1,15 @@
+{
+  "rail.label": "高度：表示半径",
+  "rail.value.about": "{distance}、およそこの距離：{stage}",
+  "rail.value.past": "{distance}、超えた距離：{stage}",
+  "rail.value.short": "{distance}、まだ届かない距離：{stage}",
+  "rail.near.about": "およそこの距離：{stage}",
+  "rail.near.past": "超えた距離：{stage}",
+  "rail.near.short": "まだ届かない距離：{stage}",
+  "rail.stageReached": "{distance}・{date}に到達",
+  "rail.stageReachedBy": "{distance}・{date}までに到達",
+  "rail.stageNext": "{distance}・次の目的地、あと{tokens}トークン",
+  "rail.stageAhead": "{distance}・未到達",
+  "rail.ring": "{tokens}トークン・{distance}",
+  "rail.ringEstimate": "約{tokens}トークン・{distance}（推定）"
+}

@@ -1,0 +1,13 @@
+{
+  "region.city": "Your city",
+  "region.pair": "The other city",
+  "region.pair.sub": "{height} below the line",
+  "region.drop": "Ground: {height} below",
+  "region.mark.marathon": "A marathon",
+  "region.fact.city": "This city is invented, about {width} across. Token Voyage reads only your time zone, never your location, so it draws an archetype where your city would be.",
+  "region.fact.pair": "The line is straight and the Earth is round. After {distance}, the ground has already curved {height} away below the line.",
+  "region.fact.drop": "{distance} from your keyboard, the ground is {height} below the line. The line stays straight while the Earth curves away.",
+  "region.fact.marathon": "A marathon is {length} long. Your line passed that mark {tokens} tokens from your keyboard.",
+  "region.fact.pairAhead": "The Earth is round and the line is straight. A line that reached this far, {distance}, would be {height} above the ground here.",
+  "region.source": "Token Voyage: an archetypal country generated from a fixed seed, not a map"
+}

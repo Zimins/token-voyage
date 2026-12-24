@@ -1,0 +1,12 @@
+{
+  "street.street": "الشارع أمام المنزل",
+  "street.streetFact": "عرض كل حديقة على طول الشارع {distance}: يحتاج السطر إلى {tokens} رمز ليتجاوز واحدة منها.",
+  "street.park": "المتنزه",
+  "street.parkFact": "عرض المتنزه من بوابة إلى بوابة {distance}: يحتاج السطر إلى {tokens} رمز ليعبره.",
+  "street.road": "إلى الطريق",
+  "street.roadFact": "بعد {distance} يصل السطر إلى الطريق التالي ويمتد في منتصفه: {tokens} رمز حتى الآن.",
+  "street.walk": "{duration} سيرًا على الأقدام",
+  "street.walkFact": "المدة من مكتبك إلى هنا بمشي مريح: {duration}. المسافة {distance}، أي {tokens} رمز من السطر.",
+  "street.sourceTypical": "حيّ افتراضي، وليس خريطة لحيّك",
+  "street.sourceWalk": "مشي غير مستعجل"
+}

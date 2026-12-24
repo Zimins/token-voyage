@@ -1,0 +1,29 @@
+{
+  "signals.meta.title": "다른 사람들의 토큰 신호",
+  "signals.meta.text": "다른 사람들이 2026년에 쓴 AI 토큰은 어디까지 닿았을까요? 책상에서 우주까지 오가며 신호를 찾아보세요.",
+  "signals.title": "다른 사람들의 신호",
+  "signals.loading": "신호를 찾는 중…",
+  "signals.count": "신호 {n}개를 찾았습니다.",
+  "signals.empty": "아직 공개된 신호가 없습니다. 리포트에서 링크를 만들 때 ‘다른 사람들의 신호’에 표시하면 여기에 나타납니다.",
+  "signals.error": "신호를 불러오지 못했습니다.",
+  "signals.retry": "다시 시도",
+  "signals.list": "신호 목록",
+  "signals.kind": "다른 사람의 신호",
+  "signals.name": "약 {tokens} 토큰",
+  "signals.fact": "토큰 하나를 1cm로 치면 {distance}입니다.",
+  "signals.models": "많이 쓴 모델: {models}",
+  "signals.go": "이 신호로 가기",
+  "signals.note": "신호로 표시하기를 고른 사람만 보입니다. 이름은 없고, 토큰 수는 어림한 값이며, 방향에는 뜻이 없습니다.",
+  "signals.home": "신호로",
+  "signals.homeTitle": "신호가 가장 많은 곳으로 가기",
+  "signals.guide": "빛나는 점 하나가 한 사람의 신호입니다. 스크롤하면 책상과 우주 사이를 오가고, 점을 누르면 자세히 볼 수 있습니다.",
+  "signals.guideTouch": "빛나는 점 하나가 한 사람의 신호입니다. 위아래로 밀면 책상과 우주 사이를 오가고, 점을 누르면 자세히 볼 수 있습니다.",
+  "signals.hint.swipe": "한 손가락으로 위아래로 밀면 이동, 옆으로 밀면 둘러보기",
+  "signals.hint.keys": "키보드: + 와 − 로 확대·축소, 방향키로 시점 돌리기, 0 으로 신호가 많은 곳으로",
+  "signals.view.here": {
+    "other": "이 화면에 신호 {n}개"
+  },
+  "signals.view.beyond": "신호는 더 먼 곳에 있습니다",
+  "signals.view.within": "신호는 모두 저 안쪽에 있습니다",
+  "signals.view.none": "이 근처에는 신호가 없습니다"
+}

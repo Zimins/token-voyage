@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Token Voyage: your 2026 AI tokens, from your desk into space</title>
+<meta name="description" content="A skill for Claude Code and Codex that adds up the tokens AI agents used on your computer in 2026 and shows them as a 3D report.">
+<link rel="canonical" href="{{BASE}}/en">
+<link rel="alternate" hreflang="ko" href="{{BASE}}/">
+<link rel="alternate" hreflang="en" href="{{BASE}}/en">
+<link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Token Voyage">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Token Voyage: your 2026 AI tokens, from your desk into space">
+<meta property="og:description" content="A skill for Claude Code and Codex that adds up the tokens AI agents used on your computer in 2026 and shows them as a 3D report.">
+<meta property="og:url" content="{{BASE}}/en">
+<meta property="og:image" content="{{BASE}}/img/og-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Rings around the Earth. The end of the line is 17,200 miles out">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#05060a">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header><strong>Token Voyage</strong><nav><a href="/signals">Signals from others</a><a href="https://github.com/Zimins/token-voyage">GitHub</a><a href="/" lang="ko" hreflang="ko">한국어</a></nav></header>
+<main>
+<h1>If you printed your 2026 AI tokens in one line, how far would it reach?</h1>
+<p class="lead">This skill collects what AI agents such as Claude Code, Codex and Gemini CLI logged on your computer in 2026 and turns it into a 3D report. Each token is 1 cm. The line starts at your desk, and you follow it past your street and around the Earth to wherever it ends.</p>
+<div class="actions"><a class="btn btn--main" href="#install">Install</a><a class="btn" href="/demo/">See a sample report</a></div>
+<figure>
+<a href="/demo/"><img src="/img/earth-en.webp" alt="Rings around the Earth. The end of the line is 17,200 miles out" width="2400" height="1260"></a>
+<div class="pair"><a href="/demo/"><img src="/img/desk-en.webp" alt="A glowing line of characters leaves a laptop on a desk. 2.8 billion tokens" width="1600" height="840" loading="lazy"></a><a href="/demo/"><img src="/img/home-en.webp" alt="The line passes over a house and garden at night" width="1600" height="840" loading="lazy"></a></div>
+<figcaption>A sample made from invented data. Select the picture to explore it yourself.</figcaption>
+</figure>
+
+<section id="install">
+<h2>Tell your AI to install it</h2>
+<p>Paste this into Claude Code or Codex. The agent reads <a href="/llms.txt">llms.txt</a>, installs the skill and runs it. You need Node.js 18 or newer.</p>
+<div class="copy first"><pre class="wrap" tabindex="0">Read {{BASE}}/llms.txt, install the token-usage-report skill, then run it and show me my report.</pre><button type="button" data-copy="Copied">Copy</button></div>
+<h3>Install it yourself</h3>
+<p>One line in the terminal. For Claude Code on macOS and Linux:</p>
+<div class="copy"><pre tabindex="0">curl -fsSL {{BASE}}/token-usage-report.zip -o /tmp/token-usage-report.zip &amp;&amp; mkdir -p ~/.claude/skills &amp;&amp; unzip -oq /tmp/token-usage-report.zip -d ~/.claude/skills</pre><button type="button" data-copy="Copied">Copy</button></div>
+<h3>Codex</h3>
+<div class="copy"><pre tabindex="0">curl -fsSL {{BASE}}/token-usage-report.zip -o /tmp/token-usage-report.zip &amp;&amp; mkdir -p ~/.codex/skills &amp;&amp; unzip -oq /tmp/token-usage-report.zip -d ~/.codex/skills</pre><button type="button" data-copy="Copied">Copy</button></div>
+<h3>Windows (PowerShell, Claude Code)</h3>
+<div class="copy"><pre tabindex="0">$zip = "$env:TEMP\token-usage-report.zip"; Invoke-WebRequest {{BASE}}/token-usage-report.zip -OutFile $zip; Expand-Archive $zip "$env:USERPROFILE\.claude\skills" -Force</pre><button type="button" data-copy="Copied">Copy</button></div>
+<h3>Use it</h3>
+<p>In a new session, ask “How many tokens did I use in 2026?” You can also type <code>/token-usage-report</code> (in Codex: <code>$token-usage-report</code>). The report opens in your browser after 10 to 30 seconds. The text in the terminal is Korean. The report itself follows your browser’s language.</p>
+</section>
+
+<section>
+<h2>What is in the report</h2>
+<ul>
+<li><b>Story and Explore.</b> A trip from your desk into space. You can also zoom and look around freely.</li>
+<li><b>Passport.</b> A stamp for every place your line reaches.</li>
+<li><b>Data.</b> Tokens and cost by month, day, agent and model, with CSV export.</li>
+<li><b>Share link.</b> One button makes a web link to your voyage, and you can send it by email. You can also save a summary card as an image and an MP4 video.</li>
+<li><b>14 languages.</b> English, Korean, Japanese, Chinese, Spanish, French, German and more.</li>
+</ul>
+</section>
+
+<section>
+<h2>Share a link, and find signals from others</h2>
+<p>The share button in the report makes a web link. Paste it anywhere or send it by email. Whoever opens it sees your 3D voyage without installing anything. The voyages of people who chose to be shown float in space as signals without names.</p>
+<div class="actions"><a class="btn" href="/signals">Look for signals</a></div>
+</section>
+
+<section>
+<h2>Everything is counted on your computer</h2>
+<p>Making and opening the report sends no usage data anywhere.</p>
+<ul>
+<li><b>The ranking is optional.</b> Only when you press the button on the Rank screen do the model names, tokens per model for 30 days and a random ID go to this site. You can delete them on the same screen at any time.</li>
+<li><b>Share links are optional too.</b> Only when you create a link in the report do the model names, the tokens per model for 2026 and, if you like, a name go online. Dates, agents and costs do not, and you can delete the link at any time.</li>
+<li><b>What it does not ask for.</b> No e-mail address or account. The <a href="/privacy.md">privacy text</a> has the details, including what connection logs contain.</li>
+<li><b>To leave it out.</b> Run with <code>--no-ranking</code> to make a report without the ranking and share links.</li>
+</ul>
+</section>
+
+<section>
+<h2>Reading the numbers</h2>
+<ul>
+<li><b>Only 2026 is counted.</b> From 1 January to 31 December.</li>
+<li><b>Only this computer is counted.</b> Usage on other computers and on the web (claude.ai, ChatGPT) is not included.</li>
+<li><b>Some tools cannot be counted.</b> Cursor, Windsurf, Copilot Chat and a few others do not keep full token records, so they are not in the total.</li>
+<li><b>On the first run, much of the past can be missing.</b> By default Claude Code deletes conversations after 30 days, so most of what you used before that cannot be counted. After the first run, running it at least every 30 days keeps the record complete.</li>
+<li><b>Costs are estimates.</b> They use API prices, so they differ from what a subscription costs.</li>
+<li><b>The code is open.</b> See what is counted and how on <a href="https://github.com/Zimins/token-voyage">GitHub</a>. Pull requests are welcome.</li>
+</ul>
+</section>
+</main>
+<footer>
+<p>Operated by Lightsoft · <a href="/llms.txt">llms.txt</a> · <a href="/privacy.md">Privacy</a> · <a href="/readme.md">README</a> · <a href="https://github.com/Zimins/token-voyage">GitHub</a> · <a href="/token-usage-report.zip">token-usage-report.zip</a> ({{SIZE}})</p>
+<p>SHA-256 <code>{{SHA256}}</code></p>
+</footer>
+<script src="/copy.js"></script>
+</body>
+</html>

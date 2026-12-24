@@ -1,0 +1,118 @@
+{
+  "story.period.all": "Sepanjang waktu",
+  "story.period.range": "{from} – {to}",
+  "story.intro.kicker": "Token Voyage · {period}",
+  "story.intro.title": "Cetak semua token menjadi satu garis teks.",
+  "story.intro.note": "Satu token kira-kira 1 cm hasil cetak. Garisnya dimulai dari keyboard Anda.",
+  "story.empty.title": "Belum ada token.",
+  "story.empty.note": "Tidak ada pemakaian yang tercatat untuk periode ini.",
+  "story.total.context": "{period}: Anda memakai",
+  "story.total.contextAtLeast": "{period}: Anda memakai setidaknya",
+  "story.total.note": "token ({compact})",
+  "story.total.unit": {
+    "other": "token"
+  },
+  "story.total.days": {
+    "other": "{n} hari aktif"
+  },
+  "story.zoom.context": "Dicetak sambung-menyambung, panjang garis Anda",
+  "story.zoom.note": {
+    "other": "{tokens} token dalam satu garis"
+  },
+  "story.here.context": "Perhentian terakhir yang dilewati garis Anda",
+  "story.here.date": "Tercapai pada {date}.",
+  "story.here.dateBy": "Tercapai paling lambat {date}.",
+  "story.here.end": "Anda telah melewati semua perhentian di peta.",
+  "story.here.first.context": "Garis Anda menuju perhentian pertamanya",
+  "story.here.first.note": {
+    "other": "{tokens} token lagi untuk sampai di sana."
+  },
+  "story.here.next": "Perhentian berikutnya",
+  "story.here.toGo": {
+    "other": "{percent} ditempuh · {tokens} token lagi"
+  },
+  "story.here.count": "Perhentian {n} dari {total}",
+  "story.books.context": "Andai setiap token adalah prosa bahasa Inggris, itu kira-kira",
+  "story.books.novels": {
+    "other": "{n} novel"
+  },
+  "story.books.pages": {
+    "other": "{n} halaman"
+  },
+  "story.books.words": {
+    "other": "{n} kata"
+  },
+  "story.books.note": "Sekitar {time} membaca tanpa henti.",
+  "story.books.list": "Token yang sama dalam bentuk teks",
+  "story.books.row.novels": "Novel",
+  "story.books.row.pages": "Halaman",
+  "story.books.row.words": "Kata",
+  "story.books.row.characters": "Karakter",
+  "story.model.context": "Model yang paling sering Anda pakai",
+  "story.model.share": "{share} dari semua token Anda",
+  "story.model.only": "Semua token melewati satu model ini.",
+  "story.model.list": "Model teratas",
+  "story.agents.context": {
+    "other": "Dari {n} agen, yang paling sering Anda pakai"
+  },
+  "story.agents.list": "Agen",
+  "story.records.context": "Hari tersibuk Anda: {date}",
+  "story.records.onlyDay": "Semuanya terjadi dalam satu hari: {date}",
+  "story.records.hero": {
+    "other": "{tokens} token"
+  },
+  "story.records.streak": {
+    "other": "Rentetan terpanjang: {n} hari, {from} – {to}"
+  },
+  "story.records.best": "Rekor pribadi",
+  "story.records.bestOf": "Rekor {period}",
+  "story.records.list": "Rekor",
+  "story.records.row.month": "Bulan tersibuk",
+  "story.records.row.active": "Hari aktif",
+  "story.records.days": {
+    "other": "{n} hari"
+  },
+  "story.rank.context": "Pemakaian 30 hari Anda, di antara para peserta",
+  "story.rank.band": "Berada di antara {lo} teratas dan {hi} teratas.",
+  "story.rank.list": "Yang dipakai para peserta",
+  "story.beyond.context": "Mundur lebih jauh. Garis-garis lain berakhir di sini.",
+  "story.beyond.contextPassed": "Mundur lebih jauh. Semua garis lain berakhir di dalam garis Anda.",
+  "story.beyond.contextPlain": "Terus mundur.",
+  "story.beyond.horizon": "Cakrawala yang belum dicapai garis mana pun",
+  "story.beyond.list": "Dibandingkan garis Anda",
+  "story.beyond.you": "Garis Anda",
+  "story.beyond.tokens": {
+    "other": "{tokens} token"
+  },
+  "story.beyond.tokensAbout": {
+    "other": "sekitar {tokens} token"
+  },
+  "story.beyond.passed": "Terlewati",
+  "story.beyond.times": "{n}×",
+  "story.beyond.timesAbout": "sekitar {n}×",
+  "story.summary.title": "Perjalanan Anda · {period}",
+  "story.summary.hero": {
+    "other": "{tokens} token · {distance}"
+  },
+  "story.summary.heroAtLeast": {
+    "other": "Setidaknya {tokens} token · {distance}"
+  },
+  "story.summary.next": {
+    "other": "Perhentian berikutnya: {stage} ({tokens} token lagi)"
+  },
+  "story.summary.end": "Anda telah melewati semua perhentian di peta.",
+  "story.summary.list": "Perjalanan ini",
+  "story.summary.row.stops": "Perhentian terlewati",
+  "story.summary.row.model": "Model teratas",
+  "story.summary.row.busiest": "Hari tersibuk",
+  "story.summary.row.active": "Hari aktif",
+  "story.summary.stops": "{n} dari {total}",
+  "story.spoken.list": "{title}: {items}.",
+  "story.spoken.row": "{name} {value}",
+  "story.spoken.ring": "{name}: {amount}, {value}",
+  "story.actions.label": "Setelah cerita",
+  "story.actions.share": "Simpan kartu",
+  "story.actions.explore": "Jelajahi",
+  "story.actions.replay": "Tonton lagi",
+  "story.actions.link": "Bagikan tautan"
+}

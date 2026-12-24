@@ -1,0 +1,36 @@
+{
+  "rail.label": "الارتفاع: نصف قطر العرض",
+  "rail.value.about": "{distance}، بالقرب من: {stage}",
+  "rail.value.past": "{distance}، أبعد من: {stage}",
+  "rail.value.short": "{distance}، أقرب من: {stage}",
+  "rail.near.about": "بالقرب من: {stage}",
+  "rail.near.past": "أبعد من: {stage}",
+  "rail.near.short": "أقرب من: {stage}",
+  "rail.stageReached": "{distance} · بلغتها في {date}",
+  "rail.stageReachedBy": "{distance} · بلغتها بحلول {date}",
+  "rail.stageNext": {
+    "zero": "{distance} · التالية، بقي {tokens} رمز",
+    "one": "{distance} · التالية، بقي رمز واحد",
+    "two": "{distance} · التالية، بقي رمزان",
+    "few": "{distance} · التالية، بقيت {tokens} رموز",
+    "many": "{distance} · التالية، بقي {tokens} رمزًا",
+    "other": "{distance} · التالية، بقي {tokens} رمز"
+  },
+  "rail.stageAhead": "{distance} · لم تبلغها بعد",
+  "rail.ring": {
+    "zero": "{tokens} رمز · {distance}",
+    "one": "رمز واحد · {distance}",
+    "two": "رمزان · {distance}",
+    "few": "{tokens} رموز · {distance}",
+    "many": "{tokens} رمزًا · {distance}",
+    "other": "{tokens} رمز · {distance}"
+  },
+  "rail.ringEstimate": {
+    "zero": "نحو {tokens} رمز · {distance} (تقدير)",
+    "one": "نحو رمز واحد · {distance} (تقدير)",
+    "two": "نحو رمزين · {distance} (تقدير)",
+    "few": "نحو {tokens} رموز · {distance} (تقدير)",
+    "many": "نحو {tokens} رمزًا · {distance} (تقدير)",
+    "other": "نحو {tokens} رمز · {distance} (تقدير)"
+  }
+}

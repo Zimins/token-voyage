@@ -1,0 +1,10 @@
+{
+  "home.home": "家",
+  "home.homeFact": "一棟典型的平房，寬 {width}。報告不知道你真正的家是什麼樣子，所以用它來代替。",
+  "home.wall": "走出家門",
+  "home.wallFact": "線在離螢幕 {distance}的地方離開房子：{tokens} 個 Token，約合 {pages} 頁平裝書。",
+  "home.gate": "庭院大門",
+  "home.gateFact": "到庭院大門時，線長 {distance}：{tokens} 個 Token，約合 {pages} 頁平裝書。",
+  "home.sourceTypical": "典型樣本，不是你的住址",
+  "home.sourcePages": "依英文文章得出的經驗值"
+}

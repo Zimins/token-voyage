@@ -1,0 +1,11 @@
+{
+  "moon.moon": "달",
+  "moon.moon.sub": "지구에서 {distance}",
+  "moon.moon.fact": "달은 평균 {distance} 떨어져 있고 지름은 {diameter}입니다. 가는 길에 늘어선 희미한 고리는 하나하나가 지구 크기로, {earths}개쯤 나란히 들어갑니다.",
+  "moon.earth": "지구",
+  "moon.earth.sub": "지름 {diameter}",
+  "moon.earth.fact": "지구의 지름은 {diameter}입니다. 둘레의 작은 고리는 적도 위 {altitude} 높이의 정지 궤도입니다.",
+  "moon.webb": "웹 우주망원경",
+  "moon.webb.sub": "지구에서 {distance}",
+  "moon.webb.fact": "제임스 웹 우주망원경은 작은 고리로 표시한 태양–지구 L2 지점의 둘레를 돕니다. L2는 지구에서 태양 반대쪽으로 {distance} 떨어져 있고, 줄이 뻗는 방향과 같습니다. 망원경이 도는 고리의 크기는 달의 궤도와 비슷합니다."
+}

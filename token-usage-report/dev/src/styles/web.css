@@ -1,0 +1,21 @@
+/* web: 웹 페이지(/s/<id> · /signals)로 열렸을 때의 위쪽 막대. 탭은 그 페이지에 있는 모드만이고, 링크들과 이메일 단추가 더 있다 (src/web/page.js · src/ui/shell.js).
+   자기 클래스는 .web__… 로 시작한다. 막대의 나머지는 shell.css 에 있다. */
+.web__title { letter-spacing: 0; text-transform: none; } /* 사람의 이름이 들어간다 */
+.web__links { display: flex; align-items: center; gap: 6px; flex: none; margin-inline: 4px; }
+.web__link { display: inline-flex; align-items: center; justify-content: center; min-height: 34px; padding: 5px 12px; border: 1px solid transparent; border-radius: 999px; color: var(--fg); font-size: 13px; font-weight: 600; line-height: 1.25; text-align: center; text-decoration: none; white-space: nowrap; }
+.web__link:hover { background: var(--hover); }
+.web__link[data-key="source"] { color: var(--muted); font-weight: 400; }
+.web__mail { color: inherit; text-decoration: none; }
+.web__link--main { border-color: rgba(127, 220, 255, 0.7); background: rgba(53, 201, 255, 0.16); color: var(--line); }
+.web__link--main:hover { background: rgba(53, 201, 255, 0.3); }
+
+/* 소스 코드 링크는 자리가 넉넉할 때만 막대에 있다. 설정 서랍의 끝에는 언제나 있다. */
+@media (max-width: 1359px) { .web__link[data-key="source"] { display: none; } }
+/* 좁은 화면: 링크는 아래의 탭 줄에 함께 놓인다. 위쪽 막대에는 자리가 없다(360px). */
+@media (max-width: 720px) {
+  .web__links { position: fixed; inset-inline: 0; bottom: 0; z-index: var(--z-tabs); height: var(--tabbar-h); margin: 0; padding: 4px 6px calc(4px + env(safe-area-inset-bottom, 0px)); border-top: 1px solid var(--border); background: var(--surface-solid); }
+  .web__links--beside { inset-inline-start: 42%; }
+  .web__tabs { inset-inline-end: 58%; padding-inline-end: 2px; }
+  .web__link { flex: 1 1 auto; min-width: 0; min-height: 40px; padding: 4px 6px; border-radius: 10px; font-size: clamp(11px, 3.2vw, 13px); white-space: normal; }
+  .web__link--main { border-radius: 10px; }
+}

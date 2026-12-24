@@ -1,0 +1,20 @@
+{
+  "earth.home": "Bạn ở đây",
+  "earth.home.sub": "đặt theo múi giờ",
+  "earth.home.subGuessed": "đặt theo ngôn ngữ",
+  "earth.home.fact": "Điểm này là thành phố chính trong múi giờ của máy tính, không phải địa chỉ của bạn. Báo cáo chỉ đọc múi giờ, và thông tin đó không bao giờ rời khỏi trang này.",
+  "earth.home.factGuessed": "Múi giờ của máy tính không nêu tên địa điểm nào, nên điểm này chỉ là thành phố mặc định cho ngôn ngữ của báo cáo. Đây không phải địa chỉ của bạn, và không có gì về vị trí của bạn rời khỏi trang này.",
+  "earth.earth": "Trái Đất",
+  "earth.earth.sub": "đường kính {diameter}",
+  "earth.earth.fact": "Trái Đất có đường kính {diameter}. Dòng chữ của bạn bắt đầu ngay trên bề mặt và chạy thẳng, nên mặt đất tròn lùi dần xuống bên dưới.",
+  "earth.karman": "Đường Kármán",
+  "earth.karman.fact": "Theo quy ước, vũ trụ bắt đầu ở độ cao {altitude} trên mực nước biển. Một đường thẳng sẽ rời khỏi hành tinh tròn: cách bàn của bạn {distance}, dòng chữ đã lên cao chừng này.",
+  "earth.iss": "Trạm vũ trụ",
+  "earth.iss.fact": "Trạm Vũ trụ Quốc tế bay ở độ cao khoảng {altitude} và cứ {period} lại quay một vòng quanh Trái Đất. Ở đây trạm chạy nhanh gấp {speed} lần so với thực tế.",
+  "earth.iss.factStill": "Trạm Vũ trụ Quốc tế bay ở độ cao khoảng {altitude} và cứ {period} lại quay một vòng quanh Trái Đất.",
+  "earth.geostationary": "Vệ tinh địa tĩnh",
+  "earth.geostationary.fact": "Ở độ cao {altitude} phía trên xích đạo, vệ tinh quay mỗi ngày một vòng nên luôn đứng yên trên một điểm. Các vệ tinh thời tiết và phát sóng nằm trên vòng này.",
+  "earth.altitudeSub": "cao {altitude}",
+  "earth.altitude": "cao hơn mặt đất {distance}",
+  "earth.altitude.fact": "Dòng chữ của bạn thì thẳng còn Trái Đất thì tròn. Ở cuối dòng chữ, cách bàn của bạn {reach}, mặt đất ở thấp hơn {distance}."
+}

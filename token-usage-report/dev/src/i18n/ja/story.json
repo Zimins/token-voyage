@@ -1,0 +1,118 @@
+{
+  "story.period.all": "全期間",
+  "story.period.range": "{from}〜{to}",
+  "story.intro.kicker": "Token Voyage・{period}",
+  "story.intro.title": "使ったトークンをすべて一本の線に印刷したら。",
+  "story.intro.note": "1トークンは、印刷すると約1 cm。線はあなたのキーボードから始まります。",
+  "story.empty.title": "まだトークンがありません。",
+  "story.empty.note": "この期間の使用記録はありません。",
+  "story.total.context": "{period}に使ったのは",
+  "story.total.contextAtLeast": "{period}に使ったのは少なくとも",
+  "story.total.note": "トークン（{compact}）",
+  "story.total.unit": {
+    "other": "トークン"
+  },
+  "story.total.days": {
+    "other": "使用日数 {n}日"
+  },
+  "story.zoom.context": "すべてつなげて印刷すると、線の長さは",
+  "story.zoom.note": {
+    "other": "{tokens}トークンを一本の線に"
+  },
+  "story.here.context": "あなたの線が最後に通過した目的地",
+  "story.here.date": "{date}に到達しました。",
+  "story.here.dateBy": "{date}までに到達しました。",
+  "story.here.end": "地図上のすべての目的地を通過しました。",
+  "story.here.first.context": "あなたの線が向かう最初の目的地",
+  "story.here.first.note": {
+    "other": "あと{tokens}トークンで到達します。"
+  },
+  "story.here.next": "次の目的地",
+  "story.here.toGo": {
+    "other": "道のりの{percent}・あと{tokens}トークン"
+  },
+  "story.here.count": "目的地 {n} / {total}",
+  "story.books.context": "すべてのトークンが英語の文章なら、およそ",
+  "story.books.novels": {
+    "other": "小説{n}冊分"
+  },
+  "story.books.pages": {
+    "other": "{n}ページ分"
+  },
+  "story.books.words": {
+    "other": "{n}語分"
+  },
+  "story.books.note": "休まず読み続けて約{time}。",
+  "story.books.list": "同じトークンを文章にすると",
+  "story.books.row.novels": "小説",
+  "story.books.row.pages": "ページ数",
+  "story.books.row.words": "単語数",
+  "story.books.row.characters": "文字数",
+  "story.model.context": "最も使ったモデル",
+  "story.model.share": "全トークンの{share}",
+  "story.model.only": "すべてのトークンを、このモデルだけで使いました。",
+  "story.model.list": "よく使ったモデル",
+  "story.agents.context": {
+    "other": "使ったエージェントは{n}種類。最も使ったのは"
+  },
+  "story.agents.list": "エージェント",
+  "story.records.context": "最も使った日：{date}",
+  "story.records.onlyDay": "すべて1日の出来事：{date}",
+  "story.records.hero": {
+    "other": "{tokens}トークン"
+  },
+  "story.records.streak": {
+    "other": "最長連続日数：{n}日（{from}〜{to}）"
+  },
+  "story.records.best": "自己ベスト",
+  "story.records.bestOf": "{period}の最高記録",
+  "story.records.list": "記録",
+  "story.records.row.month": "最も使った月",
+  "story.records.row.active": "使用日数",
+  "story.records.days": {
+    "other": "{n}日"
+  },
+  "story.rank.context": "あなたの30日間の使用量は、参加者の中で",
+  "story.rank.band": "上位{lo}から上位{hi}の間のどこかです。",
+  "story.rank.list": "参加者が使っているモデル",
+  "story.beyond.context": "さらに遠くへ引いていきます。ほかの線は、このあたりで終わります。",
+  "story.beyond.contextPassed": "さらに遠くへ引いていきます。ほかの線はどれも、あなたの線の内側で終わります。",
+  "story.beyond.contextPlain": "さらに遠くへ引いていきます。",
+  "story.beyond.horizon": "まだどの線も届いていない地平線",
+  "story.beyond.list": "あなたの線と比べると",
+  "story.beyond.you": "あなたの線",
+  "story.beyond.tokens": {
+    "other": "{tokens}トークン"
+  },
+  "story.beyond.tokensAbout": {
+    "other": "約{tokens}トークン"
+  },
+  "story.beyond.passed": "通過済み",
+  "story.beyond.times": "{n}倍",
+  "story.beyond.timesAbout": "約{n}倍",
+  "story.summary.title": "あなたの旅・{period}",
+  "story.summary.hero": {
+    "other": "{tokens}トークン・{distance}"
+  },
+  "story.summary.heroAtLeast": {
+    "other": "少なくとも{tokens}トークン・{distance}"
+  },
+  "story.summary.next": {
+    "other": "次の目的地：{stage}（あと{tokens}トークン）"
+  },
+  "story.summary.end": "地図上のすべての目的地を通過しました。",
+  "story.summary.list": "今回の旅",
+  "story.summary.row.stops": "通過した目的地",
+  "story.summary.row.model": "最も使ったモデル",
+  "story.summary.row.busiest": "最も使った日",
+  "story.summary.row.active": "使用日数",
+  "story.summary.stops": "{total}か所中{n}か所",
+  "story.spoken.list": "{title}：{items}。",
+  "story.spoken.row": "{name} {value}",
+  "story.spoken.ring": "{name}：{amount}、{value}",
+  "story.actions.label": "ストーリーの後",
+  "story.actions.share": "カードを保存",
+  "story.actions.explore": "探索",
+  "story.actions.replay": "もう一度見る",
+  "story.actions.link": "リンクを共有"
+}

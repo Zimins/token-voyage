@@ -1,0 +1,24 @@
+{
+  "rail.label": "Höhe: Sichtradius",
+  "rail.value.about": "{distance}, ungefähr hier: {stage}",
+  "rail.value.past": "{distance}, weiter als: {stage}",
+  "rail.value.short": "{distance}, noch nicht so weit wie: {stage}",
+  "rail.near.about": "Ungefähr hier: {stage}",
+  "rail.near.past": "Weiter als: {stage}",
+  "rail.near.short": "Noch nicht so weit wie: {stage}",
+  "rail.stageReached": "{distance} · erreicht am {date}",
+  "rail.stageReachedBy": "{distance} · erreicht spätestens am {date}",
+  "rail.stageNext": {
+    "one": "{distance} · als Nächstes, noch {tokens} Token",
+    "other": "{distance} · als Nächstes, noch {tokens} Tokens"
+  },
+  "rail.stageAhead": "{distance} · noch nicht erreicht",
+  "rail.ring": {
+    "one": "{tokens} Token · {distance}",
+    "other": "{tokens} Tokens · {distance}"
+  },
+  "rail.ringEstimate": {
+    "one": "etwa {tokens} Token · {distance} (Schätzung)",
+    "other": "etwa {tokens} Tokens · {distance} (Schätzung)"
+  }
+}

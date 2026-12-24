@@ -1,0 +1,20 @@
+{
+  "earth.home": "Você está aqui",
+  "earth.home.sub": "segundo o fuso horário",
+  "earth.home.subGuessed": "segundo o idioma",
+  "earth.home.fact": "Este ponto é a principal cidade do fuso horário do seu computador, não o seu endereço. O relatório lê apenas o fuso horário, que nunca sai desta página.",
+  "earth.home.factGuessed": "O fuso horário do seu computador não indica nenhum lugar, então este ponto é só uma cidade padrão para o idioma deste relatório. Não é o seu endereço, e nada sobre sua localização sai desta página.",
+  "earth.earth": "Terra",
+  "earth.earth.sub": "{diameter} de diâmetro",
+  "earth.earth.fact": "A Terra tem {diameter} de diâmetro. Sua linha começa no alto dela e segue reta, então o solo redondo vai ficando para baixo.",
+  "earth.karman": "Linha de Kármán",
+  "earth.karman.fact": "Por convenção, o espaço começa a {altitude} acima do nível do mar. Uma linha reta se afasta de um planeta redondo: a {distance} da sua mesa, sua linha já está nesta altura.",
+  "earth.iss": "Estação Espacial",
+  "earth.iss.fact": "A Estação Espacial Internacional voa a cerca de {altitude} de altura e dá uma volta na Terra a cada {period}. Aqui ela se move {speed} vezes mais rápido que a de verdade.",
+  "earth.iss.factStill": "A Estação Espacial Internacional voa a cerca de {altitude} de altura e dá uma volta na Terra a cada {period}.",
+  "earth.geostationary": "Satélites geoestacionários",
+  "earth.geostationary.fact": "A {altitude} acima do equador, um satélite dá uma volta por dia, por isso fica parado sobre o mesmo ponto. Neste anel estão os satélites de meteorologia e de radiodifusão.",
+  "earth.altitudeSub": "a {altitude} de altura",
+  "earth.altitude": "{distance} acima do solo",
+  "earth.altitude.fact": "Sua linha é reta e a Terra é redonda. No fim da linha, a {reach} da sua mesa, o solo está {distance} abaixo."
+}

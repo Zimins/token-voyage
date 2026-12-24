@@ -1,0 +1,37 @@
+{
+  "signals.meta.title": "Les signaux de tokens des autres",
+  "signals.meta.text": "Jusqu’où les tokens d’IA des autres sont-ils allés en 2026 ? Voyagez entre le bureau et l’espace lointain, et trouvez leurs signaux.",
+  "signals.title": "Signaux des autres",
+  "signals.loading": "Recherche de signaux…",
+  "signals.count": {
+    "one": "{n} signal trouvé.",
+    "other": "{n} signaux trouvés."
+  },
+  "signals.empty": "Aucun signal public pour l’instant. Un signal apparaît ici quand quelqu’un crée un lien dans son rapport et choisit de l’afficher dans « Signaux des autres ».",
+  "signals.error": "Les signaux n’ont pas pu être chargés.",
+  "signals.retry": "Réessayer",
+  "signals.list": "Liste",
+  "signals.kind": "Signal de quelqu’un d’autre",
+  "signals.name": {
+    "one": "Environ {tokens} token",
+    "many": "Environ {tokens} de tokens",
+    "other": "Environ {tokens} tokens"
+  },
+  "signals.fact": "À raison de 1 cm par token, cela fait {distance}.",
+  "signals.models": "Principaux modèles : {models}",
+  "signals.go": "Aller à ce signal",
+  "signals.note": "Seules les personnes qui ont choisi d’être affichées apparaissent ici. Il n’y a pas de noms, le nombre de tokens est arrondi et la direction n’a aucune signification.",
+  "signals.home": "Vers les signaux",
+  "signals.homeTitle": "Aller là où il y a le plus de signaux",
+  "signals.guide": "Chaque point lumineux est le signal d’une personne. Faites défiler pour voyager entre le bureau et l’espace lointain, et cliquez sur un point pour en savoir plus.",
+  "signals.guideTouch": "Chaque point lumineux est le signal d’une personne. Balayez vers le haut ou le bas pour voyager entre le bureau et l’espace lointain, et touchez un point pour en savoir plus.",
+  "signals.hint.swipe": "Balayez d’un doigt vers le haut ou le bas pour voyager, sur les côtés pour tourner la vue",
+  "signals.hint.keys": "Clavier : + et − pour zoomer, les flèches pour tourner la vue, 0 pour revenir là où il y a le plus de signaux",
+  "signals.view.here": {
+    "one": "{n} signal dans cette vue",
+    "other": "{n} signaux dans cette vue"
+  },
+  "signals.view.beyond": "Les signaux sont plus loin",
+  "signals.view.within": "Tous les signaux sont bien plus près",
+  "signals.view.none": "Aucun signal par ici"
+}

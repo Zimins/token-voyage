@@ -1,0 +1,11 @@
+{
+  "desk.computer": "Your computer",
+  "desk.computerFact": "The line starts here: every token you use is printed as {length} of text.",
+  "desk.keys": "Keyboard",
+  "desk.keysFact": "A token is about {characters} characters. Printed in {points}-point type, that is {length} of text.",
+  "desk.edge": "Edge of the desk",
+  "desk.edgeFact": "The line runs off the desk {distance} from the screen: that is the first {tokens} tokens.",
+  "desk.sourceLine": "the scale this report uses",
+  "desk.sourceToken": "a rule of thumb for English text in typewriter-size type",
+  "desk.sourceTypical": "a typical desk, not a measurement of yours"
+}

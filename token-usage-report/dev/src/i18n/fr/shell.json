@@ -1,0 +1,23 @@
+{
+  "shell.title": "Token Voyage",
+  "shell.modes": "Affichage",
+  "shell.mode.story": "Récit",
+  "shell.mode.explore": "Explorer",
+  "shell.mode.passport": "Passeport",
+  "shell.mode.data": "Données",
+  "shell.mode.rank": "Classement",
+  "shell.scale": "Rayon visible",
+  "shell.prev": "Diapositive précédente",
+  "shell.next": "Diapositive suivante",
+  "shell.play": "Lire",
+  "shell.pause": "Pause",
+  "shell.language": "Langue",
+  "shell.share": "Partager",
+  "shell.export": "Exporter en vidéo",
+  "shell.settings": "Réglages",
+  "shell.close": "Fermer",
+  "shell.noWebgl": "La vue 3D nécessite WebGL 2, que ce navigateur ou cet appareil ne propose pas. Tous les chiffres se trouvent dans la vue Données.",
+  "shell.contextLost": "La vue 3D s’est arrêtée. Rechargez la page, ou ouvrez Données pour voir les chiffres.",
+  "shell.scaleNow": "Rayon visible : {distance}",
+  "shell.panelError": "Cette vue n’a pas pu s’afficher. Le reste du rapport fonctionne toujours."
+}

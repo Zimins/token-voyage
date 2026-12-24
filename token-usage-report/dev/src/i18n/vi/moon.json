@@ -1,0 +1,11 @@
+{
+  "moon.moon": "Mặt Trăng",
+  "moon.moon.sub": "cách Trái Đất {distance}",
+  "moon.moon.fact": "Mặt Trăng ở cách ta trung bình {distance} và có đường kính {diameter}. Mỗi vòng mờ trên đường đi có kích thước bằng Trái Đất: khoảng {earths} vòng xếp vừa cạnh nhau.",
+  "moon.earth": "Trái Đất",
+  "moon.earth.sub": "đường kính {diameter}",
+  "moon.earth.fact": "Trái Đất có đường kính {diameter}. Vòng nhỏ bao quanh là quỹ đạo địa tĩnh, cao {altitude} phía trên xích đạo.",
+  "moon.webb": "Kính viễn vọng Webb",
+  "moon.webb.sub": "cách Trái Đất {distance}",
+  "moon.webb.fact": "Kính viễn vọng không gian James Webb bay vòng quanh điểm L2 của hệ Mặt Trời–Trái Đất, được đánh dấu bằng vòng nhỏ. L2 cách Trái Đất {distance}, ở hướng ngược hẳn với Mặt Trời, đúng hướng dòng chữ của bạn. Vòng bay ấy rộng xấp xỉ quỹ đạo Mặt Trăng."
+}

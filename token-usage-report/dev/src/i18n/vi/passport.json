@@ -1,0 +1,118 @@
+{
+  "passport.title": "Hộ chiếu",
+  "passport.about": "Mỗi khoảng cách dòng chữ của bạn vượt qua là một con dấu.",
+  "passport.empty": "Chưa có token nào được ghi lại. Dòng chữ của bạn bắt đầu từ token đầu tiên.",
+  "passport.tokens": {
+    "other": "{n} token"
+  },
+  "passport.toGo": {
+    "other": "Còn {n} token"
+  },
+  "passport.stampAt": "Con dấu ở {distance}",
+  "passport.reachedOn": "Đã tới vào ngày {date}",
+  "passport.reachedBy": "Đã tới, muộn nhất ngày {date}",
+  "passport.earnedOn": "Đạt được vào ngày {date}",
+  "passport.earnedBy": "Đạt được, muộn nhất ngày {date}",
+  "passport.gold": "Vàng",
+  "passport.share": "Chia sẻ thẻ tóm tắt",
+  "passport.cover.eyebrow": "Dòng chữ của bạn đến nay",
+  "passport.cover.eyebrow.period": "Dòng chữ của bạn trong năm {year}",
+  "passport.cover.atLeast": {
+    "other": "Ít nhất {n} token"
+  },
+  "passport.cover.furthest": "Con dấu xa nhất: {stage}",
+  "passport.cover.next": "Điểm dừng tiếp theo: {stage}",
+  "passport.cover.have": "{have} trên {need} token",
+  "passport.cover.complete": "Đã thu thập đủ mọi con dấu.",
+  "passport.cover.stamps": "{n} trên {total} con dấu",
+  "passport.cover.badges": "{n} trên {total} huy hiệu",
+  "passport.stamps.title": "Con dấu",
+  "passport.stamps.count": "Đã có {n} trên {total}",
+  "passport.stamp.next": "Con dấu tiếp theo",
+  "passport.locked.title": "Còn ở phía trước",
+  "passport.locked.count": {
+    "other": "{n} con dấu nữa đang chờ ở phía xa."
+  },
+  "passport.locked.item": "Con dấu bị khóa ở {distance}",
+  "passport.history.note": "Lịch sử Claude Code từ trước ngày {date} có thể đã bị xóa khỏi máy tính này, nên các con dấu và huy hiệu có thể đã đạt được sớm hơn ngày hiển thị.",
+  "passport.period.note": "Chỉ hiển thị năm {year}. Con dấu và huy hiệu chỉ tính token của riêng năm đó, bắt đầu từ số không.",
+  "passport.badges.title": "Huy hiệu",
+  "passport.badges.count": "Đã đạt {n} trên {total}",
+  "passport.tier.of": "Bậc {tier} trên {total}",
+  "passport.tier.none": "Chưa đạt được",
+  "passport.tier.max": "Đã đạt bậc cao nhất",
+  "passport.tier.next": "Bậc tiếp theo: {target}",
+  "passport.tier.nextToGo": "Bậc tiếp theo: {target} (còn {missing})",
+  "passport.tier.nextOn": "Bậc tiếp theo: {target} vào ngày {date}",
+  "passport.tier.first": "Để đạt được: {target}",
+  "passport.tier.firstToGo": "Để đạt được: {target} (còn {missing})",
+  "passport.tier.firstOn": "Để đạt được: {target} vào ngày {date}",
+  "passport.badge.rank.name": "Thứ hạng sử dụng",
+  "passport.badge.rank.value": "Top {percent}",
+  "passport.badge.rank.detail": "Nhiều khả năng nằm giữa top {lo} và top {hi}",
+  "passport.badge.rank.target": "top {percent}",
+  "passport.badge.rank.basis.prior": "Ước tính từ các con số công khai, không phải từ dữ liệu đo được",
+  "passport.badge.rank.basis.blend": "Ước tính từ các con số công khai và dữ liệu được chia sẻ đến nay",
+  "passport.badge.rank.basis.empirical": "Từ dữ liệu mọi người đã chia sẻ",
+  "passport.badge.first.name": "Token đầu tiên",
+  "passport.badge.first.value": "Ghi lại lần đầu ngày {date}",
+  "passport.badge.first.target": {
+    "other": "{n} token được ghi lại"
+  },
+  "passport.badge.anniversary.name": "Kỷ niệm",
+  "passport.badge.anniversary.value": "{days} kể từ token đầu tiên được ghi lại",
+  "passport.badge.streak.name": "Chuỗi dài nhất",
+  "passport.badge.streak.value": "{days} liên tiếp",
+  "passport.badge.streak.target": "{days} liên tiếp",
+  "passport.badge.activeDays.name": "Ngày hoạt động",
+  "passport.badge.activeDays.value": "{days} có token",
+  "passport.badge.months.name": "Tháng hoạt động",
+  "passport.badge.months.value": "{months} có token",
+  "passport.badge.weekend.name": "Ca cuối tuần",
+  "passport.badge.weekend.value": {
+    "other": "{n} cuối tuần có token"
+  },
+  "passport.badge.weekend.target": {
+    "other": "{n} cuối tuần"
+  },
+  "passport.badge.bigDay.name": "Ngày bận rộn nhất",
+  "passport.badge.bigDay.value": {
+    "other": "{n} token trong một ngày"
+  },
+  "passport.badge.bigDay.detail": "Dòng chữ dài {distance} vào ngày {date}",
+  "passport.badge.bigDay.target": "{distance} trong một ngày",
+  "passport.badge.author.name": "Tiểu thuyết gia",
+  "passport.badge.author.value": {
+    "other": "Lượng chữ tạo ra tương đương khoảng {n} cuốn tiểu thuyết"
+  },
+  "passport.badge.author.words": {
+    "other": "Lượng chữ tạo ra tương đương khoảng {n} từ"
+  },
+  "passport.badge.author.detail": "Ước tính: {perToken} từ mỗi token, {perNovel} từ mỗi cuốn tiểu thuyết",
+  "passport.badge.author.target": {
+    "other": "{n} cuốn tiểu thuyết"
+  },
+  "passport.badge.cache.name": "Tiết kiệm nhờ cache",
+  "passport.badge.cache.value": "{percent} token được đọc từ cache",
+  "passport.badge.cache.target": "{percent} từ cache",
+  "passport.badge.models.name": "Nhà thám hiểm mô hình",
+  "passport.badge.models.value": {
+    "other": "Đã dùng {n} mô hình"
+  },
+  "passport.badge.models.target": {
+    "other": "{n} mô hình"
+  },
+  "passport.badge.agents.name": "Đội agent",
+  "passport.badge.agents.value": {
+    "other": "Đã dùng {n} agent"
+  },
+  "passport.badge.agents.detail": "Dữ liệu có {n} mục agent. Cùng một công cụ chạy qua các đường khác nhau chỉ tính một lần.",
+  "passport.badge.agents.target": {
+    "other": "{n} agent"
+  },
+  "passport.card.title": "Thẻ tóm tắt",
+  "passport.card.about": "Một hình ảnh về hành trình của bạn, sẵn sàng để lưu hoặc chia sẻ.",
+  "passport.card.alt": "Bản xem trước thẻ tóm tắt. Khoảng cách: {distance}. Token: {tokens}. Con dấu xa nhất: {stage}.",
+  "passport.card.pending": "Thẻ tóm tắt chưa sẵn sàng.",
+  "passport.card.noStamp": "chưa có"
+}

@@ -1,0 +1,20 @@
+{
+  "earth.home": "現在地",
+  "earth.home.sub": "タイムゾーンから配置",
+  "earth.home.subGuessed": "言語から配置",
+  "earth.home.fact": "この地点は、コンピューターのタイムゾーンを代表する都市で、あなたの住所ではありません。レポートが読み取るのはタイムゾーンだけで、その情報がこのページの外に出ることはありません。",
+  "earth.home.factGuessed": "コンピューターのタイムゾーンが特定の場所を示していないため、この地点は、レポートの言語に合わせた既定の都市にすぎません。あなたの住所ではなく、位置に関する情報がこのページの外に出ることもありません。",
+  "earth.earth": "地球",
+  "earth.earth.sub": "直径{diameter}",
+  "earth.earth.fact": "地球の直径は{diameter}です。あなたの線は地球のてっぺんから始まってまっすぐ伸びるため、丸い地面は線の下へ離れていきます。",
+  "earth.karman": "カーマン・ライン",
+  "earth.karman.fact": "慣例では、海抜{altitude}から上が宇宙です。まっすぐな線は、丸い惑星から離れていきます。机から{distance}進むだけで、あなたの線はもうこの高さです。",
+  "earth.iss": "宇宙ステーション",
+  "earth.iss.fact": "国際宇宙ステーションは高度約{altitude}を飛び、{period}で地球を1周します。この画面では、本物の{speed}倍の速さで動いています。",
+  "earth.iss.factStill": "国際宇宙ステーションは高度約{altitude}を飛び、{period}で地球を1周します。",
+  "earth.geostationary": "静止衛星",
+  "earth.geostationary.fact": "赤道上空{altitude}では、衛星は1日で1周するため、いつも同じ場所の真上にとどまります。気象衛星や放送衛星は、このリングの上にあります。",
+  "earth.altitudeSub": "高度{altitude}",
+  "earth.altitude": "地面から{distance}上",
+  "earth.altitude.fact": "あなたの線はまっすぐで、地球は丸いので、机から{reach}離れた線の終点では、地面は{distance}下にあります。"
+}

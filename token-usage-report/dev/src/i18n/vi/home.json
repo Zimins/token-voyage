@@ -1,0 +1,10 @@
+{
+  "home.home": "Nhà",
+  "home.homeFact": "Một ngôi nhà một tầng thông thường, rộng {width}. Báo cáo không biết nhà thật của bạn, nên ngôi nhà này đứng thay.",
+  "home.wall": "Ra khỏi nhà",
+  "home.wallFact": "Dòng chữ ra khỏi nhà ở vị trí cách màn hình {distance}: {tokens} token, khoảng {pages} trang sách bìa mềm.",
+  "home.gate": "Cổng vườn",
+  "home.gateFact": "Tới cổng vườn, dòng chữ dài {distance}: {tokens} token, khoảng {pages} trang sách bìa mềm.",
+  "home.sourceTypical": "một ngôi nhà mẫu, không phải địa chỉ của bạn",
+  "home.sourcePages": "quy tắc ước lượng cho văn xuôi tiếng Anh"
+}

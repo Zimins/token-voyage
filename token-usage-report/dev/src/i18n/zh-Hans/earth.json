@@ -1,0 +1,20 @@
+{
+  "earth.home": "你在这里",
+  "earth.home.sub": "按时区定位",
+  "earth.home.subGuessed": "按语言定位",
+  "earth.home.fact": "这里是你电脑所设时区的主要城市，不是你的住址。报告只读取时区，而且时区信息绝不会离开此页面。",
+  "earth.home.factGuessed": "你电脑的时区没有指明任何地方，所以这里只是这份报告所用语言的默认城市。它不是你的住址，有关你位置的任何信息都不会离开此页面。",
+  "earth.earth": "地球",
+  "earth.earth.sub": "直径{diameter}",
+  "earth.earth.fact": "地球的直径是{diameter}。你的线从地球顶端出发，笔直向前，所以圆形的地面会在它下方渐渐远去。",
+  "earth.karman": "卡门线",
+  "earth.karman.fact": "按照惯例，太空从海拔{altitude}开始。直线会离开圆形的行星：离你的书桌{distance}时，你的线就已经有这么高了。",
+  "earth.iss": "空间站",
+  "earth.iss.fact": "国际空间站在约{altitude}的高度飞行，每{period}绕地球一圈。这里的移动速度是真实速度的{speed}倍。",
+  "earth.iss.factStill": "国际空间站在约{altitude}的高度飞行，每{period}绕地球一圈。",
+  "earth.geostationary": "地球静止轨道卫星",
+  "earth.geostationary.fact": "在赤道上空{altitude}处，卫星每天绕行一圈，所以始终悬在同一地点上方。气象卫星和广播卫星就在这个圆环上。",
+  "earth.altitudeSub": "高度{altitude}",
+  "earth.altitude": "离地面{distance}",
+  "earth.altitude.fact": "你的线是直的，地球是圆的。线的末端离你的书桌{reach}，那里的地面比线低{distance}。"
+}

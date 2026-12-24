@@ -1,0 +1,20 @@
+{
+  "earth.home": "Anda di sini",
+  "earth.home.sub": "ditempatkan menurut zona waktu",
+  "earth.home.subGuessed": "ditempatkan menurut bahasa",
+  "earth.home.fact": "Titik ini adalah kota utama di zona waktu komputer Anda, bukan alamat Anda. Laporan ini hanya membaca zona waktu, dan zona waktu itu tidak pernah keluar dari halaman ini.",
+  "earth.home.factGuessed": "Zona waktu komputer Anda tidak menyebut nama tempat, jadi titik ini hanya kota bawaan untuk bahasa laporan ini. Ini bukan alamat Anda, dan tidak ada apa pun tentang lokasi Anda yang keluar dari halaman ini.",
+  "earth.earth": "Bumi",
+  "earth.earth.sub": "diameter {diameter}",
+  "earth.earth.fact": "Diameter Bumi {diameter}. Garis Anda mulai di atasnya dan lurus terus, sehingga permukaan yang bulat makin menjauh di bawahnya.",
+  "earth.karman": "Garis Kármán",
+  "earth.karman.fact": "Menurut kesepakatan, luar angkasa dimulai {altitude} di atas permukaan laut. Garis lurus akan meninggalkan planet yang bulat: pada jarak {distance} dari meja Anda, garis Anda sudah setinggi ini.",
+  "earth.iss": "Stasiun luar angkasa",
+  "earth.iss.fact": "Stasiun Luar Angkasa Internasional terbang pada ketinggian sekitar {altitude} dan mengelilingi Bumi setiap {period}. Di sini geraknya {speed} kali lebih cepat daripada aslinya.",
+  "earth.iss.factStill": "Stasiun Luar Angkasa Internasional terbang pada ketinggian sekitar {altitude} dan mengelilingi Bumi setiap {period}.",
+  "earth.geostationary": "Satelit geostasioner",
+  "earth.geostationary.fact": "Pada ketinggian {altitude} di atas khatulistiwa, satelit mengitari Bumi sekali sehari, sehingga tetap berada di atas satu titik. Satelit cuaca dan siaran ada di cincin ini.",
+  "earth.altitudeSub": "ketinggian {altitude}",
+  "earth.altitude": "{distance} di atas permukaan tanah",
+  "earth.altitude.fact": "Garis Anda lurus dan Bumi bulat. Di ujung garis, {reach} dari meja Anda, permukaan tanah berada {distance} di bawah."
+}

@@ -1,0 +1,23 @@
+{
+  "shell.title": "Token Voyage",
+  "shell.modes": "Режим просмотра",
+  "shell.mode.story": "История",
+  "shell.mode.explore": "Обзор",
+  "shell.mode.passport": "Паспорт",
+  "shell.mode.data": "Данные",
+  "shell.mode.rank": "Рейтинг",
+  "shell.scale": "Радиус обзора",
+  "shell.prev": "Предыдущий слайд",
+  "shell.next": "Следующий слайд",
+  "shell.play": "Воспроизвести",
+  "shell.pause": "Пауза",
+  "shell.language": "Язык",
+  "shell.share": "Поделиться",
+  "shell.export": "Экспорт видео",
+  "shell.settings": "Настройки",
+  "shell.close": "Закрыть",
+  "shell.noWebgl": "Для 3D-сцены нужен WebGL 2, а этот браузер или устройство его не поддерживает. Все числа есть здесь, в разделе «Данные».",
+  "shell.contextLost": "3D-сцена остановилась. Перезагрузите страницу или откройте раздел «Данные», чтобы увидеть числа.",
+  "shell.scaleNow": "Радиус обзора: {distance}",
+  "shell.panelError": "Не удалось показать этот раздел. Остальная часть отчёта работает."
+}

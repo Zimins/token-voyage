@@ -1,0 +1,11 @@
+node_modules/
+.DS_Store
+.wrangler/
+.dev.vars
+.env*
+token-usage-report/dev/out/
+token-usage-ranking/worker-configuration.d.ts
+.claude/
+# never commit a real report
+*preview*.html
+history*.json

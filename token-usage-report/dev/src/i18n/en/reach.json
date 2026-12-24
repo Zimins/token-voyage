@@ -1,0 +1,32 @@
+{
+  "reach.you": "Your reach",
+  "reach.ringSub": {
+    "one": "{tokens} token · {distance}",
+    "other": "{tokens} tokens · {distance}"
+  },
+  "reach.ringSubEstimate": {
+    "one": "about {tokens} token · {distance} (estimate)",
+    "other": "about {tokens} tokens · {distance} (estimate)"
+  },
+  "reach.fact.stage": {
+    "one": "A line of {tokens} token reaches this far: {distance}.",
+    "other": "A line of {tokens} tokens reaches this far: {distance}."
+  },
+  "reach.fact.stageReached": {
+    "one": "A line of {tokens} token reaches this far: {distance}. Your line passed it on {date}.",
+    "other": "A line of {tokens} tokens reaches this far: {distance}. Your line passed it on {date}."
+  },
+  "reach.fact.stageReachedBy": {
+    "one": "A line of {tokens} token reaches this far: {distance}. Your line had passed it by {date}.",
+    "other": "A line of {tokens} tokens reaches this far: {distance}. Your line had passed it by {date}."
+  },
+  "reach.fact.ring": {
+    "one": "A line of {tokens} token would end here: {distance}.",
+    "other": "A line of {tokens} tokens would end here: {distance}."
+  },
+  "reach.fact.ringEstimate": {
+    "one": "A line of about {tokens} token would end here: {distance}. The token count is an estimate.",
+    "other": "A line of about {tokens} tokens would end here: {distance}. The token count is an estimate."
+  },
+  "reach.ringKicker": "{kind} · {basis}"
+}

@@ -1,0 +1,250 @@
+/* 데이터 패널. 자기 클래스는 .data · .data__… (틀과 부품) · .data-chart… (누적 세로 막대)로 시작한다.
+   차트 규칙: 막대 굵기 24px 이하, 끝만 둥글게, 조각 사이 2px 틈, 눈금선은 가는 실선, 글자는 글자색(계열 색은 표식에만).
+   폭에 따른 배치는 카드를 컨테이너로 삼아 @container 로 바꾼다. 가로 배치는 논리 속성과 flex 라서 RTL 에서 저절로 뒤집힌다. */
+.data, .data__slot { display: grid; gap: 14px; min-width: 0; }
+.data { padding-bottom: 12px; }
+.data:lang(ko) { overflow-wrap: anywhere; } /* 낱말이 칸보다 길 때만 낱말 가운데에서 끊는다 */
+.data__notice { margin: 0; }
+
+/* 고르개: 기간 · 기준 · 도구(범례) */
+.data__filters { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 22px; }
+.data__filter { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; min-width: 0; }
+.data__filter--tools { flex-basis: 100%; }
+.data__filter-label { font-size: 12px; font-weight: 600; color: var(--muted); }
+.data__seg { display: inline-flex; flex-wrap: wrap; gap: 2px; padding: 3px; border: 1px solid var(--border); border-radius: 11px; background: var(--surface-solid); }
+.data__seg-btn { min-height: 30px; padding: 4px 12px; border: 0; border-radius: 8px; background: transparent; color: var(--muted); font-size: 13px; font-weight: 600; white-space: nowrap; }
+.data__seg-btn:hover { color: var(--fg); }
+.data__seg-btn[aria-pressed="true"] { color: var(--fg); background: rgba(255, 255, 255, 0.13); box-shadow: inset 0 -2px 0 var(--line); }
+.data__chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.data__chip { display: inline-flex; align-items: center; gap: 7px; min-height: 30px; padding-block: 4px; padding-inline: 10px 12px; border: 1px solid var(--border); border-radius: 999px; background: transparent; color: var(--fg); font-size: 13px; }
+.data__chip:hover { background: var(--hover); }
+.data__chip[aria-pressed="false"] { color: var(--muted); text-decoration: line-through; }
+.data__chip[aria-pressed="false"] .data__key { opacity: 0.28; }
+.data__key { flex: none; width: 10px; height: 10px; border-radius: 3px; }
+.data__basis { margin: 0; font-size: 12.5px; color: var(--muted); }
+.data__empty { display: grid; justify-items: start; gap: 4px; }
+
+/* 카드 */
+.data__card { container-type: inline-size; min-width: 0; padding: 18px 20px 20px; border: 1px solid var(--border); border-radius: 14px; background: rgba(255, 255, 255, 0.03); }
+.data__card-head { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 8px 16px; margin-bottom: 14px; }
+.data__card-title { flex: 1 1 240px; min-width: 0; }
+.data__h { margin: 0; font-size: 15px; font-weight: 700; }
+.data__hint { margin: 2px 0 0; max-width: 68ch; font-size: 12.5px; color: var(--muted); }
+.data__tools { display: flex; flex: none; align-items: center; gap: 8px; }
+.data__csv { display: inline-flex; align-items: center; gap: 6px; min-height: 38px; padding-block: 4px; padding-inline: 9px 13px; font-size: 13px; font-weight: 600; }
+.data__csv .icon { width: 18px; height: 18px; }
+.data__footnote { margin: 12px 0 0; max-width: 92ch; font-size: 12.5px; color: var(--muted); }
+.data__notes { padding-inline: 2px; }
+.data__notes .data__footnote:first-child { margin-top: 0; }
+.data__notes .data__footnote + .data__footnote { margin-top: 6px; }
+.data__tag { display: inline-block; margin-inline-start: 8px; padding: 1px 8px; border: 1px solid var(--border); border-radius: 10px; font-size: 11.5px; font-weight: 600; color: var(--muted); max-width: 100%; overflow-wrap: anywhere; vertical-align: 1px; }
+.data__footnote--key { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 8px; }
+/* 표의 각주 표시(* †): 달 이름 옆과 각주 앞에 같은 글자 */
+.data__ref { margin-inline-start: 3px; font-weight: 700; color: var(--line); }
+.data__footnote--key .data__ref { min-width: 0.7em; margin-inline-start: 0; }
+.data__mark-key { width: 22px; height: 0; margin-top: 0.72em; border-bottom: 1.5px dashed var(--muted); }
+
+/* 합계: 큰 숫자 하나 + 토큰 종류의 구성 + 사실 몇 가지 */
+.data__card--totals { padding-top: 22px; background: radial-gradient(120% 150% at 0% 0%, rgba(53, 201, 255, 0.1), transparent 58%), rgba(255, 255, 255, 0.03); }
+[dir="rtl"] .data__card--totals { background: radial-gradient(120% 150% at 100% 0%, rgba(53, 201, 255, 0.1), transparent 58%), rgba(255, 255, 255, 0.03); }
+.data__eyebrow { margin: 0; font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--line); }
+/* 한글 · 가나 · 한자에는 대문자가 없다: 대문자 꾸밈이 섞여 있는 낱말만 바꾸지 않게 한다 ("Token 总量" → "TOKEN 总量") */
+.tv-ui:is(:lang(ko), :lang(ja), :lang(zh)) .data__eyebrow { text-transform: none; }
+/* 숫자 길이(--chars)에 맞춰 줄어든다: 10조(18자)도 좁은 화면 한 줄에 들어간다 */
+.data__hero { margin: 4px 0 2px; font-size: clamp(22px, calc(100cqi / (var(--chars, 13) * 0.6)), 58px); font-weight: 700; line-height: 1.08; letter-spacing: -0.015em; white-space: nowrap; }
+.data__hero-sub { margin: 0 0 16px; font-size: 13.5px; color: var(--muted); }
+.data__split { display: flex; gap: 2px; height: 8px; margin-bottom: 12px; }
+.data__split-part { flex-shrink: 1; flex-basis: 0; min-width: 2px; height: 100%; }
+.data__split-part:first-child { border-start-start-radius: 4px; border-end-start-radius: 4px; }
+.data__split-part:last-child { border-start-end-radius: 4px; border-end-end-radius: 4px; }
+.data__types { display: grid; grid-template-columns: repeat(auto-fit, minmax(118px, 1fr)); gap: 10px 16px; margin: 0 0 18px; }
+.data__type { min-width: 0; }
+.data__type-label { display: flex; align-items: center; font-size: 12.5px; color: var(--muted); }
+.data__type-value { margin: 0; font-size: 19px; font-weight: 700; }
+.data__type-share { margin: 0; font-size: 12.5px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.data .stats { grid-template-columns: repeat(auto-fit, minmax(128px, 1fr)); margin: 0; }
+/* 타일의 숫자는 줄을 바꾸지 않는다: 글자 수(--chars)와 타일 폭에 맞춰 줄어든다 ("US$5,874,472 이상"도 좁은 화면 한 줄에) */
+.data .stat { container-type: inline-size; min-width: 0; padding: 12px 14px; }
+.data .stat__value { font-size: clamp(12px, calc(100cqi / (var(--chars, 8) * 0.62)), clamp(17px, 4.6vw, 24px)); font-variant-numeric: normal; white-space: nowrap; }
+.data__stat-sub { margin: 2px 0 0; font-size: 12px; color: var(--muted); }
+.data__stat--text .stat__value { padding-block: 3px; font-size: 16px; line-height: 1.3; white-space: normal; overflow-wrap: anywhere; text-wrap: balance; }
+
+/* 고른 달 */
+.data__month { display: grid; gap: 12px; min-width: 0; margin-top: 10px; }
+.data__month-head { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.data__month-title { min-width: 7.5em; margin: 0; font-size: 20px; font-weight: 700; text-align: center; }
+.data__month-head--single .data__month-title { min-width: 0; padding-inline: 2px; text-align: start; }
+.data__nav { border: 1px solid var(--border); }
+[dir="rtl"] .data__nav .icon { transform: scaleX(-1); }
+
+/* 누적 세로 막대 */
+.data-chart { display: flex; align-items: flex-start; gap: 8px; min-width: 0; }
+.data-chart__axis { display: flex; flex: none; flex-direction: column-reverse; justify-content: space-between; min-width: 26px; }
+.data-chart__tick { display: flex; align-items: center; justify-content: flex-end; height: 0; font-size: 11.5px; color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.data-chart__scroll { flex: 1 1 0; min-width: 0; overflow-x: auto; overflow-y: hidden; }
+/* 칸 수 × 가장 좁은 칸 폭이 자리를 넘을 때만 가로로 민다 (글자 폭으로 넓어지지 않게 직접 계산한다) */
+.data-chart__plot { display: flex; align-items: flex-start; min-width: 100%; }
+.data-chart__cols { --pad: 20px; position: relative; display: flex; flex: 1 1 0; align-items: flex-start; min-width: calc(var(--n, 1) * var(--band, 6px) + 2 * var(--pad)); padding-inline: var(--pad); }
+.data-chart__grid { position: absolute; inset-inline: 0; pointer-events: none; }
+.data-chart__line { position: absolute; inset-inline: 0; height: 1px; background: rgba(255, 255, 255, 0.07); }
+.data-chart__line--base { background: rgba(255, 255, 255, 0.24); }
+.data-chart__col { position: relative; display: flex; flex: 1 0 6px; flex-direction: column; align-items: stretch; min-width: 6px; padding: 0; border: 0; border-radius: 8px; background: transparent; color: inherit; font: inherit; cursor: default; }
+button.data-chart__col { cursor: pointer; }
+.data-chart__col:focus-visible { outline-offset: -2px; }
+.data-chart__col.is-selected { background: rgba(127, 220, 255, 0.11); }
+.data-chart__bars { position: relative; display: block; }
+.data-chart__stack { position: absolute; bottom: 0; left: 50%; display: flex; flex-direction: column-reverse; width: min(24px, 62%); min-width: 3px; transform: translateX(-50%); }
+.data-chart__seg { display: block; flex: none; }
+.data-chart__seg.is-top { border-radius: 4px 4px 0 0; }
+.data-chart.is-dense .data-chart__stack { width: 72%; }
+.data-chart.is-dense .data-chart__seg.is-top { border-radius: 2px 2px 0 0; }
+.data-chart__col:hover .data-chart__stack, .data-chart__col:focus-visible .data-chart__stack { filter: brightness(1.2); }
+.data-chart__cap { position: absolute; left: 50%; transform: translateX(-50%); font-size: 11.5px; font-weight: 700; color: var(--fg); font-variant-numeric: tabular-nums; white-space: nowrap; visibility: hidden; pointer-events: none; }
+.data-chart.has-caps .data-chart__cap, .data-chart__col.is-peak .data-chart__cap { visibility: visible; }
+.data-chart__x { display: flex; flex-direction: column; align-items: center; min-height: 38px; padding-top: 6px; font-size: 11.5px; line-height: 1.25; color: var(--muted); white-space: nowrap; }
+.data-chart__x-main, .data-chart__x-sub { display: block; }
+.data-chart__x-sub { visibility: hidden; }
+.data-chart__col.has-sub .data-chart__x-sub { visibility: visible; }
+.data-chart__col.is-quiet .data-chart__x-main { visibility: hidden; }
+.data-chart__col.is-selected .data-chart__x-main { color: var(--fg); font-weight: 700; }
+.data__card--days .data-chart__x { min-height: 24px; }
+/* 오래된 기록이 빠졌을 수 있는 달: 가로축 아래의 점선 (범례는 차트 아래 주석). 칸 from 부터 count 칸에 걸친다. */
+.data-chart__mark { position: absolute; bottom: 0; inset-inline-start: calc(var(--pad) + (100% - 2 * var(--pad)) * var(--from) / var(--n) + 6px); width: calc((100% - 2 * var(--pad)) * var(--count) / var(--n) - 12px); border-bottom: 1.5px dashed rgba(139, 149, 167, 0.75); pointer-events: none; }
+.data-chart__names { display: grid; flex: none; align-items: end; padding-inline-end: 4px; pointer-events: none; }
+.data-chart__name { grid-area: 1 / 1; font-size: 11.5px; line-height: 16px; color: var(--muted); white-space: nowrap; }
+@container (max-width: 560px) {
+  .data-chart__names { display: none; }
+  .data-chart__cols { --pad: 8px; }
+}
+
+/* 툴팁: 값이 앞, 이름이 뒤. 계열은 짧은 선으로 표시한다 */
+.data__tip { position: fixed; top: 0; left: 0; z-index: 5; min-width: 180px; max-width: min(300px, calc(100vw - 16px)); padding: 10px 12px; border: 1px solid var(--border); border-radius: 10px; background: var(--surface-solid); box-shadow: 0 10px 30px rgba(0, 0, 0, 0.55); font-size: 13px; pointer-events: none; }
+.data__tip-title { margin-bottom: 5px; font-weight: 700; }
+.data__tip-row { display: grid; grid-template-columns: 12px auto 1fr; align-items: center; gap: 8px; }
+.data__tip-key { height: 3px; border-radius: 2px; }
+.data__tip-value { font-weight: 700; font-variant-numeric: tabular-nums; }
+.data__tip-label { color: var(--muted); text-align: end; }
+.data__tip-note { margin-top: 6px; font-size: 12px; color: var(--muted); }
+
+/* 표 */
+.data__scroll { max-width: 100%; overflow-x: auto; }
+.data__scroll:focus-visible { outline-offset: -2px; }
+/* 가로로 더 있는 쪽을 흐린다 (data-more 는 data.chart.js 의 fadeEdges 가 단다). 표는 이름 칸과 합계 칸이 가장자리에 붙어 있으므로 붙은 칸이 없는 끝만 흐린다. */
+.data-chart__scroll { scroll-padding-inline: 28px; --fade-start: 0px; --fade-end: 0px; --fade-to: to right; }
+[dir="rtl"] .data-chart__scroll { --fade-to: to left; }
+.data-chart__scroll[data-more="start"], .data-chart__scroll[data-more="both"] { --fade-start: 26px; }
+.data-chart__scroll[data-more="end"], .data-chart__scroll[data-more="both"] { --fade-end: 26px; }
+.data-chart__scroll[data-more] { -webkit-mask-image: linear-gradient(var(--fade-to), transparent, #000 var(--fade-start), #000 calc(100% - var(--fade-end)), transparent); mask-image: linear-gradient(var(--fade-to), transparent, #000 var(--fade-start), #000 calc(100% - var(--fade-end)), transparent); }
+.data__scroll[data-more="end"]:not(:has(.data__table--matrix)), .data__scroll[data-more="both"]:not(:has(.data__table--matrix)) { -webkit-mask-image: linear-gradient(to right, #000 calc(100% - var(--fade, 36px)), transparent); mask-image: linear-gradient(to right, #000 calc(100% - var(--fade, 36px)), transparent); }
+[dir="rtl"] .data__scroll[data-more="end"]:not(:has(.data__table--matrix)), [dir="rtl"] .data__scroll[data-more="both"]:not(:has(.data__table--matrix)) { -webkit-mask-image: linear-gradient(to left, #000 calc(100% - var(--fade, 36px)), transparent); mask-image: linear-gradient(to left, #000 calc(100% - var(--fade, 36px)), transparent); }
+.data__table { font-size: 13.5px; }
+.data .table th, .data .table td { padding: 7px 10px; }
+.data__table thead th { white-space: nowrap; }
+.data__table tbody th, .data__table tfoot th { font-weight: 500; white-space: nowrap; overflow-wrap: normal; }
+/* 가로로 밀어도 줄의 이름은 남는다. 바탕은 카드의 색(바탕 위 3% 흰색)과 같게 */
+.data__table th:first-child { position: sticky; inset-inline-start: 0; padding-inline-start: 0; background: #0d0e12; }
+.data__table:has(tfoot) tbody tr:last-child th, .data__table:has(tfoot) tbody tr:last-child td { border-bottom-color: rgba(255, 255, 255, 0.24); }
+/* 도구별 칸이 여럿인 표: 가로로 밀어도 끝의 합계 칸이 남는다 (넘칠 때만 경계선을 긋는다) */
+.data__table--matrix th:last-child, .data__table--matrix td:last-child { position: sticky; inset-inline-end: 0; padding-inline-end: 2px; background: #0d0e12; }
+.data__scroll[tabindex] .data__table--matrix th:last-child, .data__scroll[tabindex] .data__table--matrix td:last-child { border-inline-start: 1px solid var(--border); }
+.data .data__sum th, .data .data__sum td { border-bottom: 0; font-weight: 700; }
+/* 숫자 두 벌: 자리가 되면 정확한 값, 넘치면 줄인 값 (정확한 값은 낭독기에 남는다) */
+.data__num { position: relative; }
+.data__num-short { display: none; }
+.data__scroll.is-tight .data__num-short { display: inline; }
+.data__scroll.is-tight .data__num-full { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.data__agent.is-long { display: inline-block; min-width: 11em; max-width: 15em; white-space: normal; overflow-wrap: anywhere; }
+
+/* 모델 순위: 넓으면 표, 좁으면 줄마다 카드 (역할은 마크업에 적혀 있어 표로 읽힌다) */
+.data__rank { font-size: 14px; }
+.data .data__rank th, .data .data__rank td { padding-inline: 7px; }
+.data .data__rank tbody th, .data .data__rank tbody td { vertical-align: baseline; }
+.data__rank-n { width: 2em; color: var(--muted); }
+.data .data__rank-model { font-weight: 600; white-space: nowrap; overflow-wrap: normal; }
+.data .data__rank-model.is-long { min-width: 16em; white-space: normal; overflow-wrap: anywhere; }
+.data__rank-agent { white-space: nowrap; }
+.data__rank-via { display: flex; align-items: baseline; }
+.data__rank-via + .data__rank-via { margin-top: 3px; }
+.data__rank-via .swatch { flex: none; }
+.data__rank-via.is-long { min-width: 12em; white-space: normal; overflow-wrap: anywhere; }
+.data__rank-part { margin-inline-start: 7px; font-size: 12px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.data__rank-share { width: 24%; min-width: 126px; white-space: nowrap; }
+.data__rank-bar { display: flex; align-items: center; gap: 8px; }
+/* 몫 막대: 도구 계열별 조각, 조각 사이 2px 틈, 끝만 둥글게 */
+.data__meter { display: flex; flex: 1 1 0; gap: 2px; min-width: 28px; height: 8px; overflow: hidden; border-start-end-radius: 4px; border-end-end-radius: 4px; background: rgba(255, 255, 255, 0.07); }
+.data__meter-fill { flex: 0 1 auto; min-width: 2px; height: 100%; }
+.data__meter-fill:last-child { border-start-end-radius: 4px; border-end-end-radius: 4px; }
+.data__rank-pct { flex: none; min-width: 3.3em; text-align: end; font-variant-numeric: tabular-nums; }
+.data__rank-date { font-size: 12.5px; color: var(--muted); white-space: nowrap; }
+.data__cell-label { display: none; }
+.data__more { margin-top: 12px; font-size: 13px; font-weight: 600; }
+/* 표는 일곱 칸이라 840px 는 있어야 들어간다(여러 해에 걸친 날짜 · 에이전트 여럿). 그보다 좁으면 카드로 바꾼다. */
+@container (max-width: 840px) {
+  .data__rank, .data__rank tbody { display: block; }
+  .data__rank thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  /* 순위 숫자는 왼쪽 여백에 두고, 나머지 칸은 흐르게 한다: 날짜가 길면(여러 해 · 긴 언어) 잘리지 않고 다음 줄로 넘어간다 */
+  .data__rank tr { position: relative; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; padding-block: 11px; padding-inline-start: 2.2em; border-bottom: 1px solid var(--border); }
+  .data .data__rank th, .data .data__rank td { padding: 0; border: 0; }
+  .data__rank-pct { min-width: 3.6em; }
+  .data .data__rank .data__rank-n { position: absolute; inset-inline-start: 0; top: 11px; width: auto; text-align: start; }
+  .data .data__rank-model, .data .data__rank-model.is-long { flex: 1 1 0; min-width: 0; white-space: normal; overflow-wrap: anywhere; }
+  /* 보이는 순서: 모델 이름과 값이 첫 줄, 그 아래 에이전트 · 몫 막대 · 날짜 (마크업의 칸 순서는 표 그대로다) */
+  .data__rank-value { flex: none; order: 1; font-weight: 700; }
+  .data__rank-agent { display: flex; flex: 1 0 100%; order: 2; flex-wrap: wrap; gap: 2px 14px; font-size: 13px; color: var(--muted); white-space: normal; }
+  .data__rank-via + .data__rank-via { margin-top: 0; }
+  .data__rank-via.is-long { min-width: 0; }
+  .data__rank-share { flex: 1 0 100%; order: 3; width: auto; min-width: 0; }
+  .data__rank-date { flex: 0 1 auto; order: 4; font-size: 12px; white-space: normal; }
+  .data__rank-date .data__cell-label { display: inline; margin-inline-end: 5px; }
+}
+/* 에이전트 표: 좁으면 줄마다 이름 + 합계, 그 아래 종류별 값에 이름표를 붙인다 (가로로 밀지 않아도 모든 값이 보인다).
+   줄인 숫자(.is-tight)로도 740px 는 있어야 표가 들어간다. */
+@container (max-width: 740px) {
+  .data__agents thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .data__agents, .data__agents tbody, .data__agents tfoot { display: block; }
+  .data__agents tr { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px 10px; padding: 12px 0; border-bottom: 1px solid var(--border); }
+  .data__agents tfoot tr { border-bottom: 0; padding-bottom: 2px; }
+  .data .data__agents th, .data .data__agents td { position: static; min-width: 0; padding: 0; border: 0; background: none; text-align: start; white-space: normal; }
+  .data .data__agents .data__agents-name { grid-area: 1 / 1 / 2 / 4; font-weight: 600; overflow-wrap: anywhere; }
+  .data .data__agents .data__agents-total { grid-area: 1 / 4 / 2 / 5; justify-self: end; font-weight: 700; text-align: end; white-space: nowrap; } /* 큰 단위("5,9 nghìn tỷ")도 한 줄 */
+  .data__agents-part { font-size: 13.5px; }
+  .data__agents-part--wide { grid-column: span 2; }
+  .data__agents .data__cell-label { display: block; font-size: 11.5px; line-height: 1.3; color: var(--muted); }
+  .data__agents .data__agent.is-long { display: inline; min-width: 0; max-width: none; }
+  .data__agents .data__num-short { display: inline; }
+  .data__agents .data__num-full { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+}
+
+/* 집계 범위 */
+.data__cov + .data__cov { margin-top: 16px; }
+.data__cov-title, .data__cov-summary { margin: 0 0 6px; font-size: 13.5px; font-weight: 700; }
+.data__cov-title { display: flex; align-items: center; gap: 8px; }
+.data__cov-summary { color: var(--muted); cursor: pointer; unicode-bidi: normal; } /* 안의 글자 칸이 제 방향을 잡는다: 줄 자체는 화면의 방향을 따른다 */
+.data__cov .icon { flex: none; width: 18px; height: 18px; color: var(--muted); vertical-align: -4px; }
+.data__cov-summary .icon { margin-inline: 2px 6px; }
+.data__cov--counted .icon { color: var(--line); }
+.data__cov--failed .data__cov-title, .data__cov--failed .icon { color: var(--amber); }
+.data__cov-lead { max-width: 76ch; margin: 0 0 6px; padding-inline-start: 26px; font-size: 12.5px; color: var(--muted); }
+.data__cov-list { display: grid; gap: 5px; margin: 0; padding: 0; padding-inline-start: 26px; list-style: none; }
+.data__cov-list--inline { display: flex; flex-wrap: wrap; gap: 6px; }
+.data__cov-list--inline .data__cov-item { padding: 2px 10px; border: 1px solid var(--border); border-radius: 999px; }
+.data__cov-item { font-size: 13.5px; }
+.data__cov-name { font-weight: 600; }
+.data__cov-detail { display: block; font-size: 12.5px; color: var(--muted); }
+
+/* 번역이 없는 언어는 문장이 영어로 나온다. RTL 화면에서 그 문장의 낱말·문장부호 순서가 뒤섞이지 않게, 문장이 든 요소는 방향을 글자에서 정한다.
+   (바탕 규칙은 p · h1~h3 · li · caption 만 다룬다. 줄 맞춤은 화면 방향을 따른다.) */
+.data__tag, .data__footnote-text, .data__cov-name, .data__cov-detail, .data__cov-title span, .data__cov-summary span, .data__stat-sub, .data .stat__label, .data__tip-title, .data__tip-note, .data__rank-via-name, .data__cell-label, .data__h { unicode-bidi: plaintext; }
+.data__footnote-text, .data__cov-detail, .data__stat-sub, .data .stat__label, .data__tip-title, .data__tip-note, .data__h, .data__cell-label { text-align: left; }
+[dir="rtl"] .data__footnote-text, [dir="rtl"] .data__cov-detail, [dir="rtl"] .data__stat-sub, [dir="rtl"] .data .stat__label, [dir="rtl"] .data__tip-title, [dir="rtl"] .data__tip-note, [dir="rtl"] .data__h, [dir="rtl"] .data__cell-label { text-align: right; }
+
+/* 고대비(강제 색) 모드에서도 표식의 색은 남긴다: 바탕색을 지우면 막대가 사라진다 */
+@media (forced-colors: active) {
+  .data-chart__seg, .data__key, .data__meter-fill, .data__split-part, .data__tip-key, .data .swatch { forced-color-adjust: none; }
+}
+
+@media (max-width: 600px) {
+  .data__card { padding: 14px 14px 16px; }
+  .data__seg-btn, .data__chip { min-height: 34px; }
+  .data__month-title { font-size: 18px; }
+}

@@ -1,0 +1,138 @@
+{
+  "story.period.all": "पूरी अवधि",
+  "story.period.range": "{from} – {to}",
+  "story.intro.kicker": "Token Voyage · {period}",
+  "story.intro.title": "सारे टोकन टेक्स्ट की एक ही लाइन में छापें।",
+  "story.intro.note": "एक टोकन छपने पर लगभग 1 सें॰मी॰ का होता है। लाइन आपके कीबोर्ड से शुरू होती है।",
+  "story.empty.title": "अभी कोई टोकन नहीं।",
+  "story.empty.note": "इस अवधि में कोई इस्तेमाल दर्ज नहीं है।",
+  "story.total.context": "{period}: आपने इस्तेमाल किए",
+  "story.total.contextAtLeast": "{period}: आपने इस्तेमाल किए कम से कम",
+  "story.total.note": {
+    "one": "टोकन ({compact})",
+    "other": "टोकन ({compact})"
+  },
+  "story.total.unit": {
+    "one": "टोकन",
+    "other": "टोकन"
+  },
+  "story.total.days": {
+    "one": "{n} सक्रिय दिन",
+    "other": "{n} सक्रिय दिन"
+  },
+  "story.zoom.context": "एक के बाद एक छापें, तो आपकी लाइन की लंबाई है",
+  "story.zoom.note": {
+    "one": "{tokens} टोकन, एक ही लाइन में",
+    "other": "{tokens} टोकन, एक ही लाइन में"
+  },
+  "story.here.context": "आपकी लाइन ने आखिरी बार जो पड़ाव पार किया",
+  "story.here.date": "{date} को पहुँचे।",
+  "story.here.dateBy": "{date} तक पहुँच चुके थे।",
+  "story.here.end": "आप नक्शे का हर पड़ाव पार कर चुके हैं।",
+  "story.here.first.context": "आपकी लाइन अपने पहले पड़ाव की ओर बढ़ रही है",
+  "story.here.first.note": {
+    "one": "वहाँ पहुँचने के लिए {tokens} टोकन और।",
+    "other": "वहाँ पहुँचने के लिए {tokens} टोकन और।"
+  },
+  "story.here.next": "अगला पड़ाव",
+  "story.here.toGo": {
+    "one": "{percent} रास्ता तय · {tokens} टोकन और",
+    "other": "{percent} रास्ता तय · {tokens} टोकन और"
+  },
+  "story.here.count": "पड़ाव {n}/{total}",
+  "story.books.context": "अगर हर टोकन अंग्रेज़ी गद्य होता, तो यह मोटे तौर पर इतना होता",
+  "story.books.novels": {
+    "one": "{n} उपन्यास",
+    "other": "{n} उपन्यास"
+  },
+  "story.books.pages": {
+    "one": "{n} पेज",
+    "other": "{n} पेज"
+  },
+  "story.books.words": {
+    "one": "{n} शब्द",
+    "other": "{n} शब्द"
+  },
+  "story.books.note": "बिना रुके पढ़ें, तो लगभग {time}।",
+  "story.books.list": "यही टोकन टेक्स्ट के रूप में",
+  "story.books.row.novels": "उपन्यास",
+  "story.books.row.pages": "पेज",
+  "story.books.row.words": "शब्द",
+  "story.books.row.characters": "अक्षर",
+  "story.model.context": "आपका सबसे ज़्यादा इस्तेमाल किया गया मॉडल",
+  "story.model.share": "आपके सभी टोकन का {share}",
+  "story.model.only": "हर टोकन इसी एक मॉडल से गुज़रा।",
+  "story.model.list": "टॉप मॉडल",
+  "story.agents.context": {
+    "one": "{n} एजेंट, सबसे ज़्यादा इस्तेमाल किया गया",
+    "other": "{n} एजेंटों में सबसे ज़्यादा इस्तेमाल किया गया"
+  },
+  "story.agents.list": "एजेंट",
+  "story.records.context": "आपका सबसे व्यस्त दिन: {date}",
+  "story.records.onlyDay": "सब कुछ एक ही दिन में हुआ: {date}",
+  "story.records.hero": {
+    "one": "{tokens} टोकन",
+    "other": "{tokens} टोकन"
+  },
+  "story.records.streak": {
+    "one": "सबसे लंबा सिलसिला: {n} दिन, {from} – {to}",
+    "other": "सबसे लंबा सिलसिला: लगातार {n} दिन, {from} – {to}"
+  },
+  "story.records.best": "निजी रिकॉर्ड",
+  "story.records.bestOf": "{period} का रिकॉर्ड",
+  "story.records.list": "रिकॉर्ड",
+  "story.records.row.month": "सबसे व्यस्त महीना",
+  "story.records.row.active": "सक्रिय दिन",
+  "story.records.days": {
+    "one": "{n} दिन",
+    "other": "{n} दिन"
+  },
+  "story.rank.context": "आपका 30 दिनों का इस्तेमाल, प्रतिभागियों के बीच",
+  "story.rank.band": "टॉप {lo} और टॉप {hi} के बीच कहीं।",
+  "story.rank.list": "प्रतिभागी क्या इस्तेमाल करते हैं",
+  "story.beyond.context": "और पीछे हटें। दूसरी लाइनें यहाँ जाकर खत्म होती हैं।",
+  "story.beyond.contextPassed": "और पीछे हटें। दूसरी सारी लाइनें आपकी लाइन के भीतर ही खत्म होती हैं।",
+  "story.beyond.contextPlain": "पीछे हटते जाएँ।",
+  "story.beyond.horizon": "वह क्षितिज, जहाँ कोई लाइन नहीं पहुँची",
+  "story.beyond.list": "आपकी लाइन के मुकाबले",
+  "story.beyond.you": "आपकी लाइन",
+  "story.beyond.tokens": {
+    "one": "{tokens} टोकन",
+    "other": "{tokens} टोकन"
+  },
+  "story.beyond.tokensAbout": {
+    "one": "लगभग {tokens} टोकन",
+    "other": "लगभग {tokens} टोकन"
+  },
+  "story.beyond.passed": "पार किया",
+  "story.beyond.times": "{n} गुना",
+  "story.beyond.timesAbout": "लगभग {n} गुना",
+  "story.summary.title": "आपका सफ़र · {period}",
+  "story.summary.hero": {
+    "one": "{tokens} टोकन · {distance}",
+    "other": "{tokens} टोकन · {distance}"
+  },
+  "story.summary.heroAtLeast": {
+    "one": "कम से कम {tokens} टोकन · {distance}",
+    "other": "कम से कम {tokens} टोकन · {distance}"
+  },
+  "story.summary.next": {
+    "one": "अगला पड़ाव: {stage} ({tokens} टोकन और)",
+    "other": "अगला पड़ाव: {stage} ({tokens} टोकन और)"
+  },
+  "story.summary.end": "आप नक्शे का हर पड़ाव पार कर चुके हैं।",
+  "story.summary.list": "यह सफ़र",
+  "story.summary.row.stops": "पार किए गए पड़ाव",
+  "story.summary.row.model": "टॉप मॉडल",
+  "story.summary.row.busiest": "सबसे व्यस्त दिन",
+  "story.summary.row.active": "सक्रिय दिन",
+  "story.summary.stops": "{total} में से {n}",
+  "story.spoken.list": "{title}: {items}।",
+  "story.spoken.row": "{name} {value}",
+  "story.spoken.ring": "{name}: {amount}, {value}",
+  "story.actions.label": "कहानी के बाद",
+  "story.actions.share": "कार्ड सेव करें",
+  "story.actions.explore": "एक्सप्लोर करें",
+  "story.actions.replay": "फिर से देखें",
+  "story.actions.link": "लिंक शेयर करें"
+}

@@ -1,0 +1,23 @@
+{
+  "shell.title": "Token Voyage",
+  "shell.modes": "Vista",
+  "shell.mode.story": "Historia",
+  "shell.mode.explore": "Explorar",
+  "shell.mode.passport": "Pasaporte",
+  "shell.mode.data": "Datos",
+  "shell.mode.rank": "Ranking",
+  "shell.scale": "Radio visible",
+  "shell.prev": "Diapositiva anterior",
+  "shell.next": "Diapositiva siguiente",
+  "shell.play": "Reproducir",
+  "shell.pause": "Pausar",
+  "shell.language": "Idioma",
+  "shell.share": "Compartir",
+  "shell.export": "Exportar vídeo",
+  "shell.settings": "Ajustes",
+  "shell.close": "Cerrar",
+  "shell.noWebgl": "La vista en 3D necesita WebGL 2, que este navegador o dispositivo no ofrece. Todas las cifras están aquí, en la vista Datos.",
+  "shell.contextLost": "La vista en 3D se ha detenido. Recarga la página o abre Datos para ver las cifras.",
+  "shell.scaleNow": "Radio visible: {distance}",
+  "shell.panelError": "No se ha podido mostrar esta vista. El resto del informe sigue funcionando."
+}

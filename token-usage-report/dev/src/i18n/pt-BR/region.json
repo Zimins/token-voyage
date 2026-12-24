@@ -1,0 +1,13 @@
+{
+  "region.city": "Sua cidade",
+  "region.pair": "A outra cidade",
+  "region.pair.sub": "{height} abaixo da linha",
+  "region.drop": "Solo: {height} abaixo",
+  "region.mark.marathon": "Uma maratona",
+  "region.fact.city": "Esta cidade é inventada e tem cerca de {width} de ponta a ponta. O Token Voyage lê apenas seu fuso horário, nunca sua localização, então desenha uma cidade de exemplo onde a sua estaria.",
+  "region.fact.pair": "A linha é reta e a Terra é redonda. Depois de {distance}, o solo já se curvou e está {height} abaixo da linha.",
+  "region.fact.drop": "A {distance} do seu teclado, o solo está {height} abaixo da linha. A linha continua reta enquanto a Terra se curva.",
+  "region.fact.marathon": "Uma maratona tem {length}. Sua linha passou por essa marca a {tokens} tokens do seu teclado.",
+  "region.fact.pairAhead": "A Terra é redonda e a linha é reta. Uma linha que chegasse até aqui, a {distance}, estaria a {height} do solo neste ponto.",
+  "region.source": "Token Voyage: um país de exemplo gerado a partir de uma semente fixa, não um mapa"
+}

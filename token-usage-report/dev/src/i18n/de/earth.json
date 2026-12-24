@@ -1,0 +1,20 @@
+{
+  "earth.home": "Du bist hier",
+  "earth.home.sub": "nach Zeitzone platziert",
+  "earth.home.subGuessed": "nach Sprache platziert",
+  "earth.home.fact": "Dieser Punkt ist die wichtigste Stadt in der Zeitzone deines Computers, nicht deine Adresse. Der Bericht liest nur die Zeitzone, und sie verlässt diese Seite nie.",
+  "earth.home.factGuessed": "Die Zeitzone deines Computers nennt keinen Ort. Dieser Punkt ist deshalb nur eine Standardstadt für die Sprache dieses Berichts. Er ist nicht deine Adresse, und nichts über deinen Standort verlässt diese Seite.",
+  "earth.earth": "Erde",
+  "earth.earth.sub": "{diameter} Durchmesser",
+  "earth.earth.fact": "Die Erde hat {diameter} Durchmesser. Deine Linie beginnt ganz oben und läuft geradeaus, deshalb sinkt der runde Boden darunter immer weiter ab.",
+  "earth.karman": "Kármán-Linie",
+  "earth.karman.fact": "Nach allgemeiner Übereinkunft beginnt der Weltraum {altitude} über dem Meeresspiegel. Eine gerade Linie verlässt einen runden Planeten: {distance} von deinem Schreibtisch entfernt ist deine Linie schon so hoch.",
+  "earth.iss": "Raumstation",
+  "earth.iss.fact": "Die Internationale Raumstation fliegt in etwa {altitude} Höhe und umkreist die Erde alle {period}. Hier bewegt sie sich {speed}-mal so schnell wie die echte.",
+  "earth.iss.factStill": "Die Internationale Raumstation fliegt in etwa {altitude} Höhe und umkreist die Erde alle {period}.",
+  "earth.geostationary": "Geostationäre Satelliten",
+  "earth.geostationary.fact": "{altitude} über dem Äquator umkreist ein Satellit die Erde einmal am Tag und steht deshalb immer über demselben Punkt. Auf diesem Ring befinden sich Wetter- und Rundfunksatelliten.",
+  "earth.altitudeSub": "{altitude} hoch",
+  "earth.altitude": "{distance} über dem Boden",
+  "earth.altitude.fact": "Deine Linie ist gerade und die Erde ist rund. Am Ende der Linie, {reach} von deinem Schreibtisch entfernt, liegt der Boden {distance} tiefer."
+}

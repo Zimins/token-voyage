@@ -1,0 +1,11 @@
+{
+  "desk.computer": "あなたのコンピューター",
+  "desk.computerFact": "線はここから始まります。使ったトークンは、1つにつき{length}の文字として印刷されます。",
+  "desk.keys": "キーボード",
+  "desk.keysFact": "1トークンは約{characters}文字です。{points}ポイントの文字で印刷すると、{length}になります。",
+  "desk.edge": "机の端",
+  "desk.edgeFact": "線は画面から{distance}のところで机を離れます。ここまでが最初の{tokens}トークンです。",
+  "desk.sourceLine": "このレポートで使う縮尺",
+  "desk.sourceToken": "タイプライター大の文字で印刷した英文についての経験則",
+  "desk.sourceTypical": "一般的な机の大きさ（実際の机を測ったものではありません）"
+}

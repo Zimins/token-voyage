@@ -1,0 +1,23 @@
+{
+  "shell.title": "Token Voyage",
+  "shell.modes": "Visualização",
+  "shell.mode.story": "História",
+  "shell.mode.explore": "Explorar",
+  "shell.mode.passport": "Passaporte",
+  "shell.mode.data": "Dados",
+  "shell.mode.rank": "Ranking",
+  "shell.scale": "Raio visível",
+  "shell.prev": "Slide anterior",
+  "shell.next": "Próximo slide",
+  "shell.play": "Reproduzir",
+  "shell.pause": "Pausar",
+  "shell.language": "Idioma",
+  "shell.share": "Compartilhar",
+  "shell.export": "Exportar vídeo",
+  "shell.settings": "Configurações",
+  "shell.close": "Fechar",
+  "shell.noWebgl": "A visualização em 3D precisa do WebGL 2, que este navegador ou dispositivo não oferece. Todos os números estão aqui, na visualização Dados.",
+  "shell.contextLost": "A visualização em 3D parou. Recarregue a página ou abra Dados para ver os números.",
+  "shell.scaleNow": "Raio visível: {distance}",
+  "shell.panelError": "Não foi possível mostrar esta visualização. O restante do relatório continua funcionando."
+}

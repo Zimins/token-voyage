@@ -1,0 +1,32 @@
+{
+  "name": "token-usage-ranking",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Optional, anonymous ranking for the token-usage-report tool (Cloudflare Workers + D1).",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "site": "node scripts/site.mjs",
+    "dev": "wrangler dev --local",
+    "db:migrate:local": "wrangler d1 migrations apply token-usage-ranking --local",
+    "typecheck": "wrangler types && tsc",
+    "test": "vitest run",
+    "e2e": "node scripts/e2e.mjs",
+    "check": "pnpm run site && pnpm run typecheck && pnpm run test && pnpm run e2e"
+  },
+  "devDependencies": {
+    "@cloudflare/vitest-plugin": "1.13.2",
+    "esbuild": "0.28.2",
+    "subset-font": "2.10.0",
+    "typescript": "7.1.2",
+    "vitest": "5.1.2",
+    "wrangler": "4.176.2"
+  },
+  "dependencies": {
+    "@resvg/resvg-wasm": "2.6.2",
+    "jpeg-js": "0.4.4"
+  }
+}

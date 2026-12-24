@@ -1,0 +1,23 @@
+{
+  "shell.title": "Token Voyage",
+  "shell.modes": "View",
+  "shell.mode.story": "Story",
+  "shell.mode.explore": "Explore",
+  "shell.mode.passport": "Passport",
+  "shell.mode.data": "Data",
+  "shell.mode.rank": "Rank",
+  "shell.scale": "View radius",
+  "shell.prev": "Previous slide",
+  "shell.next": "Next slide",
+  "shell.play": "Play",
+  "shell.pause": "Pause",
+  "shell.language": "Language",
+  "shell.share": "Share",
+  "shell.export": "Export video",
+  "shell.settings": "Settings",
+  "shell.close": "Close",
+  "shell.noWebgl": "The 3D view needs WebGL 2, which this browser or device does not provide. The numbers are all here in the Data view.",
+  "shell.contextLost": "The 3D view stopped. Reload the page, or open Data to see the numbers.",
+  "shell.scaleNow": "View radius: {distance}",
+  "shell.panelError": "This view could not be shown. The rest of the report still works."
+}

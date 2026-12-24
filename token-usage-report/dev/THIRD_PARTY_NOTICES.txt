@@ -1,0 +1,120 @@
+THIRD-PARTY NOTICES
+
+Token Voyage is delivered as one HTML file. The software and data listed here
+are built into that file. Their licences ask that the notices below travel
+with every copy of it, so this text belongs inside the HTML file itself.
+(Web addresses are written without a scheme on purpose: the HTML file
+contains no link that a browser or a scanner could mistake for a request.)
+
+  1. three 0.188.0 (three.js)        MIT License
+  2. mp4-muxer 5.2.2                 MIT License
+  3. Natural Earth                   public domain
+     (reached through world-atlas 2.0.2, ISC License)
+
+Nothing else from a third party is in the file: no fonts, no icon sets, no
+images, no analytics. Text is drawn with the fonts of the device.
+
+
+================================================================================
+1. three 0.188.0 (three.js)
+================================================================================
+
+Used for: all 3D drawing.
+Source:   github.com/mrdoob/three.js
+Licence:  MIT
+
+The MIT License
+
+Copyright © 2010-2026 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+
+================================================================================
+2. mp4-muxer 5.2.2
+================================================================================
+
+Used for: writing the MP4 file when the story is exported as a video.
+Source:   github.com/Vanilagy/mp4-muxer
+Licence:  MIT
+
+MIT License
+
+Copyright (c) 2023 Vanilagy
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+================================================================================
+3. Natural Earth (land mask of the globe)
+================================================================================
+
+Used for: the land and sea mask that draws the continents on the globe
+          (src/data/landmask.js). The mask is a coarse grid of land or sea
+          cells made from the Natural Earth land polygons.
+Source:   naturalearthdata.com
+Licence:  public domain
+
+Made with Natural Earth. Free vector and raster map data @ naturalearthdata.com.
+
+Natural Earth places all of its vector and raster map data in the public
+domain. No permission is needed to use it, and credit is welcome but not
+required.
+
+The polygons are read from the package world-atlas 2.0.2
+(github.com/topojson/world-atlas), which redistributes Natural Earth
+data as TopoJSON under the ISC License:
+
+Copyright 2013-2019 Michael Bostock
+
+Permission to use, copy, modify, and/or distribute this software for any purpose
+with or without fee is hereby granted, provided that the above copyright notice
+and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH
+REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY AND
+FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY SPECIAL, DIRECT,
+INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS
+OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER
+TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
+THIS SOFTWARE.
+
+
+================================================================================
+Tools used to build and test, not part of the HTML file
+================================================================================
+
+esbuild (MIT), playwright-core (Apache-2.0), topojson-client (ISC). They run
+on the developer's machine only. Their licences are in their own packages.

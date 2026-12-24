@@ -1,0 +1,55 @@
+/* 변수 · 리셋 · 화면 틀(.tv-*) · 공통 부품(.icon-btn .btn .sr-only .icon). 엔진 담당 파일이다(동결). 색은 src/util/color.js 의 THEME 과 같은 값이다.
+   전역 상태는 <html> 의 속성이다: data-mode · data-panel · data-webgl · data-rm · data-ready · dir · lang.
+   모듈 CSS 는 html[data-mode="explore"] .rail { … } 처럼 쓴다 (규칙은 SPEC A.9, 검사는 tools/css-check.mjs). */
+:root {
+  --bg: #05060a; --fg: #eef3f8; --muted: #8b95a7;
+  --line: #bff3ff; --line-glow: #35c9ff; --amber: #ffb45e; --violet: #9b8cff; --gold: #ffd36a; --signal: #8dffcb;
+  --surface: rgba(14, 17, 24, 0.84); --surface-solid: #0e1118; --border: rgba(255, 255, 255, 0.11); --hover: rgba(255, 255, 255, 0.09);
+  --focus: #7fdcff; --radius: 12px;
+  --bar-h: 56px; --tabbar-h: 0px; --rail-w: 44px;
+  --font: system-ui, -apple-system, "Segoe UI", Roboto, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans", sans-serif; /* 언어를 알면 src/fonts.js 의 목록으로 바뀐다 */
+  /* 쌓이는 순서 */
+  --z-stage: 0; --z-rail: 10; --z-controls: 15; --z-bar: 20; --z-tabs: 25; --z-panel: 30; --z-dialog: 40; --z-toast: 50;
+  color-scheme: dark;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; background: var(--bg); color: var(--fg); font: 15px/1.5 var(--font); overflow: hidden; -webkit-text-size-adjust: 100%; }
+button, select, input { font: inherit; color: inherit; }
+button { cursor: pointer; }
+button:disabled { cursor: default; opacity: 0.45; }
+[hidden] { display: none !important; }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+.sr-only { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
+
+.tv-app { position: fixed; inset: 0; }
+.tv-stage { position: absolute; inset: 0; margin: auto; overflow: hidden; background: var(--bg); z-index: var(--z-stage); touch-action: none; user-select: none; -webkit-user-select: none; }
+.tv-stage canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.tv-stage #overlay { pointer-events: none; }
+/* #size=portrait / landscape: 영상 비율로 무대를 가둔다 */
+.tv-stage[data-size="portrait"] { width: min(100vw, 100vh * 9 / 16); height: min(100vh, 100vw * 16 / 9); }
+.tv-stage[data-size="landscape"] { width: min(100vw, 100vh * 16 / 9); height: min(100vh, 100vw * 9 / 16); }
+html[data-mode="explore"] .tv-stage { cursor: grab; }
+html[data-mode="explore"] .tv-stage.is-dragging { cursor: grabbing; }
+.tv-note { position: absolute; inset: 0; margin: auto; height: max-content; max-width: 30em; padding: 0 24px; text-align: center; color: var(--muted); }
+html[data-webgl="0"] .tv-stage canvas { display: none; }
+html[data-webgl="lost"] .tv-stage canvas { visibility: hidden; } /* 컨텍스트를 잃은 동안: 안내만 보인다 */
+
+.tv-ui { position: absolute; inset: 0; pointer-events: none; }
+.tv-ui > * { pointer-events: auto; }
+.tv-ui:lang(ja) { word-break: auto-phrase; } /* 일본어는 문절 사이에서 줄을 바꾼다 (모르는 브라우저는 무시하고 평소대로 한다) */
+.tv-ui:lang(ko) { word-break: keep-all; } /* 한국어는 낱말 사이에서만 줄을 바꾼다 (모듈 CSS 는 넘칠 때만 overflow-wrap 을 더한다) */
+
+.icon-btn { display: inline-grid; place-items: center; width: 36px; height: 36px; padding: 0; border: 0; border-radius: 10px; background: transparent; color: var(--fg); flex: none; }
+.icon-btn:hover:not(:disabled), .icon-btn[aria-expanded="true"] { background: var(--hover); }
+.btn { padding: 9px 16px; border: 1px solid var(--border); border-radius: 10px; background: var(--hover); color: var(--fg); }
+.btn:hover:not(:disabled) { background: rgba(255, 255, 255, 0.15); }
+
+@media (max-width: 720px) { :root { --tabbar-h: 56px; --rail-w: 30px; } }
+/* 움직임 줄이기: 설정(자동이면 시스템 값)을 main.js 가 html[data-rm] 으로 내보낸다. 설정에서 "모두 보기"를 고르면 시스템 값보다 우선한다. */
+html[data-rm="1"] *, html[data-rm="1"] *::before, html[data-rm="1"] *::after { transition: none !important; animation: none !important; }
+
+/* 번역이 빠져 영어로 대신 나온 문장도 문장 부호가 제자리에 오도록, 글줄 안의 방향은 내용에서 정한다.
+   plaintext 에서는 start/end 정렬도 내용을 따라가므로, 정렬은 문서 방향으로 못 박는다.
+   :where 로 우선순위를 0 으로 둔다: 모듈 CSS 의 클래스 하나짜리 규칙(text-align: center 등)이 언제나 이긴다. */
+:where(.tv-ui) :where(p, h1, h2, h3, h4, li, dt, dd, summary, caption) { unicode-bidi: plaintext; text-align: left; }
+:where([dir="rtl"] .tv-ui) :where(p, h1, h2, h3, h4, li, dt, dd, summary, caption) { text-align: right; }

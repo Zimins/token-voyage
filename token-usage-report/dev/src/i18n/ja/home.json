@@ -1,0 +1,10 @@
+{
+  "home.home": "家",
+  "home.homeFact": "幅{width}の、よくある平屋です。レポートは実際のお住まいを知らないため、代わりにこの家を置いています。",
+  "home.wall": "家の外へ",
+  "home.wallFact": "線は画面から{distance}のところで家の外に出ます。{tokens}トークン、ペーパーバック約{pages}ページ分です。",
+  "home.gate": "庭の門",
+  "home.gateFact": "庭の門で、線の長さは{distance}です。{tokens}トークン、ペーパーバック約{pages}ページ分です。",
+  "home.sourceTypical": "典型的な家のモデル（実際の住所ではありません）",
+  "home.sourcePages": "英語の文章についての経験則"
+}

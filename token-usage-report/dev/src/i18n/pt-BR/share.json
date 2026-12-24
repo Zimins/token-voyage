@@ -1,0 +1,258 @@
+{
+  "share.title": "Compartilhar",
+  "share.about": "A imagem mostra seu total de tokens, até onde sua linha chega, seus modelos e agentes mais usados, seus recordes e seus carimbos. Ela não mostra nome, lugar, fuso horário nem nome de projeto, a não ser dentro de um nome de modelo que você mesmo tenha inventado.",
+  "share.aboutRank": "Como você entrou no ranking, ela também mostra seu percentil com o intervalo provável.",
+  "share.size.label": "Tamanho da imagem",
+  "share.size.post": "Post",
+  "share.size.story": "Story",
+  "share.size.pixels": "{w} × {h} px",
+  "share.preview.alt": "Cartão de resumo ({ratio}). {summary}",
+  "share.download": "Baixar PNG",
+  "share.copy": "Copiar imagem",
+  "share.send": "Compartilhar…",
+  "share.done.download": "Imagem salva como {file}",
+  "share.done.copy": "A imagem está na área de transferência.",
+  "share.fail.copy": "Este navegador não permitiu copiar a imagem. Baixe o PNG.",
+  "share.fail.send": "Não foi possível compartilhar. Baixe o PNG.",
+  "share.fail.render": "Não foi possível criar a imagem neste navegador.",
+  "share.note.downloadOnly": "Daqui, este navegador não consegue copiar uma imagem nem passá-la para outro aplicativo, por isso só o download é oferecido.",
+  "share.note.noCopy": "Daqui, este navegador não consegue copiar uma imagem, por isso esse botão não aparece.",
+  "share.note.noSend": "Daqui, este navegador não consegue passar uma imagem para outro aplicativo, por isso esse botão não aparece.",
+  "share.card.kicker": "Tokens usados com agentes de IA",
+  "share.card.allTime": "Todo o período",
+  "share.card.range": "{from} – {to}",
+  "share.card.tokens": {
+    "one": "token",
+    "other": "tokens"
+  },
+  "share.card.tokensCompact": {
+    "one": "token ({compact})",
+    "other": "tokens ({compact})"
+  },
+  "share.card.atLeast": "Pelo menos",
+  "share.card.reachLabel": "Impressos em uma única linha de texto, a 1 cm por token",
+  "share.card.empty": "Não há tokens registrados neste período.",
+  "share.card.start": "A linha acabou de sair do teclado.",
+  "share.card.next": {
+    "one": "Próxima parada: {stage} (falta {tokens} token)",
+    "many": "Próxima parada: {stage} (faltam {tokens} de tokens)",
+    "other": "Próxima parada: {stage} (faltam {tokens} tokens)"
+  },
+  "share.card.end": "Você deixou para trás todas as paradas do mapa.",
+  "share.card.you": "Você está aqui",
+  "share.card.logScale": "Escala logarítmica",
+  "share.card.models": "Modelos mais usados",
+  "share.card.tools": "Agentes mais usados",
+  "share.card.unknownModel": "Modelo sem nome",
+  "share.card.outOf": "de {n}",
+  "share.card.under": "menos de {value}",
+  "share.card.bestDay": "Dia de maior uso",
+  "share.card.streak": "Maior sequência",
+  "share.card.activeDays": "Dias ativos",
+  "share.card.activeOf": "em um período de {days}",
+  "share.card.from": "desde {date}",
+  "share.card.stamps": "Carimbos",
+  "share.card.stampsCount": "{n} de {total}",
+  "share.card.stampBy": "até {date}",
+  "share.card.nextTag": "Próximo",
+  "share.card.rank.top": "Top {percent}",
+  "share.card.rank.label": "Uso de 30 dias, entre as pessoas que compartilham seu uso de agentes de IA",
+  "share.card.rank.range": "Intervalo provável: {lo} – {hi}",
+  "share.card.rank.basis.prior": "Uma estimativa a partir de números públicos",
+  "share.card.rank.basis.blend": "Uma estimativa a partir de números públicos e dados compartilhados",
+  "share.card.rank.basis.empirical": "Com os dados que as pessoas compartilharam",
+  "share.card.tagline": "1 token ≈ 1 cm de texto impresso",
+  "share.axis.desk": "Mesa",
+  "share.axis.city": "Cidade",
+  "share.axis.earth": "Terra",
+  "share.axis.moon": "Lua",
+  "share.axis.sun": "Sol",
+  "share.axis.star": "Estrela vizinha",
+  "share.axis.galaxy": "Galáxia",
+  "share.axis.universe": "Universo",
+  "share.far.desk": {
+    "one": "Suficiente para atravessar sua mesa {n} vez",
+    "many": "Suficiente para atravessar sua mesa {n} de vezes",
+    "other": "Suficiente para atravessar sua mesa {n} vezes"
+  },
+  "share.far.room": {
+    "one": "Suficiente para atravessar o quarto {n} vez",
+    "many": "Suficiente para atravessar o quarto {n} de vezes",
+    "other": "Suficiente para atravessar o quarto {n} vezes"
+  },
+  "share.far.home": {
+    "one": "Suficiente para atravessar sua casa {n} vez",
+    "many": "Suficiente para atravessar sua casa {n} de vezes",
+    "other": "Suficiente para atravessar sua casa {n} vezes"
+  },
+  "share.far.street": {
+    "one": "Suficiente para percorrer sua rua de ponta a ponta {n} vez",
+    "many": "Suficiente para percorrer sua rua de ponta a ponta {n} de vezes",
+    "other": "Suficiente para percorrer sua rua de ponta a ponta {n} vezes"
+  },
+  "share.far.neighbourhood": {
+    "one": "Suficiente para atravessar o bairro {n} vez",
+    "many": "Suficiente para atravessar o bairro {n} de vezes",
+    "other": "Suficiente para atravessar o bairro {n} vezes"
+  },
+  "share.far.town": {
+    "one": "Suficiente para atravessar uma cidade pequena {n} vez",
+    "many": "Suficiente para atravessar uma cidade pequena {n} de vezes",
+    "other": "Suficiente para atravessar uma cidade pequena {n} vezes"
+  },
+  "share.far.city": {
+    "one": "Suficiente para atravessar uma cidade grande {n} vez",
+    "many": "Suficiente para atravessar uma cidade grande {n} de vezes",
+    "other": "Suficiente para atravessar uma cidade grande {n} vezes"
+  },
+  "share.far.metro": {
+    "one": "Suficiente para atravessar uma região metropolitana {n} vez",
+    "many": "Suficiente para atravessar uma região metropolitana {n} de vezes",
+    "other": "Suficiente para atravessar uma região metropolitana {n} vezes"
+  },
+  "share.far.country": {
+    "one": "Suficiente para percorrer um país de ponta a ponta {n} vez",
+    "many": "Suficiente para percorrer um país de ponta a ponta {n} de vezes",
+    "other": "Suficiente para percorrer um país de ponta a ponta {n} vezes"
+  },
+  "share.far.continent": {
+    "one": "Suficiente para atravessar um continente {n} vez",
+    "many": "Suficiente para atravessar um continente {n} de vezes",
+    "other": "Suficiente para atravessar um continente {n} vezes"
+  },
+  "share.far.earth-diameter": {
+    "one": "{n} vez o diâmetro da Terra",
+    "many": "{n} de vezes o diâmetro da Terra",
+    "other": "{n} vezes o diâmetro da Terra"
+  },
+  "share.far.earth-circumference": {
+    "one": "Suficiente para dar {n} volta na Terra",
+    "many": "Suficiente para dar {n} de voltas na Terra",
+    "other": "Suficiente para dar {n} voltas na Terra"
+  },
+  "share.far.moon": {
+    "one": "Suficiente para chegar à Lua {n} vez",
+    "many": "Suficiente para chegar à Lua {n} de vezes",
+    "other": "Suficiente para chegar à Lua {n} vezes"
+  },
+  "share.far.venus": {
+    "one": "Suficiente para chegar à órbita de Vênus {n} vez",
+    "many": "Suficiente para chegar à órbita de Vênus {n} de vezes",
+    "other": "Suficiente para chegar à órbita de Vênus {n} vezes"
+  },
+  "share.far.mars": {
+    "one": "Suficiente para chegar à órbita de Marte {n} vez",
+    "many": "Suficiente para chegar à órbita de Marte {n} de vezes",
+    "other": "Suficiente para chegar à órbita de Marte {n} vezes"
+  },
+  "share.far.sun": {
+    "one": "Suficiente para chegar ao Sol {n} vez",
+    "many": "Suficiente para chegar ao Sol {n} de vezes",
+    "other": "Suficiente para chegar ao Sol {n} vezes"
+  },
+  "share.far.jupiter": {
+    "one": "Suficiente para chegar à órbita de Júpiter {n} vez",
+    "many": "Suficiente para chegar à órbita de Júpiter {n} de vezes",
+    "other": "Suficiente para chegar à órbita de Júpiter {n} vezes"
+  },
+  "share.far.saturn": {
+    "one": "Suficiente para chegar à órbita de Saturno {n} vez",
+    "many": "Suficiente para chegar à órbita de Saturno {n} de vezes",
+    "other": "Suficiente para chegar à órbita de Saturno {n} vezes"
+  },
+  "share.far.uranus": {
+    "one": "Suficiente para chegar à órbita de Urano {n} vez",
+    "many": "Suficiente para chegar à órbita de Urano {n} de vezes",
+    "other": "Suficiente para chegar à órbita de Urano {n} vezes"
+  },
+  "share.far.neptune": {
+    "one": "Suficiente para chegar à órbita de Netuno {n} vez",
+    "many": "Suficiente para chegar à órbita de Netuno {n} de vezes",
+    "other": "Suficiente para chegar à órbita de Netuno {n} vezes"
+  },
+  "share.far.light-day": {
+    "one": "Tão longe que a luz leva {n} dia para chegar",
+    "many": "Tão longe que a luz leva {n} de dias para chegar",
+    "other": "Tão longe que a luz leva {n} dias para chegar"
+  },
+  "share.far.oort": {
+    "one": "Suficiente para chegar à nuvem de Oort {n} vez",
+    "many": "Suficiente para chegar à nuvem de Oort {n} de vezes",
+    "other": "Suficiente para chegar à nuvem de Oort {n} vezes"
+  },
+  "share.far.light-year": {
+    "one": "Tão longe que a luz leva {n} ano para chegar",
+    "many": "Tão longe que a luz leva {n} de anos para chegar",
+    "other": "Tão longe que a luz leva {n} anos para chegar"
+  },
+  "share.far.karman": {
+    "one": "Suficiente para chegar à borda do espaço {n} vez",
+    "many": "Suficiente para chegar à borda do espaço {n} de vezes",
+    "other": "Suficiente para chegar à borda do espaço {n} vezes"
+  },
+  "share.far.iss": {
+    "one": "Suficiente para chegar à estação espacial {n} vez",
+    "many": "Suficiente para chegar à estação espacial {n} de vezes",
+    "other": "Suficiente para chegar à estação espacial {n} vezes"
+  },
+  "share.far.l2": {
+    "one": "Suficiente para chegar ao telescópio Webb {n} vez",
+    "many": "Suficiente para chegar ao telescópio Webb {n} de vezes",
+    "other": "Suficiente para chegar ao telescópio Webb {n} vezes"
+  },
+  "share.far.light-minute": {
+    "one": "Tão longe que a luz leva {n} minuto para chegar",
+    "many": "Tão longe que a luz leva {n} de minutos para chegar",
+    "other": "Tão longe que a luz leva {n} minutos para chegar"
+  },
+  "share.far.solar-system": {
+    "one": "Suficiente para atravessar as órbitas de todos os planetas {n} vez",
+    "many": "Suficiente para atravessar as órbitas de todos os planetas {n} de vezes",
+    "other": "Suficiente para atravessar as órbitas de todos os planetas {n} vezes"
+  },
+  "share.far.proxima": {
+    "one": "Suficiente para chegar à estrela mais próxima {n} vez",
+    "many": "Suficiente para chegar à estrela mais próxima {n} de vezes",
+    "other": "Suficiente para chegar à estrela mais próxima {n} vezes"
+  },
+  "share.link.about": "Um link coloca sua viagem de tokens de 2026 em uma página da web. Quem tiver o link pode assistir sem instalar nada.",
+  "share.link.sends": "O que vai para a internet",
+  "share.link.total": "Seu total de tokens em 2026: {tokens}",
+  "share.link.models": {
+    "one": "Nomes dos modelos com os tokens de cada um: {n} modelo",
+    "other": "Nomes dos modelos com os tokens de cada um: {n} modelos"
+  },
+  "share.link.not": "Datas, nomes dos agentes, custos e conversas ficam neste computador.",
+  "share.link.name": "Nome (opcional)",
+  "share.link.nameHint": "Deixe em branco para compartilhar sem nome.",
+  "share.link.nameBad": "Use só letras, números, espaços e - _ ' & ·, com até 20 caracteres.",
+  "share.link.listed": "Também me mostrar em “Sinais de outras pessoas”",
+  "share.link.listedHint": "Sem seu nome e sem seu link: só um número arredondado de tokens e até três dos seus modelos mais usados.",
+  "share.link.make": "Criar e copiar link",
+  "share.link.making": "Criando o link…",
+  "share.link.unsure": "O servidor não respondeu, então não dá para saber se o link está no ar. Você pode criar de novo ou excluir o link.",
+  "share.link.address": "Link para compartilhar",
+  "share.link.copy": "Copiar link",
+  "share.link.send": "Enviar para outro app",
+  "share.link.email": "Enviar por e-mail",
+  "share.email.make": "Crie sua própria viagem: {url}",
+  "share.email.source": "Código-fonte (GitHub): {url}",
+  "share.link.open": "Abrir link",
+  "share.link.stale": "O link mostra {before} tokens no momento. Este relatório tem {now} tokens.",
+  "share.link.update": "Atualizar os números e copiar",
+  "share.link.save": "Salvar alterações",
+  "share.link.saved": "Alterações salvas. O link continua o mesmo.",
+  "share.link.remove": "Excluir link",
+  "share.link.removeAsk": "Excluir o link? Quem tiver o link não vai mais conseguir abrir.",
+  "share.link.keep": "Manter",
+  "share.link.removing": "Excluindo o link…",
+  "share.link.removed": "Link excluído. Ele não abre mais.",
+  "share.link.copied": "Link copiado. Cole onde quiser.",
+  "share.link.copyFail": "Não foi possível copiar o link automaticamente. Copie o endereço acima.",
+  "share.link.error.offline": "Não foi possível conectar ao servidor. Verifique sua conexão com a internet e tente de novo.",
+  "share.link.error.rate": "Solicitações demais. Tente de novo daqui a um minuto.",
+  "share.link.error.rejected": "O servidor não aceitou estes dados. Tente outro nome.",
+  "share.link.error.server": "O servidor teve um problema. Tente de novo daqui a pouco.",
+  "share.link.error.storage": "Este navegador não conseguiu salvar o registro, por isso nenhum link foi criado: depois você não conseguiria excluir. Tente no Chrome ou no Edge.",
+  "share.image.title": "Salvar como imagem"
+}

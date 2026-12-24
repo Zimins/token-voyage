@@ -1,0 +1,138 @@
+{
+  "story.period.all": "All time",
+  "story.period.range": "{from} – {to}",
+  "story.intro.kicker": "Token Voyage · {period}",
+  "story.intro.title": "Print every token as one line of text.",
+  "story.intro.note": "One token is about 1 cm of print. The line starts at your keyboard.",
+  "story.empty.title": "No tokens yet.",
+  "story.empty.note": "No usage is recorded for this period.",
+  "story.total.context": "{period}: you used",
+  "story.total.contextAtLeast": "{period}: you used at least",
+  "story.total.note": {
+    "one": "token ({compact})",
+    "other": "tokens ({compact})"
+  },
+  "story.total.unit": {
+    "one": "token",
+    "other": "tokens"
+  },
+  "story.total.days": {
+    "one": "{n} active day",
+    "other": "{n} active days"
+  },
+  "story.zoom.context": "Printed end to end, your line is",
+  "story.zoom.note": {
+    "one": "{tokens} token in a single line",
+    "other": "{tokens} tokens in a single line"
+  },
+  "story.here.context": "The last stop your line passed",
+  "story.here.date": "Reached on {date}.",
+  "story.here.dateBy": "Reached by {date}.",
+  "story.here.end": "You have passed every stop on the map.",
+  "story.here.first.context": "Your line is heading for its first stop",
+  "story.here.first.note": {
+    "one": "{tokens} more token to get there.",
+    "other": "{tokens} more tokens to get there."
+  },
+  "story.here.next": "Next stop",
+  "story.here.toGo": {
+    "one": "{percent} of the way · {tokens} more token",
+    "other": "{percent} of the way · {tokens} more tokens"
+  },
+  "story.here.count": "Stop {n} of {total}",
+  "story.books.context": "If every token were English prose, that is roughly",
+  "story.books.novels": {
+    "one": "{n} novel",
+    "other": "{n} novels"
+  },
+  "story.books.pages": {
+    "one": "{n} page",
+    "other": "{n} pages"
+  },
+  "story.books.words": {
+    "one": "{n} word",
+    "other": "{n} words"
+  },
+  "story.books.note": "About {time} of non-stop reading.",
+  "story.books.list": "The same tokens as text",
+  "story.books.row.novels": "Novels",
+  "story.books.row.pages": "Pages",
+  "story.books.row.words": "Words",
+  "story.books.row.characters": "Characters",
+  "story.model.context": "Your most-used model",
+  "story.model.share": "{share} of all your tokens",
+  "story.model.only": "Every token went through this one model.",
+  "story.model.list": "Top models",
+  "story.agents.context": {
+    "one": "{n} agent, your most-used",
+    "other": "Across {n} agents, your most-used"
+  },
+  "story.agents.list": "Agents",
+  "story.records.context": "Your busiest day: {date}",
+  "story.records.onlyDay": "It all happened in one day: {date}",
+  "story.records.hero": {
+    "one": "{tokens} token",
+    "other": "{tokens} tokens"
+  },
+  "story.records.streak": {
+    "one": "Longest streak: {n} day, {from} – {to}",
+    "other": "Longest streak: {n} days in a row, {from} – {to}"
+  },
+  "story.records.best": "Personal best",
+  "story.records.bestOf": "Best of {period}",
+  "story.records.list": "Records",
+  "story.records.row.month": "Busiest month",
+  "story.records.row.active": "Active days",
+  "story.records.days": {
+    "one": "{n} day",
+    "other": "{n} days"
+  },
+  "story.rank.context": "Your 30-day usage, among participants",
+  "story.rank.band": "Somewhere between the top {lo} and the top {hi}.",
+  "story.rank.list": "What participants use",
+  "story.beyond.context": "Pull back further. Other lines end out here.",
+  "story.beyond.contextPassed": "Pull back further. The other lines all end inside yours.",
+  "story.beyond.contextPlain": "Keep pulling back.",
+  "story.beyond.horizon": "The horizon no line has reached",
+  "story.beyond.list": "Next to your line",
+  "story.beyond.you": "Your line",
+  "story.beyond.tokens": {
+    "one": "{tokens} token",
+    "other": "{tokens} tokens"
+  },
+  "story.beyond.tokensAbout": {
+    "one": "about {tokens} token",
+    "other": "about {tokens} tokens"
+  },
+  "story.beyond.passed": "Passed",
+  "story.beyond.times": "{n}×",
+  "story.beyond.timesAbout": "about {n}×",
+  "story.summary.title": "Your voyage · {period}",
+  "story.summary.hero": {
+    "one": "{tokens} token · {distance}",
+    "other": "{tokens} tokens · {distance}"
+  },
+  "story.summary.heroAtLeast": {
+    "one": "At least {tokens} token · {distance}",
+    "other": "At least {tokens} tokens · {distance}"
+  },
+  "story.summary.next": {
+    "one": "Next stop: {stage} ({tokens} more token)",
+    "other": "Next stop: {stage} ({tokens} more tokens)"
+  },
+  "story.summary.end": "You have passed every stop on the map.",
+  "story.summary.list": "This voyage",
+  "story.summary.row.stops": "Stops passed",
+  "story.summary.row.model": "Top model",
+  "story.summary.row.busiest": "Busiest day",
+  "story.summary.row.active": "Active days",
+  "story.summary.stops": "{n} of {total}",
+  "story.spoken.list": "{title}: {items}.",
+  "story.spoken.row": "{name} {value}",
+  "story.spoken.ring": "{name}: {amount}, {value}",
+  "story.actions.label": "After the story",
+  "story.actions.share": "Save card",
+  "story.actions.explore": "Explore",
+  "story.actions.replay": "Watch again",
+  "story.actions.link": "Share a link"
+}

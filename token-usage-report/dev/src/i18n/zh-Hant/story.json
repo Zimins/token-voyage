@@ -1,0 +1,118 @@
+{
+  "story.period.all": "所有時間",
+  "story.period.range": "{from}至{to}",
+  "story.intro.kicker": "Token Voyage · {period}",
+  "story.intro.title": "把所有 Token 印成一行字。",
+  "story.intro.note": "一個 Token 印出來約 1 公分。這條線從你的鍵盤開始。",
+  "story.empty.title": "還沒有 Token。",
+  "story.empty.note": "這段期間沒有用量紀錄。",
+  "story.total.context": "{period}，你用了",
+  "story.total.contextAtLeast": "{period}，你至少用了",
+  "story.total.note": "Token（{compact}）",
+  "story.total.unit": {
+    "other": "Token"
+  },
+  "story.total.days": {
+    "other": "使用 {n} 天"
+  },
+  "story.zoom.context": "首尾相接印出來，你的線總長",
+  "story.zoom.note": {
+    "other": "{tokens} Token 連成一條線"
+  },
+  "story.here.context": "你的線最後經過的一站",
+  "story.here.date": "{date}到達。",
+  "story.here.dateBy": "不晚於{date}到達。",
+  "story.here.end": "你已經走過地圖上的每一站。",
+  "story.here.first.context": "你的線正朝第一站前進",
+  "story.here.first.note": {
+    "other": "再用 {tokens} Token 就到了。"
+  },
+  "story.here.next": "下一站",
+  "story.here.toGo": {
+    "other": "已走 {percent} · 還差 {tokens} Token"
+  },
+  "story.here.count": "第 {n} 站，共 {total} 站",
+  "story.books.context": "如果所有 Token 都是英文文章，大約相當於",
+  "story.books.novels": {
+    "other": "{n}部小說"
+  },
+  "story.books.pages": {
+    "other": "{n}頁書"
+  },
+  "story.books.words": {
+    "other": "{n}個單字"
+  },
+  "story.books.note": "不停地讀，約需 {time}。",
+  "story.books.list": "同樣的 Token 換成文字",
+  "story.books.row.novels": "小說",
+  "story.books.row.pages": "頁數",
+  "story.books.row.words": "單字",
+  "story.books.row.characters": "字元",
+  "story.model.context": "你用得最多的模型",
+  "story.model.share": "占你全部 Token 的 {share}",
+  "story.model.only": "每個 Token 都經過這一個模型。",
+  "story.model.list": "用得最多的模型",
+  "story.agents.context": {
+    "other": "{n} 個代理程式中，你用得最多的是"
+  },
+  "story.agents.list": "代理程式",
+  "story.records.context": "你最忙的一天：{date}",
+  "story.records.onlyDay": "一切都發生在這一天：{date}",
+  "story.records.hero": {
+    "other": "{tokens} Token"
+  },
+  "story.records.streak": {
+    "other": "最長連續使用：{n} 天，{from}至{to}"
+  },
+  "story.records.best": "個人最佳",
+  "story.records.bestOf": "{period}最高紀錄",
+  "story.records.list": "紀錄",
+  "story.records.row.month": "最忙的月份",
+  "story.records.row.active": "使用天數",
+  "story.records.days": {
+    "other": "{n} 天"
+  },
+  "story.rank.context": "你 30 天的用量，在參與者中位於",
+  "story.rank.band": "介於前 {lo} 和前 {hi} 之間。",
+  "story.rank.list": "參與者使用的模型",
+  "story.beyond.context": "再拉遠一些。其他的線在這一帶結束。",
+  "story.beyond.contextPassed": "再拉遠一些。其他的線都結束在你的線以內。",
+  "story.beyond.contextPlain": "繼續拉遠。",
+  "story.beyond.horizon": "還沒有任何線到達過的地平線",
+  "story.beyond.list": "和你的線相比",
+  "story.beyond.you": "你的線",
+  "story.beyond.tokens": {
+    "other": "{tokens} Token"
+  },
+  "story.beyond.tokensAbout": {
+    "other": "約 {tokens} Token"
+  },
+  "story.beyond.passed": "已越過",
+  "story.beyond.times": "{n}倍",
+  "story.beyond.timesAbout": "約 {n}倍",
+  "story.summary.title": "你的旅程 · {period}",
+  "story.summary.hero": {
+    "other": "{tokens} Token · {distance}"
+  },
+  "story.summary.heroAtLeast": {
+    "other": "至少 {tokens} Token · {distance}"
+  },
+  "story.summary.next": {
+    "other": "下一站：{stage}（還差 {tokens} Token）"
+  },
+  "story.summary.end": "你已經走過地圖上的每一站。",
+  "story.summary.list": "這次旅程",
+  "story.summary.row.stops": "經過的站",
+  "story.summary.row.model": "用得最多的模型",
+  "story.summary.row.busiest": "最忙的一天",
+  "story.summary.row.active": "使用天數",
+  "story.summary.stops": "{n}/{total}",
+  "story.spoken.list": "{title}：{items}。",
+  "story.spoken.row": "{name} {value}",
+  "story.spoken.ring": "{name}：{amount}，{value}",
+  "story.actions.label": "故事結束後",
+  "story.actions.share": "儲存卡片",
+  "story.actions.explore": "探索",
+  "story.actions.replay": "再看一次",
+  "story.actions.link": "分享連結"
+}

@@ -1,0 +1,11 @@
+{
+  "moon.moon": "Lua",
+  "moon.moon.sub": "a {distance} da Terra",
+  "moon.moon.fact": "A Lua está, em média, a {distance} e tem {diameter} de diâmetro. Cada um dos anéis tênues no caminho tem o tamanho da Terra: cabem cerca de {earths}, um ao lado do outro.",
+  "moon.earth": "Terra",
+  "moon.earth.sub": "{diameter} de diâmetro",
+  "moon.earth.fact": "A Terra tem {diameter} de diâmetro. O pequeno anel ao redor dela é a órbita geoestacionária, a {altitude} acima do equador.",
+  "moon.webb": "Telescópio Webb",
+  "moon.webb.sub": "a {distance} da Terra",
+  "moon.webb.fact": "O telescópio espacial James Webb gira em torno do ponto L2 do sistema Sol-Terra, marcado pelo anel pequeno. L2 fica a {distance} da Terra, na direção oposta ao Sol, para onde sua linha aponta. Essa órbita é mais ou menos tão larga quanto a da Lua."
+}

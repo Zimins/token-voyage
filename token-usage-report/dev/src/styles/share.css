@@ -1,0 +1,105 @@
+/* share: 공유 서랍. 링크가 으뜸이고(src/ui/share.link.js), 요약 카드는 아래의 접힌 칸에 있다(src/ui/share.js). 카드 자체는 캔버스에 그린다(src/ui/share.draw.js).
+   자기 클래스는 .share · .share__… 로 시작한다. 공통 부품(.panel__text · .panel__note · .btn · .field__…)은 base.css · panels.css 에 있다. */
+
+.share, .share__links, .share__link, .share__edit, .share__main, .share__fields, .share__remove { display: flex; flex-direction: column; }
+.share { gap: 18px; }
+.share__links { gap: 18px; }
+.share__link, .share__edit, .share__main, .share__remove { gap: 10px; }
+.share__about { margin: 0; font-size: 14px; line-height: 1.5; color: var(--muted); }
+.share__about + .share__about { margin-top: -8px; }
+.share__lead:focus { outline: none; } /* 서랍을 열 때 낭독기가 읽을 자리일 뿐, 누르는 것이 아니다 */
+.share__heading { margin: 0; font-size: 13px; font-weight: 600; color: var(--muted); }
+.share__hint { margin: 0; font-size: 12.5px; line-height: 1.45; color: var(--muted); }
+.share__hint--bad, .share__status--bad { color: var(--amber); }
+
+/* 올라가는 것 */
+.share__sends { display: grid; gap: 6px; padding: 12px 14px; border: 1px solid var(--border); border-radius: var(--radius); background: rgba(255, 255, 255, 0.03); }
+.share__total { margin: 0; font-size: 14px; overflow-wrap: anywhere; }
+.share__summary { font-size: 14px; cursor: pointer; }
+.share__rows { margin: 8px 0 4px; padding: 0; max-height: 180px; overflow: auto; list-style: none; font-size: 13px; }
+.share__row { display: flex; justify-content: space-between; gap: 14px; padding: 4px 0; border-bottom: 1px solid var(--border); }
+.share__row-name { min-width: 0; overflow-wrap: anywhere; }
+
+/* 이름과 신호 표시 */
+.share__fields { gap: 14px; }
+.share__field { display: grid; gap: 5px; }
+.share__name { width: 100%; }
+.share__name[aria-invalid="true"] { border-color: var(--amber); }
+.share__field--check { grid-template-columns: auto 1fr; column-gap: 10px; align-items: start; }
+.share__field--check > .share__hint { grid-column: 2; }
+.share__check { margin: 2px 0 0; }
+.share__check-label { font-size: 14px; line-height: 1.5; text-align: left; unicode-bidi: plaintext; }
+[dir="rtl"] .share__check-label { text-align: right; }
+
+/* 만들어진 링크: 주소는 눌러서 고를 수 있는 한 줄이다. 언제나 왼쪽에서 오른쪽으로 읽는다 */
+.share__address { width: 100%; height: 46px; padding: 0 14px; border: 1px solid rgba(53, 201, 255, 0.5); border-radius: 10px; background: rgba(53, 201, 255, 0.08); color: var(--line); font-size: 14px; text-align: left; text-overflow: ellipsis; }
+.share__status { display: flex; align-items: flex-start; gap: 8px; margin: 0; font-size: 14px; line-height: 1.45; color: var(--line); }
+.share__status > .icon { flex: none; }
+.share__status--bad, .share__status--warn { color: var(--amber); }
+.share__status > span { min-width: 0; unicode-bidi: plaintext; }
+.share__edit { padding-top: 16px; border-top: 1px solid var(--border); }
+.share__remove { align-items: flex-start; }
+.share__quiet { padding: 6px 0; border: 0; background: none; color: var(--muted); font-size: 13px; text-decoration: underline; text-underline-offset: 3px; }
+.share__quiet:hover:not([aria-disabled="true"]) { background: none; color: var(--fg); }
+
+/* 그림 도구: 접힌 칸. 링크가 없는 리포트에서는 서랍 전체다. */
+.share__fold { padding-top: 14px; border-top: 1px solid var(--border); }
+.share__summary--images { padding: 4px 0; font-weight: 600; }
+.share__pictures { display: flex; flex-direction: column; gap: 14px; }
+.share__pictures > * { flex: none; }
+.share__fold .share__pictures { padding-top: 12px; }
+.share__fold .share__preview { max-height: 440px; } /* 아래의 저장 단추까지 멀지 않게 */
+/* 링크가 없을 때는 서랍 높이(화면 − 위 막대 − 아래 탭 − 서랍 머리와 여백 104px)를 넘지 않게 한다: 넘치면 미리보기 칸만 줄어든다.
+   그래서 설명 글이 길어져도(번역 · 순위 안내) 단추가 화면 밖으로 밀려나지 않는다. */
+.share--pictures .share__pictures { max-height: calc(100vh - var(--bar-h) - var(--tabbar-h) - 104px); max-height: calc(100dvh - var(--bar-h) - var(--tabbar-h) - 104px); /* dvh: 주소창이 보이는 전화 화면 */ }
+
+/* 크기 고르기: 두 크기의 작은 그림이 곧 단추다 */
+.share__sizes { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.share__size { display: flex; align-items: center; gap: 12px; min-width: 0; min-height: 76px; padding: 8px 10px; border: 1px solid var(--border); border-radius: var(--radius); background: rgba(255, 255, 255, 0.03); color: var(--fg); text-align: start; transition: border-color 0.15s, background-color 0.15s; }
+.share__size:hover { background: var(--hover); }
+.share__size[aria-pressed="true"] { border-color: var(--line-glow); background: rgba(53, 201, 255, 0.12); box-shadow: inset 0 0 0 1px rgba(53, 201, 255, 0.45); }
+.share__thumb { flex: none; display: block; width: auto; height: 58px; border-radius: 4px; box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.16); opacity: 0.72; transition: opacity 0.15s; }
+.share__size[aria-pressed="true"] .share__thumb { opacity: 1; box-shadow: 0 0 0 1px rgba(191, 243, 255, 0.5), 0 0 14px rgba(53, 201, 255, 0.35); }
+.share__size-text { display: grid; min-width: 0; line-height: 1.3; text-align: left; }
+[dir="rtl"] .share__size-text { text-align: right; } /* 글줄마다 방향이 달라도(아래 plaintext) 한쪽으로 가지런히 */
+.share__size-name { font-size: 14px; font-weight: 700; overflow-wrap: anywhere; }
+/* 번역이 빠져 영어로 나온 글도 문장 부호와 단위가 제자리에 오게, 글줄의 방향은 내용에서 정한다 (base.css 가 문단에 하는 것과 같다) */
+.share__size-name, .share__size-px, .share__action-label { unicode-bidi: plaintext; }
+.share__size-ratio { font-size: 12px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.share__size-px { font-size: 12px; color: var(--muted); font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+.share__size[aria-pressed="true"] .share__size-ratio { color: var(--line); }
+
+/* 큰 미리보기: 칸은 카드의 비율만큼 자리를 잡고, 높이가 모자라면 줄어든다. 카드는 칸 안에서 비율을 지키며 가운데에 놓인다. */
+.share__pictures > .share__preview { flex: 0 1 auto; }
+.share__preview { position: relative; aspect-ratio: 4 / 5; min-height: 200px; border: 1px solid var(--border); border-radius: var(--radius); background: rgba(0, 0, 0, 0.32); }
+.share__preview[data-size="9:16"] { aspect-ratio: 9 / 16; }
+.share__card { position: absolute; inset: 0; margin: auto; display: block; width: auto; height: auto; max-width: calc(100% - 28px); max-height: calc(100% - 28px); border-radius: 12px; box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.1), 0 14px 40px rgba(0, 0, 0, 0.6), 0 0 46px rgba(53, 201, 255, 0.12); }
+.share__preview[data-size="9:16"] .share__card { border-radius: 9px; }
+
+/* 단추: 으뜸 단추는 한 줄을 다 쓴다. 할 수 없는 일의 단추는 없다 */
+.share__actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.share__action { display: inline-flex; align-items: center; justify-content: center; gap: 8px; flex: 1 1 auto; min-height: 44px; padding: 9px 14px; font-weight: 600; }
+.share__action--primary { flex-basis: 100%; border-color: rgba(127, 220, 255, 0.7); background: rgba(53, 201, 255, 0.2); color: #f2fbff; }
+.share__action--primary:hover:not(:disabled) { background: rgba(53, 201, 255, 0.32); }
+.share__action[aria-disabled="true"], .share__quiet[aria-disabled="true"] { opacity: 0.6; cursor: progress; }
+.share__action[href] { color: inherit; text-decoration: none; }
+.share__note { margin: 0; }
+
+/* 좁은 화면: 작은 그림 옆의 글이 눌리지 않게 줄인다 */
+@media (max-width: 420px) {
+  .share__pictures { gap: 12px; }
+  .share__size { gap: 9px; padding: 8px; }
+  .share__thumb { height: 50px; }
+  .share__size-px { font-size: 11px; } /* "1,080 × 1,350 px" 가 한 줄에 들어가게 */
+  .share__card { max-width: calc(100% - 20px); max-height: calc(100% - 20px); }
+}
+@media (max-width: 380px) {
+  .share__size { gap: 6px; padding: 8px 6px; }
+  .share__thumb { height: 40px; }
+}
+/* 낮은 화면(가로로 든 전화): 한 화면에 다 넣지 않고 서랍을 스크롤한다. 단추는 한 줄로. */
+@media (max-height: 620px) {
+  .share--pictures .share__pictures { max-height: none; }
+  .share__pictures > .share__preview { flex: none; aspect-ratio: auto; height: 260px; }
+  .share__action--primary { flex-basis: auto; }
+}

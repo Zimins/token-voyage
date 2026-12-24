@@ -1,0 +1,12 @@
+{
+  "street.street": "家の前の通り",
+  "street.streetFact": "通り沿いの庭は、それぞれ幅{distance}です。線が庭1つを通り過ぎるには、{tokens}トークンが必要です。",
+  "street.park": "公園",
+  "street.parkFact": "公園は門から門まで{distance}です。線が横切るには、{tokens}トークンが必要です。",
+  "street.road": "車道へ",
+  "street.roadFact": "線は{distance}進んだところで次の道路に出て、その真ん中を進みます。ここまでで{tokens}トークンです。",
+  "street.walk": "徒歩{duration}",
+  "street.walkFact": "ゆっくり歩くと、机からここまで{duration}かかります。距離は{distance}、線にすると{tokens}トークンです。",
+  "street.sourceTypical": "典型的な住宅地のモデル（実際の近所の地図ではありません）",
+  "street.sourceWalk": "急がずに歩く速さ"
+}

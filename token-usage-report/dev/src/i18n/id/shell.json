@@ -1,0 +1,23 @@
+{
+  "shell.title": "Token Voyage",
+  "shell.modes": "Tampilan",
+  "shell.mode.story": "Cerita",
+  "shell.mode.explore": "Jelajahi",
+  "shell.mode.passport": "Paspor",
+  "shell.mode.data": "Data",
+  "shell.mode.rank": "Peringkat",
+  "shell.scale": "Radius pandang",
+  "shell.prev": "Slide sebelumnya",
+  "shell.next": "Slide berikutnya",
+  "shell.play": "Putar",
+  "shell.pause": "Jeda",
+  "shell.language": "Bahasa",
+  "shell.share": "Bagikan",
+  "shell.export": "Ekspor video",
+  "shell.settings": "Setelan",
+  "shell.close": "Tutup",
+  "shell.noWebgl": "Tampilan 3D memerlukan WebGL 2, yang tidak tersedia di browser atau perangkat ini. Semua angkanya ada di tampilan Data.",
+  "shell.contextLost": "Tampilan 3D berhenti. Muat ulang halaman ini, atau buka Data untuk melihat angkanya.",
+  "shell.scaleNow": "Radius pandang: {distance}",
+  "shell.panelError": "Tampilan ini tidak dapat ditampilkan. Bagian lain dari laporan tetap berfungsi."
+}

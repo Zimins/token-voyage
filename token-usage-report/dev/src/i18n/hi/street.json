@@ -1,0 +1,12 @@
+{
+  "street.street": "बाहर की गली",
+  "street.streetFact": "गली का हर बगीचा {distance} चौड़ा है: एक बगीचा पार करने के लिए लाइन को {tokens} टोकन चाहिए।",
+  "street.park": "पार्क",
+  "street.parkFact": "पार्क एक गेट से दूसरे गेट तक {distance} चौड़ा है: इसे पार करने के लिए लाइन को {tokens} टोकन चाहिए।",
+  "street.road": "सड़क पर",
+  "street.roadFact": "{distance} के बाद लाइन अगली सड़क पर पहुँचती है और उसके बीचोंबीच चलती है: यहाँ तक {tokens} टोकन।",
+  "street.walk": "पैदल {duration}",
+  "street.walkFact": "आराम से चलें, तो आपके डेस्क से यहाँ तक {duration} का रास्ता है: {distance}, यानी लाइन के {tokens} टोकन।",
+  "street.sourceTypical": "एक नमूना मोहल्ला, आपके इलाके का नक्शा नहीं",
+  "street.sourceWalk": "आराम से पैदल चलने की रफ़्तार"
+}

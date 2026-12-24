@@ -1,0 +1,13 @@
+{
+  "region.city": "你的城市",
+  "region.pair": "另一座城市",
+  "region.pair.sub": "比线低{height}",
+  "region.drop": "地面比线低{height}",
+  "region.mark.marathon": "一场马拉松",
+  "region.fact.city": "这座城市是虚构的，直径约{width}。Token Voyage 只读取你的时区，从不读取你的位置，所以在你的城市所在之处画了一个典型样本。",
+  "region.fact.pair": "线是直的，地球是圆的。延伸{distance}之后，地面已经弯了下去，比线低{height}。",
+  "region.fact.drop": "在离你的键盘{distance}的地方，地面比线低{height}。线始终笔直，而地球渐渐弯开。",
+  "region.fact.marathon": "马拉松全程{length}。你的线在离键盘{tokens}个 Token 的地方越过了这个标记。",
+  "region.fact.pairAhead": "地球是圆的，线是直的。如果线延伸到这么远，也就是{distance}，它在这里会高出地面{height}。",
+  "region.source": "Token Voyage：由固定种子生成的典型国家，不是地图"
+}

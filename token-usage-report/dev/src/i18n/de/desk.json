@@ -1,0 +1,11 @@
+{
+  "desk.computer": "Dein Computer",
+  "desk.computerFact": "Hier beginnt die Linie: Jedes Token, das du verbrauchst, wird als {length} Text gedruckt.",
+  "desk.keys": "Tastatur",
+  "desk.keysFact": "Ein Token entspricht etwa {characters} Zeichen. In {points}-Punkt-Schrift gedruckt ergibt das {length} Text.",
+  "desk.edge": "Schreibtischkante",
+  "desk.edgeFact": "{distance} vom Bildschirm entfernt läuft die Linie über die Schreibtischkante: Das sind die ersten {tokens} Tokens.",
+  "desk.sourceLine": "der Maßstab, den dieser Bericht verwendet",
+  "desk.sourceToken": "eine Faustregel für englischen Text in Schreibmaschinengröße",
+  "desk.sourceTypical": "ein typischer Schreibtisch, keine Messung von deinem"
+}

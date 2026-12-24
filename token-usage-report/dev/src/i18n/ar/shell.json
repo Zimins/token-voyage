@@ -1,0 +1,23 @@
+{
+  "shell.title": "Token Voyage",
+  "shell.modes": "طريقة العرض",
+  "shell.mode.story": "القصة",
+  "shell.mode.explore": "استكشاف",
+  "shell.mode.passport": "جواز السفر",
+  "shell.mode.data": "البيانات",
+  "shell.mode.rank": "الترتيب",
+  "shell.scale": "نصف قطر العرض",
+  "shell.prev": "الشريحة السابقة",
+  "shell.next": "الشريحة التالية",
+  "shell.play": "تشغيل",
+  "shell.pause": "إيقاف مؤقت",
+  "shell.language": "اللغة",
+  "shell.share": "مشاركة",
+  "shell.export": "تصدير الفيديو",
+  "shell.settings": "الإعدادات",
+  "shell.close": "إغلاق",
+  "shell.noWebgl": "يحتاج العرض ثلاثي الأبعاد إلى WebGL 2، وهو غير متاح في هذا المتصفح أو الجهاز. جميع الأرقام موجودة هنا في صفحة «البيانات».",
+  "shell.contextLost": "توقّف العرض ثلاثي الأبعاد. أعد تحميل الصفحة، أو افتح «البيانات» لرؤية الأرقام.",
+  "shell.scaleNow": "نصف قطر العرض: {distance}",
+  "shell.panelError": "تعذّر عرض هذه الصفحة. بقية التقرير تعمل كالمعتاد."
+}

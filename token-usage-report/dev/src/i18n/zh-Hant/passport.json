@@ -1,0 +1,118 @@
+{
+  "passport.title": "護照",
+  "passport.about": "你的線每越過一段距離，就蓋一枚印章。",
+  "passport.empty": "還沒有 Token 紀錄。你的線從第一個 Token 開始。",
+  "passport.tokens": {
+    "other": "{n} Token"
+  },
+  "passport.toGo": {
+    "other": "還差 {n} Token"
+  },
+  "passport.stampAt": "位於 {distance}處",
+  "passport.reachedOn": "{date}到達",
+  "passport.reachedBy": "不晚於{date}到達",
+  "passport.earnedOn": "{date}獲得",
+  "passport.earnedBy": "不晚於{date}獲得",
+  "passport.gold": "金章",
+  "passport.share": "分享摘要卡片",
+  "passport.cover.eyebrow": "你的線到目前為止",
+  "passport.cover.eyebrow.period": "你在{year}的線",
+  "passport.cover.atLeast": {
+    "other": "至少 {n} Token"
+  },
+  "passport.cover.furthest": "最遠的印章：{stage}",
+  "passport.cover.next": "下一站：{stage}",
+  "passport.cover.have": "已有 {have}，共需 {need} Token",
+  "passport.cover.complete": "已集滿所有印章。",
+  "passport.cover.stamps": "印章 {n}/{total}",
+  "passport.cover.badges": "徽章 {n}/{total}",
+  "passport.stamps.title": "印章",
+  "passport.stamps.count": "已收集 {n}/{total}",
+  "passport.stamp.next": "下一枚印章",
+  "passport.locked.title": "還在前方",
+  "passport.locked.count": {
+    "other": "更遠處還有 {n} 枚印章在等你。"
+  },
+  "passport.locked.item": "未解鎖的印章，位於 {distance}處",
+  "passport.history.note": "{date}之前的 Claude Code 歷史紀錄可能已從這台電腦上清除，所以印章和徽章的實際獲得時間可能早於顯示日期。",
+  "passport.period.note": "只顯示{year}。印章和徽章只計算這一年的 Token，從零開始。",
+  "passport.badges.title": "徽章",
+  "passport.badges.count": "已獲得 {n}/{total}",
+  "passport.tier.of": "第 {tier} 級，共 {total} 級",
+  "passport.tier.none": "尚未獲得",
+  "passport.tier.max": "已達最高級",
+  "passport.tier.next": "下一級：{target}",
+  "passport.tier.nextToGo": "下一級：{target}（還差 {missing}）",
+  "passport.tier.nextOn": "下一級：{target}，將於{date}達成",
+  "passport.tier.first": "獲得條件：{target}",
+  "passport.tier.firstToGo": "獲得條件：{target}（還差 {missing}）",
+  "passport.tier.firstOn": "獲得條件：{target}，將於{date}達成",
+  "passport.badge.rank.name": "用量排名",
+  "passport.badge.rank.value": "前 {percent}",
+  "passport.badge.rank.detail": "很可能在前 {lo} 和前 {hi} 之間",
+  "passport.badge.rank.target": "前 {percent}",
+  "passport.badge.rank.basis.prior": "根據公開數字估算，不是實測數據",
+  "passport.badge.rank.basis.blend": "根據公開數字和目前已分享的數據估算",
+  "passport.badge.rank.basis.empirical": "來自大家分享的數據",
+  "passport.badge.first.name": "第一個 Token",
+  "passport.badge.first.value": "首次記錄於{date}",
+  "passport.badge.first.target": {
+    "other": "記錄到 {n} 個 Token"
+  },
+  "passport.badge.anniversary.name": "週年紀念",
+  "passport.badge.anniversary.value": "距第一個有紀錄的 Token 已 {days}",
+  "passport.badge.streak.name": "最長連續使用",
+  "passport.badge.streak.value": "連續 {days}",
+  "passport.badge.streak.target": "連續 {days}",
+  "passport.badge.activeDays.name": "使用天數",
+  "passport.badge.activeDays.value": "有 {days}用過 Token",
+  "passport.badge.months.name": "使用月數",
+  "passport.badge.months.value": "有 {months}用過 Token",
+  "passport.badge.weekend.name": "週末加班",
+  "passport.badge.weekend.value": {
+    "other": "有 {n} 個週末用過 Token"
+  },
+  "passport.badge.weekend.target": {
+    "other": "{n} 個週末"
+  },
+  "passport.badge.bigDay.name": "最忙的一天",
+  "passport.badge.bigDay.value": {
+    "other": "一天 {n} Token"
+  },
+  "passport.badge.bigDay.detail": "{date}印出 {distance}的線",
+  "passport.badge.bigDay.target": "一天 {distance}",
+  "passport.badge.author.name": "小說家",
+  "passport.badge.author.value": {
+    "other": "輸出約合 {n}部小說"
+  },
+  "passport.badge.author.words": {
+    "other": "輸出約合 {n}個單字"
+  },
+  "passport.badge.author.detail": "估算：依每個 Token {perToken} 個單字、每部小說 {perNovel} 個單字計算",
+  "passport.badge.author.target": {
+    "other": "{n}部小說"
+  },
+  "passport.badge.cache.name": "快取高手",
+  "passport.badge.cache.value": "{percent} 的 Token 讀自快取",
+  "passport.badge.cache.target": "{percent} 來自快取",
+  "passport.badge.models.name": "模型探索者",
+  "passport.badge.models.value": {
+    "other": "用過 {n} 個模型"
+  },
+  "passport.badge.models.target": {
+    "other": "{n} 個模型"
+  },
+  "passport.badge.agents.name": "代理程式團隊",
+  "passport.badge.agents.value": {
+    "other": "用過 {n} 個代理程式"
+  },
+  "passport.badge.agents.detail": "數據中有 {n} 個代理程式項目。透過不同途徑使用的同一工具只算一個。",
+  "passport.badge.agents.target": {
+    "other": "{n} 個代理程式"
+  },
+  "passport.card.title": "摘要卡片",
+  "passport.card.about": "一張圖片呈現你的旅程，可以直接儲存或分享。",
+  "passport.card.alt": "摘要卡片預覽。距離：{distance}。Token：{tokens}。最遠的印章：{stage}。",
+  "passport.card.pending": "摘要卡片還沒有準備好。",
+  "passport.card.noStamp": "尚無"
+}

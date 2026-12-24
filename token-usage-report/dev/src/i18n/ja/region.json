@@ -1,0 +1,13 @@
+{
+  "region.city": "あなたの街",
+  "region.pair": "もう一つの街",
+  "region.pair.sub": "線の{height}下",
+  "region.drop": "地面：{height}下",
+  "region.mark.marathon": "マラソンの距離",
+  "region.fact.city": "この街は架空の街で、幅は約{width}です。Token Voyageが読み取るのはタイムゾーンだけで、位置情報は読み取りません。そのため、あなたの街があるはずの場所に典型的な街を描いています。",
+  "region.fact.pair": "線はまっすぐで、地球は丸いので、{distance}進む間に、地面はもう線の{height}下まで曲がっています。",
+  "region.fact.drop": "キーボードから{distance}のこの場所で、地面は線の{height}下にあります。線はまっすぐ進み、地球は曲がって離れていきます。",
+  "region.fact.marathon": "マラソンの距離は{length}です。あなたの線は、キーボードから{tokens}トークンのところでこの距離を超えました。",
+  "region.fact.pairAhead": "地球は丸く、線はまっすぐです。線が{distance}先のここまで届いたとすると、地面から{height}の高さになります。",
+  "region.source": "Token Voyage：固定のシード値から生成した典型的な国であり、地図ではありません"
+}

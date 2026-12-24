@@ -1,0 +1,163 @@
+{
+  "passport.title": "Паспорт",
+  "passport.about": "По одному штампу за каждое расстояние, которое прошла ваша строка.",
+  "passport.empty": "Токены ещё не записаны. Ваша строка начнётся с первого токена.",
+  "passport.tokens": {
+    "one": "{n} токен",
+    "few": "{n} токена",
+    "many": "{n} токенов",
+    "other": "{n} токена"
+  },
+  "passport.toGo": {
+    "one": "Ещё {n} токен",
+    "few": "Ещё {n} токена",
+    "many": "Ещё {n} токенов",
+    "other": "Ещё {n} токена"
+  },
+  "passport.stampAt": "Штамп на отметке {distance}",
+  "passport.reachedOn": "Пройдено {date}",
+  "passport.reachedBy": "Пройдено к {date}",
+  "passport.earnedOn": "Получено {date}",
+  "passport.earnedBy": "Получено к {date}",
+  "passport.gold": "Золото",
+  "passport.share": "Поделиться карточкой",
+  "passport.cover.eyebrow": "Ваша строка на сегодня",
+  "passport.cover.eyebrow.period": "Ваша строка за {year} год",
+  "passport.cover.atLeast": {
+    "one": "Как минимум {n} токен",
+    "few": "Как минимум {n} токена",
+    "many": "Как минимум {n} токенов",
+    "other": "Как минимум {n} токена"
+  },
+  "passport.cover.furthest": "Самый дальний штамп: {stage}",
+  "passport.cover.next": "Следующая остановка: {stage}",
+  "passport.cover.have": "Токенов: {have} из {need}",
+  "passport.cover.complete": "Все штампы собраны.",
+  "passport.cover.stamps": "Штампы: {n} из {total}",
+  "passport.cover.badges": "Значки: {n} из {total}",
+  "passport.stamps.title": "Штампы",
+  "passport.stamps.count": "Собрано {n} из {total}",
+  "passport.stamp.next": "Следующий штамп",
+  "passport.locked.title": "Ещё впереди",
+  "passport.locked.count": {
+    "one": "Дальше ждёт ещё {n} штамп.",
+    "few": "Дальше ждут ещё {n} штампа.",
+    "many": "Дальше ждут ещё {n} штампов.",
+    "other": "Дальше ждут ещё {n} штампа."
+  },
+  "passport.locked.item": "Закрытый штамп на отметке {distance}",
+  "passport.history.note": "История Claude Code до {date} могла быть удалена с этого компьютера, поэтому штампы и значки могли быть получены раньше указанных дат.",
+  "passport.period.note": "Показан только {year} год. Для штампов и значков считаются только токены этого года, начиная с нуля.",
+  "passport.badges.title": "Значки",
+  "passport.badges.count": "Получено {n} из {total}",
+  "passport.tier.of": "Уровень {tier} из {total}",
+  "passport.tier.none": "Ещё не получен",
+  "passport.tier.max": "Достигнут высший уровень",
+  "passport.tier.next": "Следующий уровень: {target}",
+  "passport.tier.nextToGo": "Следующий уровень: {target} (ещё {missing})",
+  "passport.tier.nextOn": "Следующий уровень: {target}, {date}",
+  "passport.tier.first": "Чтобы получить: {target}",
+  "passport.tier.firstToGo": "Чтобы получить: {target} (ещё {missing})",
+  "passport.tier.firstOn": "Чтобы получить: {target}, {date}",
+  "passport.badge.rank.name": "Рейтинг использования",
+  "passport.badge.rank.value": "Топ-{percent}",
+  "passport.badge.rank.detail": "Вероятно, между топ-{lo} и топ-{hi}",
+  "passport.badge.rank.target": "топ-{percent}",
+  "passport.badge.rank.basis.prior": "Оценка по публичным цифрам, а не по измеренным данным",
+  "passport.badge.rank.basis.blend": "Оценка по публичным цифрам и данным, которыми люди уже поделились",
+  "passport.badge.rank.basis.empirical": "По данным, которыми поделились люди",
+  "passport.badge.first.name": "Первый токен",
+  "passport.badge.first.value": "Первая запись: {date}",
+  "passport.badge.first.target": {
+    "one": "{n} записанный токен",
+    "few": "{n} записанных токена",
+    "many": "{n} записанных токенов",
+    "other": "{n} записанного токена"
+  },
+  "passport.badge.anniversary.name": "Годовщина",
+  "passport.badge.anniversary.value": "{days} с первого записанного токена",
+  "passport.badge.streak.name": "Самая длинная серия",
+  "passport.badge.streak.value": "{days} подряд",
+  "passport.badge.streak.target": "{days} подряд",
+  "passport.badge.activeDays.name": "Активные дни",
+  "passport.badge.activeDays.value": "{days} с токенами",
+  "passport.badge.months.name": "Активные месяцы",
+  "passport.badge.months.value": "{months} с токенами",
+  "passport.badge.weekend.name": "Смены в выходные",
+  "passport.badge.weekend.value": {
+    "one": "{n} уикенд с токенами",
+    "few": "{n} уикенда с токенами",
+    "many": "{n} уикендов с токенами",
+    "other": "{n} уикенда с токенами"
+  },
+  "passport.badge.weekend.target": {
+    "one": "{n} уикенд",
+    "few": "{n} уикенда",
+    "many": "{n} уикендов",
+    "other": "{n} уикенда"
+  },
+  "passport.badge.bigDay.name": "Самый активный день",
+  "passport.badge.bigDay.value": {
+    "one": "{n} токен за один день",
+    "few": "{n} токена за один день",
+    "many": "{n} токенов за один день",
+    "other": "{n} токена за один день"
+  },
+  "passport.badge.bigDay.detail": "{date}: {distance} строки",
+  "passport.badge.bigDay.target": "{distance} за один день",
+  "passport.badge.author.name": "Романист",
+  "passport.badge.author.value": {
+    "one": "Вывод объёмом примерно в {n} роман",
+    "few": "Вывод объёмом примерно в {n} романа",
+    "many": "Вывод объёмом примерно в {n} романов",
+    "other": "Вывод объёмом примерно в {n} романа"
+  },
+  "passport.badge.author.words": {
+    "one": "Вывод объёмом примерно в {n} слово",
+    "few": "Вывод объёмом примерно в {n} слова",
+    "many": "Вывод объёмом примерно в {n} слов",
+    "other": "Вывод объёмом примерно в {n} слова"
+  },
+  "passport.badge.author.detail": "Оценка: {perToken} слова на токен, {perNovel} слов на роман",
+  "passport.badge.author.target": {
+    "one": "{n} роман",
+    "few": "{n} романа",
+    "many": "{n} романов",
+    "other": "{n} романа"
+  },
+  "passport.badge.cache.name": "Экономия за счёт кэша",
+  "passport.badge.cache.value": "{percent} токенов прочитано из кэша",
+  "passport.badge.cache.target": "{percent} из кэша",
+  "passport.badge.models.name": "Исследователь моделей",
+  "passport.badge.models.value": {
+    "one": "Использована {n} модель",
+    "few": "Использовано {n} модели",
+    "many": "Использовано {n} моделей",
+    "other": "Использовано {n} модели"
+  },
+  "passport.badge.models.target": {
+    "one": "{n} модель",
+    "few": "{n} модели",
+    "many": "{n} моделей",
+    "other": "{n} модели"
+  },
+  "passport.badge.agents.name": "Команда агентов",
+  "passport.badge.agents.value": {
+    "one": "Использован {n} агент",
+    "few": "Использовано {n} агента",
+    "many": "Использовано {n} агентов",
+    "other": "Использовано {n} агента"
+  },
+  "passport.badge.agents.detail": "Записей об агентах в данных: {n}. Один и тот же инструмент, запущенный разными путями, считается один раз.",
+  "passport.badge.agents.target": {
+    "one": "{n} агент",
+    "few": "{n} агента",
+    "many": "{n} агентов",
+    "other": "{n} агента"
+  },
+  "passport.card.title": "Карточка с итогами",
+  "passport.card.about": "Всё ваше путешествие на одном изображении: его можно сохранить или отправить.",
+  "passport.card.alt": "Предпросмотр карточки с итогами. Расстояние: {distance}. Токены: {tokens}. Самый дальний штамп: {stage}.",
+  "passport.card.pending": "Карточка с итогами ещё не готова.",
+  "passport.card.noStamp": "пока нет"
+}

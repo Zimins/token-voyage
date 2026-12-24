@@ -1,0 +1,10 @@
+{
+  "home.home": "Home",
+  "home.homeFact": "A typical single-storey house, {width} wide. The report does not know your real home, so this one stands in for it.",
+  "home.wall": "Out of the house",
+  "home.wallFact": "The line leaves the house {distance} from the screen: {tokens} tokens, about {pages} paperback pages.",
+  "home.gate": "Garden gate",
+  "home.gateFact": "At the garden gate the line is {distance} long: {tokens} tokens, about {pages} paperback pages.",
+  "home.sourceTypical": "an archetype, not your address",
+  "home.sourcePages": "a rule of thumb for English prose"
+}

@@ -1,0 +1,11 @@
+{
+  "desk.computer": "Máy tính của bạn",
+  "desk.computerFact": "Dòng chữ bắt đầu từ đây: mỗi token bạn dùng được in thành {length} chữ.",
+  "desk.keys": "Bàn phím",
+  "desk.keysFact": "Một token dài khoảng {characters} ký tự. In bằng cỡ chữ {points} point, đó là {length} chữ.",
+  "desk.edge": "Mép bàn",
+  "desk.edgeFact": "Dòng chữ rời khỏi bàn ở vị trí cách màn hình {distance}: đó là {tokens} token đầu tiên.",
+  "desk.sourceLine": "tỷ lệ mà báo cáo này dùng",
+  "desk.sourceToken": "quy tắc ước lượng cho văn bản tiếng Anh in bằng cỡ chữ máy đánh chữ",
+  "desk.sourceTypical": "một chiếc bàn thông thường, không phải số đo bàn của bạn"
+}

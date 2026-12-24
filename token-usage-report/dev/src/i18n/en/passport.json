@@ -1,0 +1,133 @@
+{
+  "passport.title": "Passport",
+  "passport.about": "One stamp for every distance your line has passed.",
+  "passport.empty": "No tokens recorded yet. Your line starts with your first token.",
+  "passport.tokens": {
+    "one": "{n} token",
+    "other": "{n} tokens"
+  },
+  "passport.toGo": {
+    "one": "{n} token to go",
+    "other": "{n} tokens to go"
+  },
+  "passport.stampAt": "Stamp at {distance}",
+  "passport.reachedOn": "Reached on {date}",
+  "passport.reachedBy": "Reached by {date}",
+  "passport.earnedOn": "Earned on {date}",
+  "passport.earnedBy": "Earned by {date}",
+  "passport.gold": "Gold",
+  "passport.share": "Share summary card",
+  "passport.cover.eyebrow": "Your line so far",
+  "passport.cover.eyebrow.period": "Your line in {year}",
+  "passport.cover.atLeast": {
+    "one": "At least {n} token",
+    "other": "At least {n} tokens"
+  },
+  "passport.cover.furthest": "Furthest stamp: {stage}",
+  "passport.cover.next": "Next stop: {stage}",
+  "passport.cover.have": "{have} of {need} tokens",
+  "passport.cover.complete": "Every stamp is collected.",
+  "passport.cover.stamps": "{n} of {total} stamps",
+  "passport.cover.badges": "{n} of {total} badges",
+  "passport.stamps.title": "Stamps",
+  "passport.stamps.count": "{n} of {total} collected",
+  "passport.stamp.next": "Next stamp",
+  "passport.locked.title": "Still ahead",
+  "passport.locked.count": {
+    "one": "{n} more stamp is waiting further out.",
+    "other": "{n} more stamps are waiting further out."
+  },
+  "passport.locked.item": "Locked stamp at {distance}",
+  "passport.history.note": "Claude Code history from before {date} may have been cleared from this computer, so stamps and badges may have been earned earlier than the dates shown.",
+  "passport.period.note": "Showing {year} only. Stamps and badges count that year's tokens alone, starting from zero.",
+  "passport.badges.title": "Badges",
+  "passport.badges.count": "{n} of {total} earned",
+  "passport.tier.of": "Tier {tier} of {total}",
+  "passport.tier.none": "Not earned yet",
+  "passport.tier.max": "Top tier reached",
+  "passport.tier.next": "Next tier: {target}",
+  "passport.tier.nextToGo": "Next tier: {target} ({missing} to go)",
+  "passport.tier.nextOn": "Next tier: {target} on {date}",
+  "passport.tier.first": "To earn it: {target}",
+  "passport.tier.firstToGo": "To earn it: {target} ({missing} to go)",
+  "passport.tier.firstOn": "To earn it: {target} on {date}",
+  "passport.badge.rank.name": "Usage rank",
+  "passport.badge.rank.value": "Top {percent}",
+  "passport.badge.rank.detail": "Likely between top {lo} and top {hi}",
+  "passport.badge.rank.target": "top {percent}",
+  "passport.badge.rank.basis.prior": "Estimate from public figures, not from measured data",
+  "passport.badge.rank.basis.blend": "Estimate from public figures and the data shared so far",
+  "passport.badge.rank.basis.empirical": "From the data people have shared",
+  "passport.badge.first.name": "First token",
+  "passport.badge.first.value": "First recorded on {date}",
+  "passport.badge.first.target": {
+    "one": "{n} recorded token",
+    "other": "{n} recorded tokens"
+  },
+  "passport.badge.anniversary.name": "Anniversary",
+  "passport.badge.anniversary.value": "{days} since your first recorded token",
+  "passport.badge.streak.name": "Longest streak",
+  "passport.badge.streak.value": "{days} in a row",
+  "passport.badge.streak.target": "{days} in a row",
+  "passport.badge.activeDays.name": "Active days",
+  "passport.badge.activeDays.value": "{days} with tokens",
+  "passport.badge.months.name": "Months active",
+  "passport.badge.months.value": "{months} with tokens",
+  "passport.badge.weekend.name": "Weekend shifts",
+  "passport.badge.weekend.value": {
+    "one": "{n} weekend with tokens",
+    "other": "{n} weekends with tokens"
+  },
+  "passport.badge.weekend.target": {
+    "one": "{n} weekend",
+    "other": "{n} weekends"
+  },
+  "passport.badge.bigDay.name": "Busiest day",
+  "passport.badge.bigDay.value": {
+    "one": "{n} token in one day",
+    "other": "{n} tokens in one day"
+  },
+  "passport.badge.bigDay.detail": "{distance} of line on {date}",
+  "passport.badge.bigDay.target": "{distance} in one day",
+  "passport.badge.author.name": "Novelist",
+  "passport.badge.author.value": {
+    "one": "Output worth about {n} novel",
+    "other": "Output worth about {n} novels"
+  },
+  "passport.badge.author.words": {
+    "one": "Output worth about {n} word",
+    "other": "Output worth about {n} words"
+  },
+  "passport.badge.author.detail": "Estimate: {perToken} words per token, {perNovel} words per novel",
+  "passport.badge.author.target": {
+    "one": "{n} novel",
+    "other": "{n} novels"
+  },
+  "passport.badge.cache.name": "Cache saver",
+  "passport.badge.cache.value": "{percent} of tokens read from cache",
+  "passport.badge.cache.target": "{percent} from cache",
+  "passport.badge.models.name": "Model explorer",
+  "passport.badge.models.value": {
+    "one": "{n} model used",
+    "other": "{n} models used"
+  },
+  "passport.badge.models.target": {
+    "one": "{n} model",
+    "other": "{n} models"
+  },
+  "passport.badge.agents.name": "Agent crew",
+  "passport.badge.agents.value": {
+    "one": "{n} agent used",
+    "other": "{n} agents used"
+  },
+  "passport.badge.agents.detail": "{n} agent entries in the data. The same tool reached by different routes counts once.",
+  "passport.badge.agents.target": {
+    "one": "{n} agent",
+    "other": "{n} agents"
+  },
+  "passport.card.title": "Summary card",
+  "passport.card.about": "One image of your voyage, ready to save or share.",
+  "passport.card.alt": "Summary card preview. Distance: {distance}. Tokens: {tokens}. Furthest stamp: {stage}.",
+  "passport.card.pending": "The summary card is not ready yet.",
+  "passport.card.noStamp": "none yet"
+}

@@ -1,0 +1,140 @@
+{
+  "passport.title": "Pasaporte",
+  "passport.about": "Un sello por cada distancia que ha superado tu línea.",
+  "passport.empty": "Todavía no hay tokens registrados. Tu línea empieza con tu primer token.",
+  "passport.tokens": {
+    "one": "{n} token",
+    "many": "{n} de tokens",
+    "other": "{n} tokens"
+  },
+  "passport.toGo": {
+    "one": "Falta {n} token",
+    "many": "Faltan {n} de tokens",
+    "other": "Faltan {n} tokens"
+  },
+  "passport.stampAt": "Sello a {distance}",
+  "passport.reachedOn": "Alcanzado el {date}",
+  "passport.reachedBy": "El {date} o antes",
+  "passport.earnedOn": "Conseguida el {date}",
+  "passport.earnedBy": "Conseguida el {date} o antes",
+  "passport.gold": "Oro",
+  "passport.share": "Compartir la tarjeta de resumen",
+  "passport.cover.eyebrow": "Tu línea hasta ahora",
+  "passport.cover.eyebrow.period": "Tu línea en {year}",
+  "passport.cover.atLeast": {
+    "one": "Al menos {n} token",
+    "many": "Al menos {n} de tokens",
+    "other": "Al menos {n} tokens"
+  },
+  "passport.cover.furthest": "Sello más lejano: {stage}",
+  "passport.cover.next": "Próxima parada: {stage}",
+  "passport.cover.have": "Tokens: {have} de {need}",
+  "passport.cover.complete": "Tienes todos los sellos.",
+  "passport.cover.stamps": "{n} de {total} sellos",
+  "passport.cover.badges": "{n} de {total} insignias",
+  "passport.stamps.title": "Sellos",
+  "passport.stamps.count": "{n} de {total} reunidos",
+  "passport.stamp.next": "Próximo sello",
+  "passport.locked.title": "Aún por delante",
+  "passport.locked.count": {
+    "one": "Más lejos espera {n} sello más.",
+    "other": "Más lejos esperan {n} sellos más."
+  },
+  "passport.locked.item": "Sello bloqueado a {distance}",
+  "passport.history.note": "Puede que el historial de Claude Code anterior al {date} se haya borrado de este ordenador, así que quizá conseguiste sellos e insignias antes de las fechas indicadas.",
+  "passport.period.note": "Solo se muestra {year}. Los sellos y las insignias cuentan únicamente los tokens de ese año, desde cero.",
+  "passport.badges.title": "Insignias",
+  "passport.badges.count": "{n} de {total} conseguidas",
+  "passport.tier.of": "Nivel {tier} de {total}",
+  "passport.tier.none": "Todavía sin conseguir",
+  "passport.tier.max": "Nivel máximo alcanzado",
+  "passport.tier.next": "Siguiente nivel: {target}",
+  "passport.tier.nextToGo": "Siguiente nivel: {target} ({missing} más)",
+  "passport.tier.nextOn": "Siguiente nivel: {target}, el {date}",
+  "passport.tier.first": "Para conseguirla: {target}",
+  "passport.tier.firstToGo": "Para conseguirla: {target} ({missing} más)",
+  "passport.tier.firstOn": "Para conseguirla: {target}, el {date}",
+  "passport.badge.rank.name": "Puesto por uso",
+  "passport.badge.rank.value": "Top {percent}",
+  "passport.badge.rank.detail": "Probablemente entre el top {lo} y el top {hi}",
+  "passport.badge.rank.target": "top {percent}",
+  "passport.badge.rank.basis.prior": "Estimación a partir de cifras públicas, no de datos medidos",
+  "passport.badge.rank.basis.blend": "Estimación a partir de cifras públicas y de los datos compartidos hasta ahora",
+  "passport.badge.rank.basis.empirical": "Con los datos que la gente ha compartido",
+  "passport.badge.first.name": "Primer token",
+  "passport.badge.first.value": "Primer registro: {date}",
+  "passport.badge.first.target": {
+    "one": "{n} token registrado",
+    "other": "{n} tokens registrados"
+  },
+  "passport.badge.anniversary.name": "Aniversario",
+  "passport.badge.anniversary.value": "{days} desde tu primer token registrado",
+  "passport.badge.streak.name": "Racha más larga",
+  "passport.badge.streak.value": "Racha de {days}",
+  "passport.badge.streak.target": "racha de {days}",
+  "passport.badge.activeDays.name": "Días activos",
+  "passport.badge.activeDays.value": "{days} con tokens",
+  "passport.badge.months.name": "Meses activos",
+  "passport.badge.months.value": "{months} con tokens",
+  "passport.badge.weekend.name": "Turnos de fin de semana",
+  "passport.badge.weekend.value": {
+    "one": "{n} fin de semana con tokens",
+    "other": "{n} fines de semana con tokens"
+  },
+  "passport.badge.weekend.target": {
+    "one": "{n} fin de semana",
+    "other": "{n} fines de semana"
+  },
+  "passport.badge.bigDay.name": "Día de mayor uso",
+  "passport.badge.bigDay.value": {
+    "one": "{n} token en un día",
+    "many": "{n} de tokens en un día",
+    "other": "{n} tokens en un día"
+  },
+  "passport.badge.bigDay.detail": "{distance} de línea el {date}",
+  "passport.badge.bigDay.target": "{distance} en un día",
+  "passport.badge.author.name": "Novelista",
+  "passport.badge.author.value": {
+    "one": "Salida equivalente a cerca de {n} novela",
+    "many": "Salida equivalente a unos {n} de novelas",
+    "other": "Salida equivalente a unas {n} novelas"
+  },
+  "passport.badge.author.words": {
+    "one": "Salida equivalente a cerca de {n} palabra",
+    "many": "Salida equivalente a unos {n} de palabras",
+    "other": "Salida equivalente a unas {n} palabras"
+  },
+  "passport.badge.author.detail": "Estimación: {perToken} palabras por token, {perNovel} palabras por novela",
+  "passport.badge.author.target": {
+    "one": "{n} novela",
+    "many": "{n} de novelas",
+    "other": "{n} novelas"
+  },
+  "passport.badge.cache.name": "Ahorro con caché",
+  "passport.badge.cache.value": "{percent} de los tokens leídos de la caché",
+  "passport.badge.cache.target": "{percent} leído de la caché",
+  "passport.badge.models.name": "Explorador de modelos",
+  "passport.badge.models.value": {
+    "one": "{n} modelo usado",
+    "other": "{n} modelos usados"
+  },
+  "passport.badge.models.target": {
+    "one": "{n} modelo",
+    "other": "{n} modelos"
+  },
+  "passport.badge.agents.name": "Equipo de agentes",
+  "passport.badge.agents.value": {
+    "one": "{n} agente usado",
+    "other": "{n} agentes usados"
+  },
+  "passport.badge.agents.detail": "{n} entradas de agentes en los datos. La misma herramienta usada por vías distintas cuenta una sola vez.",
+  "passport.badge.agents.target": {
+    "one": "{n} agente",
+    "other": "{n} agentes"
+  },
+  "passport.card.title": "Tarjeta de resumen",
+  "passport.card.about": "Una imagen de tu viaje, lista para guardar o compartir.",
+  "passport.card.alt": "Vista previa de la tarjeta de resumen. Distancia: {distance}. Tokens: {tokens}. Sello más lejano: {stage}.",
+  "passport.card.pending": "La tarjeta de resumen todavía no está lista.",
+  "passport.card.noStamp": "ninguno todavía"
+}

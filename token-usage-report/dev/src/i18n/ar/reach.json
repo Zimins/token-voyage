@@ -1,0 +1,60 @@
+{
+  "reach.you": "مدى سطرك",
+  "reach.ringSub": {
+    "zero": "{tokens} رمز · {distance}",
+    "one": "رمز واحد · {distance}",
+    "two": "رمزان · {distance}",
+    "few": "{tokens} رموز · {distance}",
+    "many": "{tokens} رمزًا · {distance}",
+    "other": "{tokens} رمز · {distance}"
+  },
+  "reach.ringSubEstimate": {
+    "zero": "نحو {tokens} رمز · {distance} (تقدير)",
+    "one": "نحو رمز واحد · {distance} (تقدير)",
+    "two": "نحو رمزين · {distance} (تقدير)",
+    "few": "نحو {tokens} رموز · {distance} (تقدير)",
+    "many": "نحو {tokens} رمزًا · {distance} (تقدير)",
+    "other": "نحو {tokens} رمز · {distance} (تقدير)"
+  },
+  "reach.fact.stage": {
+    "zero": "سطر من {tokens} رمز يصل إلى هذا الحد: {distance}.",
+    "one": "سطر من رمز واحد يصل إلى هذا الحد: {distance}.",
+    "two": "سطر من رمزين يصل إلى هذا الحد: {distance}.",
+    "few": "سطر من {tokens} رموز يصل إلى هذا الحد: {distance}.",
+    "many": "سطر من {tokens} رمزًا يصل إلى هذا الحد: {distance}.",
+    "other": "سطر من {tokens} رمز يصل إلى هذا الحد: {distance}."
+  },
+  "reach.fact.stageReached": {
+    "zero": "سطر من {tokens} رمز يصل إلى هذا الحد: {distance}. تجاوزه سطرك في {date}.",
+    "one": "سطر من رمز واحد يصل إلى هذا الحد: {distance}. تجاوزه سطرك في {date}.",
+    "two": "سطر من رمزين يصل إلى هذا الحد: {distance}. تجاوزه سطرك في {date}.",
+    "few": "سطر من {tokens} رموز يصل إلى هذا الحد: {distance}. تجاوزه سطرك في {date}.",
+    "many": "سطر من {tokens} رمزًا يصل إلى هذا الحد: {distance}. تجاوزه سطرك في {date}.",
+    "other": "سطر من {tokens} رمز يصل إلى هذا الحد: {distance}. تجاوزه سطرك في {date}."
+  },
+  "reach.fact.stageReachedBy": {
+    "zero": "سطر من {tokens} رمز يصل إلى هذا الحد: {distance}. كان سطرك قد تجاوزه بحلول {date}.",
+    "one": "سطر من رمز واحد يصل إلى هذا الحد: {distance}. كان سطرك قد تجاوزه بحلول {date}.",
+    "two": "سطر من رمزين يصل إلى هذا الحد: {distance}. كان سطرك قد تجاوزه بحلول {date}.",
+    "few": "سطر من {tokens} رموز يصل إلى هذا الحد: {distance}. كان سطرك قد تجاوزه بحلول {date}.",
+    "many": "سطر من {tokens} رمزًا يصل إلى هذا الحد: {distance}. كان سطرك قد تجاوزه بحلول {date}.",
+    "other": "سطر من {tokens} رمز يصل إلى هذا الحد: {distance}. كان سطرك قد تجاوزه بحلول {date}."
+  },
+  "reach.fact.ring": {
+    "zero": "لو امتد سطر من {tokens} رمز لانتهى هنا: {distance}.",
+    "one": "لو امتد سطر من رمز واحد لانتهى هنا: {distance}.",
+    "two": "لو امتد سطر من رمزين لانتهى هنا: {distance}.",
+    "few": "لو امتد سطر من {tokens} رموز لانتهى هنا: {distance}.",
+    "many": "لو امتد سطر من {tokens} رمزًا لانتهى هنا: {distance}.",
+    "other": "لو امتد سطر من {tokens} رمز لانتهى هنا: {distance}."
+  },
+  "reach.fact.ringEstimate": {
+    "zero": "لو امتد سطر من نحو {tokens} رمز لانتهى هنا: {distance}. عدد الرموز تقديري.",
+    "one": "لو امتد سطر من نحو رمز واحد لانتهى هنا: {distance}. عدد الرموز تقديري.",
+    "two": "لو امتد سطر من نحو رمزين لانتهى هنا: {distance}. عدد الرموز تقديري.",
+    "few": "لو امتد سطر من نحو {tokens} رموز لانتهى هنا: {distance}. عدد الرموز تقديري.",
+    "many": "لو امتد سطر من نحو {tokens} رمزًا لانتهى هنا: {distance}. عدد الرموز تقديري.",
+    "other": "لو امتد سطر من نحو {tokens} رمز لانتهى هنا: {distance}. عدد الرموز تقديري."
+  },
+  "reach.ringKicker": "{kind} · {basis}"
+}

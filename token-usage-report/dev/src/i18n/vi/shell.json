@@ -1,0 +1,23 @@
+{
+  "shell.title": "Token Voyage",
+  "shell.modes": "Chế độ xem",
+  "shell.mode.story": "Câu chuyện",
+  "shell.mode.explore": "Khám phá",
+  "shell.mode.passport": "Hộ chiếu",
+  "shell.mode.data": "Dữ liệu",
+  "shell.mode.rank": "Thứ hạng",
+  "shell.scale": "Bán kính khung nhìn",
+  "shell.prev": "Slide trước",
+  "shell.next": "Slide sau",
+  "shell.play": "Phát",
+  "shell.pause": "Tạm dừng",
+  "shell.language": "Ngôn ngữ",
+  "shell.share": "Chia sẻ",
+  "shell.export": "Xuất video",
+  "shell.settings": "Cài đặt",
+  "shell.close": "Đóng",
+  "shell.noWebgl": "Chế độ xem 3D cần WebGL 2, thứ mà trình duyệt hoặc thiết bị này không có. Mọi con số đều có trong phần Dữ liệu.",
+  "shell.contextLost": "Chế độ xem 3D đã dừng. Hãy tải lại trang, hoặc mở Dữ liệu để xem các con số.",
+  "shell.scaleNow": "Bán kính khung nhìn: {distance}",
+  "shell.panelError": "Không thể hiển thị phần này. Các phần còn lại của báo cáo vẫn hoạt động."
+}

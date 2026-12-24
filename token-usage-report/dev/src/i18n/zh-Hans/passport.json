@@ -1,0 +1,118 @@
+{
+  "passport.title": "护照",
+  "passport.about": "你的线每越过一段距离，就盖一枚印章。",
+  "passport.empty": "还没有 Token 记录。你的线从第一个 Token 开始。",
+  "passport.tokens": {
+    "other": "{n} Token"
+  },
+  "passport.toGo": {
+    "other": "还差{n} Token"
+  },
+  "passport.stampAt": "位于{distance}处",
+  "passport.reachedOn": "{date}到达",
+  "passport.reachedBy": "不晚于{date}到达",
+  "passport.earnedOn": "{date}获得",
+  "passport.earnedBy": "不晚于{date}获得",
+  "passport.gold": "金章",
+  "passport.share": "分享摘要卡片",
+  "passport.cover.eyebrow": "你的线到目前为止",
+  "passport.cover.eyebrow.period": "你在{year}的线",
+  "passport.cover.atLeast": {
+    "other": "至少{n} Token"
+  },
+  "passport.cover.furthest": "最远的印章：{stage}",
+  "passport.cover.next": "下一站：{stage}",
+  "passport.cover.have": "已有{have}，共需{need} Token",
+  "passport.cover.complete": "已集齐所有印章。",
+  "passport.cover.stamps": "印章 {n}/{total}",
+  "passport.cover.badges": "徽章 {n}/{total}",
+  "passport.stamps.title": "印章",
+  "passport.stamps.count": "已收集 {n}/{total}",
+  "passport.stamp.next": "下一枚印章",
+  "passport.locked.title": "还在前方",
+  "passport.locked.count": {
+    "other": "更远处还有{n}枚印章在等你。"
+  },
+  "passport.locked.item": "未解锁的印章，位于{distance}处",
+  "passport.history.note": "{date}之前的 Claude Code 历史记录可能已从这台电脑上清除，所以印章和徽章的实际获得时间可能早于显示日期。",
+  "passport.period.note": "只显示{year}。印章和徽章只计算这一年的 Token，从零开始。",
+  "passport.badges.title": "徽章",
+  "passport.badges.count": "已获得 {n}/{total}",
+  "passport.tier.of": "第{tier}级，共{total}级",
+  "passport.tier.none": "尚未获得",
+  "passport.tier.max": "已达最高级",
+  "passport.tier.next": "下一级：{target}",
+  "passport.tier.nextToGo": "下一级：{target}（还差{missing}）",
+  "passport.tier.nextOn": "下一级：{target}，将于{date}达成",
+  "passport.tier.first": "获得条件：{target}",
+  "passport.tier.firstToGo": "获得条件：{target}（还差{missing}）",
+  "passport.tier.firstOn": "获得条件：{target}，将于{date}达成",
+  "passport.badge.rank.name": "用量排名",
+  "passport.badge.rank.value": "前{percent}",
+  "passport.badge.rank.detail": "很可能在前{lo}和前{hi}之间",
+  "passport.badge.rank.target": "前{percent}",
+  "passport.badge.rank.basis.prior": "根据公开数字估算，不是实测数据",
+  "passport.badge.rank.basis.blend": "根据公开数字和目前已分享的数据估算",
+  "passport.badge.rank.basis.empirical": "来自大家分享的数据",
+  "passport.badge.first.name": "第一个 Token",
+  "passport.badge.first.value": "首次记录于{date}",
+  "passport.badge.first.target": {
+    "other": "记录到{n}个 Token"
+  },
+  "passport.badge.anniversary.name": "周年纪念",
+  "passport.badge.anniversary.value": "距第一个有记录的 Token 已{days}",
+  "passport.badge.streak.name": "最长连续使用",
+  "passport.badge.streak.value": "连续{days}",
+  "passport.badge.streak.target": "连续{days}",
+  "passport.badge.activeDays.name": "使用天数",
+  "passport.badge.activeDays.value": "有{days}用过 Token",
+  "passport.badge.months.name": "使用月数",
+  "passport.badge.months.value": "有{months}用过 Token",
+  "passport.badge.weekend.name": "周末加班",
+  "passport.badge.weekend.value": {
+    "other": "有{n}个周末用过 Token"
+  },
+  "passport.badge.weekend.target": {
+    "other": "{n}个周末"
+  },
+  "passport.badge.bigDay.name": "最忙的一天",
+  "passport.badge.bigDay.value": {
+    "other": "一天{n} Token"
+  },
+  "passport.badge.bigDay.detail": "{date}印出{distance}的线",
+  "passport.badge.bigDay.target": "一天{distance}",
+  "passport.badge.author.name": "小说家",
+  "passport.badge.author.value": {
+    "other": "输出约合{n}部小说"
+  },
+  "passport.badge.author.words": {
+    "other": "输出约合{n}个单词"
+  },
+  "passport.badge.author.detail": "估算：按每个 Token {perToken}个单词、每部小说{perNovel}个单词计算",
+  "passport.badge.author.target": {
+    "other": "{n}部小说"
+  },
+  "passport.badge.cache.name": "缓存高手",
+  "passport.badge.cache.value": "{percent}的 Token 读自缓存",
+  "passport.badge.cache.target": "{percent}来自缓存",
+  "passport.badge.models.name": "模型探索者",
+  "passport.badge.models.value": {
+    "other": "用过{n}个模型"
+  },
+  "passport.badge.models.target": {
+    "other": "{n}个模型"
+  },
+  "passport.badge.agents.name": "智能体团队",
+  "passport.badge.agents.value": {
+    "other": "用过{n}个智能体"
+  },
+  "passport.badge.agents.detail": "数据中有{n}个智能体条目。通过不同途径使用的同一工具只算一个。",
+  "passport.badge.agents.target": {
+    "other": "{n}个智能体"
+  },
+  "passport.card.title": "摘要卡片",
+  "passport.card.about": "一张图片展示你的旅程，可以直接保存或分享。",
+  "passport.card.alt": "摘要卡片预览。距离：{distance}。Token：{tokens}。最远的印章：{stage}。",
+  "passport.card.pending": "摘要卡片还没有准备好。",
+  "passport.card.noStamp": "尚无"
+}

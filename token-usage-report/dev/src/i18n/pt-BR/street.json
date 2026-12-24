@@ -1,0 +1,12 @@
+{
+  "street.street": "A rua de casa",
+  "street.streetFact": "Cada jardim da rua tem {distance} de largura: a linha precisa de {tokens} tokens para passar por um.",
+  "street.park": "Parque",
+  "street.parkFact": "De portão a portão, o parque tem {distance}: a linha precisa de {tokens} tokens para atravessá-lo.",
+  "street.road": "A rua seguinte",
+  "street.roadFact": "Depois de {distance}, a linha chega à rua seguinte e segue pelo meio dela: {tokens} tokens até aqui.",
+  "street.walk": "{duration} a pé",
+  "street.walkFact": "Em passo tranquilo, este ponto fica a {duration} da sua mesa: {distance}, ou uma linha de {tokens} tokens.",
+  "street.sourceTypical": "um bairro de exemplo, não um mapa do seu",
+  "street.sourceWalk": "um passo tranquilo, sem pressa"
+}

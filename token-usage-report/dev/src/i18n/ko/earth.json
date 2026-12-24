@@ -1,0 +1,20 @@
+{
+  "earth.home": "현재 위치",
+  "earth.home.sub": "시간대로 어림한 곳",
+  "earth.home.subGuessed": "언어로 어림한 곳",
+  "earth.home.fact": "이곳은 컴퓨터에 설정된 시간대의 대표 도시이고, 실제 주소가 아닙니다. 리포트는 시간대만 읽으며, 그 값은 이 페이지 밖으로 나가지 않습니다.",
+  "earth.home.factGuessed": "컴퓨터의 시간대가 특정 지역을 가리키지 않아서, 이 리포트 언어의 기본 도시를 대신 놓았습니다. 실제 주소가 아니며, 위치에 관한 어떤 값도 이 페이지 밖으로 나가지 않습니다.",
+  "earth.earth": "지구",
+  "earth.earth.sub": "지름 {diameter}",
+  "earth.earth.fact": "지구의 지름은 {diameter}입니다. 줄은 지구 꼭대기에서 출발해 곧게 뻗기 때문에, 둥근 땅은 줄 아래로 점점 멀어집니다.",
+  "earth.karman": "카르만 선",
+  "earth.karman.fact": "관례상 해수면 위 {altitude}부터를 우주라고 부릅니다. 곧은 줄은 둥근 행성을 떠납니다. 책상에서 {distance}만 가도 줄은 이미 이 높이에 있습니다.",
+  "earth.iss": "국제우주정거장",
+  "earth.iss.fact": "국제우주정거장은 약 {altitude} 상공에서 {period}마다 지구를 한 바퀴 돕니다. 이 화면에서는 실제보다 {speed}배 빠르게 움직입니다.",
+  "earth.iss.factStill": "국제우주정거장은 약 {altitude} 상공에서 {period}마다 지구를 한 바퀴 돕니다.",
+  "earth.geostationary": "정지 궤도 위성",
+  "earth.geostationary.fact": "적도 위 {altitude} 높이에서는 위성이 하루에 한 바퀴를 돌아, 땅에서 보면 늘 같은 자리에 떠 있습니다. 기상 위성과 방송 위성이 이 고리 위에 있습니다.",
+  "earth.altitudeSub": "고도 {altitude}",
+  "earth.altitude": "지면에서 {distance} 위",
+  "earth.altitude.fact": "줄은 곧고 지구는 둥급니다. 책상에서 {reach} 떨어진 줄의 끝에서는 땅이 {distance} 아래에 있습니다."
+}

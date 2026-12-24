@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>토큰 보이저: 2026년에 쓴 AI 토큰, 책상에서 우주까지</title>
+<meta name="description" content="내 컴퓨터의 AI 에이전트가 2026년에 쓴 토큰을 모아 3D 리포트로 보여 주는 스킬입니다. Claude Code와 Codex에서 씁니다.">
+<link rel="canonical" href="{{BASE}}/">
+<link rel="alternate" hreflang="ko" href="{{BASE}}/">
+<link rel="alternate" hreflang="en" href="{{BASE}}/en">
+<link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="토큰 보이저">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="토큰 보이저: 2026년에 쓴 AI 토큰, 책상에서 우주까지">
+<meta property="og:description" content="내 컴퓨터의 AI 에이전트가 2026년에 쓴 토큰을 모아 3D 리포트로 보여 주는 스킬입니다. Claude Code와 Codex에서 씁니다.">
+<meta property="og:url" content="{{BASE}}/">
+<meta property="og:image" content="{{BASE}}/img/og-ko.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="지구를 둘러싼 고리. 내 줄의 끝이 27,700km에 닿아 있다">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#05060a">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header><strong>토큰 보이저</strong><nav><a href="/signals">다른 사람들의 신호</a><a href="https://github.com/Zimins/token-voyage">GitHub</a><a href="/en" lang="en" hreflang="en">English</a></nav></header>
+<main>
+<h1>2026년에 쓴 AI 토큰을 한 줄로 인쇄하면 어디까지 닿을까요?</h1>
+<p class="lead">Claude Code, Codex, Gemini CLI 같은 AI 에이전트가 내 컴퓨터에 남긴 2026년 기록을 모아 3D 리포트로 보여 주는 스킬입니다. 토큰 하나를 1cm로 쳐서 책상에서 시작한 줄이 동네와 지구를 지나 우주 어디까지 가는지 따라갑니다.</p>
+<div class="actions"><a class="btn btn--main" href="#install">설치하기</a><a class="btn" href="/demo/">예시 리포트 보기</a></div>
+<figure>
+<a href="/demo/"><img src="/img/earth-ko.webp" alt="지구를 둘러싼 고리. 내 줄의 끝이 27,700km에 닿아 있다" width="2400" height="1260"></a>
+<div class="pair"><a href="/demo/"><img src="/img/desk-ko.webp" alt="책상 위 노트북에서 빛나는 글자 줄이 뻗어 나간다. 토큰 27억 개" width="1600" height="840" loading="lazy"></a><a href="/demo/"><img src="/img/home-ko.webp" alt="밤의 집과 마당 위로 글자 줄이 지나간다" width="1600" height="840" loading="lazy"></a></div>
+<figcaption>지어낸 데이터로 만든 예시입니다. 그림을 누르면 직접 움직여 볼 수 있습니다.</figcaption>
+</figure>
+
+<section id="install">
+<h2>AI에게 이렇게 말하면 설치됩니다</h2>
+<p>Claude Code나 Codex에 아래 문장을 붙여 넣으세요. AI가 <a href="/llms.txt">llms.txt</a>를 읽고 설치부터 실행까지 합니다. Node.js 18 이상이 필요합니다.</p>
+<div class="copy first"><pre class="wrap" tabindex="0">{{BASE}}/llms.txt 를 읽고 token-usage-report 스킬을 설치한 다음, 실행해서 내 리포트를 보여 줘.</pre><button type="button" data-copy="복사됨">복사</button></div>
+<h3>직접 설치하기</h3>
+<p>터미널에서 한 줄이면 됩니다. macOS와 Linux의 Claude Code에서는 이렇게 합니다.</p>
+<div class="copy"><pre tabindex="0">curl -fsSL {{BASE}}/token-usage-report.zip -o /tmp/token-usage-report.zip &amp;&amp; mkdir -p ~/.claude/skills &amp;&amp; unzip -oq /tmp/token-usage-report.zip -d ~/.claude/skills</pre><button type="button" data-copy="복사됨">복사</button></div>
+<h3>Codex</h3>
+<div class="copy"><pre tabindex="0">curl -fsSL {{BASE}}/token-usage-report.zip -o /tmp/token-usage-report.zip &amp;&amp; mkdir -p ~/.codex/skills &amp;&amp; unzip -oq /tmp/token-usage-report.zip -d ~/.codex/skills</pre><button type="button" data-copy="복사됨">복사</button></div>
+<h3>Windows (PowerShell, Claude Code)</h3>
+<div class="copy"><pre tabindex="0">$zip = "$env:TEMP\token-usage-report.zip"; Invoke-WebRequest {{BASE}}/token-usage-report.zip -OutFile $zip; Expand-Archive $zip "$env:USERPROFILE\.claude\skills" -Force</pre><button type="button" data-copy="복사됨">복사</button></div>
+<h3>사용하기</h3>
+<p>새 세션에서 “2026년에 토큰 얼마나 썼어?”라고 물어보세요. <code>/token-usage-report</code>(Codex에서는 <code>$token-usage-report</code>)를 입력해도 됩니다. 10~30초 뒤에 리포트가 브라우저에서 열립니다.</p>
+</section>
+
+<section>
+<h2>리포트에 들어 있는 것</h2>
+<ul>
+<li><b>스토리와 탐색.</b> 책상에서 우주까지 가는 여행입니다. 직접 확대하고 축소하며 돌아다닐 수도 있습니다.</li>
+<li><b>여권.</b> 줄이 닿은 곳마다 스탬프가 찍힙니다.</li>
+<li><b>데이터.</b> 월, 일, 에이전트, 모델별 토큰과 비용을 보고 CSV로 저장합니다.</li>
+<li><b>공유 링크.</b> 버튼 하나로 내 여행을 볼 수 있는 웹 링크를 만들고 이메일로도 보냅니다. 요약 카드 이미지와 MP4 영상도 저장할 수 있습니다.</li>
+<li><b>14개 언어.</b> 한국어, 영어, 일본어, 중국어, 스페인어, 프랑스어, 독일어 등으로 볼 수 있습니다.</li>
+</ul>
+</section>
+
+<section>
+<h2>링크로 보여 주고, 다른 사람의 신호도 찾아보세요</h2>
+<p>리포트에서 공유 버튼을 누르면 웹 링크가 만들어집니다. 복사해서 붙여 넣거나 이메일로 보내세요. 받은 사람은 아무것도 설치하지 않고 내 3D 여행을 봅니다. 공개하기로 한 사람들의 여행은 우주 공간에 이름 없는 신호로 떠 있습니다.</p>
+<div class="actions"><a class="btn" href="/signals">신호 찾으러 가기</a></div>
+</section>
+
+<section>
+<h2>집계는 내 컴퓨터에서만 합니다</h2>
+<p>리포트를 만들고 여는 것만으로는 사용량이 어디로도 전송되지 않습니다.</p>
+<ul>
+<li><b>랭킹은 선택입니다.</b> 리포트의 랭킹 화면에서 버튼을 누를 때만 30일 동안 쓴 모델 이름, 모델별 토큰 수, 무작위 ID가 이 사이트로 옵니다. 언제든 같은 화면에서 지울 수 있습니다.</li>
+<li><b>공유 링크도 선택입니다.</b> 리포트에서 링크를 만들 때만 2026년에 쓴 모델 이름과 모델별 토큰 수, 원하면 적은 이름이 올라갑니다. 날짜, 에이전트, 비용은 올라가지 않고 언제든 지울 수 있습니다.</li>
+<li><b>묻지 않는 것.</b> 이메일과 계정은 묻지 않습니다. 접속 기록에 남는 것까지 자세한 내용은 <a href="/privacy.md">개인정보 안내</a>에 있습니다.</li>
+<li><b>아예 빼려면.</b> <code>--no-ranking</code>을 붙여 실행하면 랭킹과 공유 링크가 없는 리포트가 만들어집니다.</li>
+</ul>
+</section>
+
+<section>
+<h2>숫자를 읽을 때</h2>
+<ul>
+<li><b>2026년만 셉니다.</b> 1월 1일부터 12월 31일까지의 기록입니다.</li>
+<li><b>이 컴퓨터의 기록만 셉니다.</b> 다른 컴퓨터나 웹(claude.ai, ChatGPT)에서 쓴 양은 빠집니다.</li>
+<li><b>셀 수 없는 도구가 있습니다.</b> Cursor, Windsurf, Copilot Chat 등은 토큰 기록을 다 남기지 않아 합계에 없습니다.</li>
+<li><b>첫 실행에서는 지난 기록이 많이 빠질 수 있습니다.</b> Claude Code는 기본 설정에서 30일이 지난 대화 기록을 지웁니다. 그 전에 쓴 양은 대부분 셀 수 없습니다. 첫 실행 뒤로는 30일 안에 한 번씩 실행하면 기록이 이어집니다.</li>
+<li><b>비용은 추정치입니다.</b> API 단가로 환산한 값이라 구독 요금과 다릅니다.</li>
+<li><b>코드가 공개되어 있습니다.</b> 무엇을 어떻게 세는지 <a href="https://github.com/Zimins/token-voyage">GitHub</a>에서 확인할 수 있습니다. PR도 환영합니다.</li>
+</ul>
+</section>
+</main>
+<footer>
+<p>운영: Lightsoft · <a href="/llms.txt">llms.txt</a> · <a href="/privacy.md">개인정보 안내</a> · <a href="/readme.ko.md">README</a> · <a href="https://github.com/Zimins/token-voyage">GitHub</a> · <a href="/token-usage-report.zip">token-usage-report.zip</a> ({{SIZE}})</p>
+<p>SHA-256 <code>{{SHA256}}</code></p>
+</footer>
+<script src="/copy.js"></script>
+</body>
+</html>

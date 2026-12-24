@@ -1,0 +1,42 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: token-usage-report/dev
+    steps:
+      - uses: actions/checkout@v7
+      - uses: pnpm/action-setup@v6
+        with:
+          version: 12
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - run: pnpm install --frozen-lockfile
+      - run: node --test ../scripts/tests/*.test.mjs
+      - run: pnpm test
+      - run: pnpm fixtures && node tools/smoke.mjs
+  server:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: token-usage-ranking
+    steps:
+      - uses: actions/checkout@v7
+      - uses: pnpm/action-setup@v6
+        with:
+          version: 12
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - run: pnpm install --frozen-lockfile
+        working-directory: token-usage-report/dev
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm check

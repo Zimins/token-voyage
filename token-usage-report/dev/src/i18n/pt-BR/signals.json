@@ -1,0 +1,37 @@
+{
+  "signals.meta.title": "Sinais de tokens de outras pessoas",
+  "signals.meta.text": "Até onde chegaram os tokens de IA de outras pessoas em 2026? Viaje entre a mesa e o espaço profundo e encontre os sinais delas.",
+  "signals.title": "Sinais de outras pessoas",
+  "signals.loading": "Procurando sinais…",
+  "signals.count": {
+    "one": "{n} sinal encontrado.",
+    "other": "{n} sinais encontrados."
+  },
+  "signals.empty": "Ainda não há sinais públicos. Eles aparecem aqui quando alguém cria um link no próprio relatório e escolhe aparecer em “Sinais de outras pessoas”.",
+  "signals.error": "Não foi possível carregar os sinais.",
+  "signals.retry": "Tentar de novo",
+  "signals.list": "Lista",
+  "signals.kind": "Sinal de outra pessoa",
+  "signals.name": {
+    "one": "Cerca de {tokens} token",
+    "many": "Cerca de {tokens} de tokens",
+    "other": "Cerca de {tokens} tokens"
+  },
+  "signals.fact": "A 1 cm por token, isso dá {distance}.",
+  "signals.models": "Modelos mais usados: {models}",
+  "signals.go": "Ir para este sinal",
+  "signals.note": "Só aparece aqui quem escolheu aparecer. Não há nomes, o número de tokens é arredondado e a direção não significa nada.",
+  "signals.home": "Para os sinais",
+  "signals.homeTitle": "Ir para onde há mais sinais",
+  "signals.guide": "Cada ponto brilhante é o sinal de uma pessoa. Role para viajar entre a mesa e o espaço profundo e clique em um ponto para saber mais.",
+  "signals.guideTouch": "Cada ponto brilhante é o sinal de uma pessoa. Deslize para cima ou para baixo para viajar entre a mesa e o espaço profundo e toque em um ponto para saber mais.",
+  "signals.hint.swipe": "Deslize um dedo para cima ou para baixo para viajar e para os lados para olhar ao redor",
+  "signals.hint.keys": "Teclado: + e − dão zoom, as setas giram a visualização, 0 volta para onde há mais sinais",
+  "signals.view.here": {
+    "one": "{n} sinal nesta visualização",
+    "other": "{n} sinais nesta visualização"
+  },
+  "signals.view.beyond": "Os sinais estão mais longe",
+  "signals.view.within": "Todos os sinais estão bem mais para dentro",
+  "signals.view.none": "Não há sinais por aqui"
+}

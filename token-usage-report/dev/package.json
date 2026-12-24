@@ -1,0 +1,32 @@
+{
+  "name": "token-usage-report-dev",
+  "private": true,
+  "type": "module",
+  "description": "token-usage-report 스킬의 3D 리포트 소스. pnpm install 후 pnpm build 하면 ../assets/template.html 이 만들어진다.",
+  "scripts": {
+    "build": "node build.mjs",
+    "fixtures": "for f in tiny small medium huge; do node build.mjs --quiet --data fixtures/$f.json --out out/$f.html; done",
+    "test": "node --test tools/*.test.mjs",
+    "shot": "node tools/shot.mjs",
+    "shots": "node tools/shots.mjs",
+    "smoke": "node tools/smoke.mjs",
+    "determinism": "node tools/determinism.mjs",
+    "contract": "node tools/contract.mjs",
+    "perf": "node tools/perf.mjs",
+    "e2e:export": "node tools/export.e2e.mjs",
+    "e2e:rank": "node tools/rank.e2e.mjs",
+    "e2e:signals": "node tools/signals.e2e.mjs",
+    "e2e:share": "node tools/share.e2e.mjs",
+    "i18n": "node tools/i18n-check.mjs",
+    "langs": "node tools/langs.mjs",
+    "check": "pnpm i18n && pnpm test && pnpm fixtures && node tools/smoke.mjs && node tools/contract.mjs && node tools/determinism.mjs && node tools/langs.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "mp4-muxer": "5.2.2",
+    "playwright-core": "^1.66.1",
+    "three": "0.188.0",
+    "topojson-client": "^3.1.0",
+    "world-atlas": "^2.0.2"
+  }
+}

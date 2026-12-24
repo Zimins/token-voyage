@@ -1,0 +1,31 @@
+{
+  "format.ly": {
+    "one": "{n} año luz",
+    "many": "{n} de años luz",
+    "other": "{n} años luz"
+  },
+  "format.lyShort": {
+    "one": "{n} a. l.",
+    "other": "{n} a. l."
+  },
+  "format.ld": {
+    "one": "{n} día luz",
+    "many": "{n} de días luz",
+    "other": "{n} días luz"
+  },
+  "format.ldShort": {
+    "one": "{n} d. l.",
+    "other": "{n} d. l."
+  },
+  "format.big.15": "{n} mil billones",
+  "format.big.18": {
+    "one": "{n} trillón",
+    "other": "{n} trillones"
+  },
+  "format.big.21": "{n} mil trillones",
+  "format.big.24": {
+    "one": "{n} cuatrillón",
+    "other": "{n} cuatrillones"
+  },
+  "format.big.27": "{n} mil cuatrillones"
+}

@@ -1,0 +1,44 @@
+/** https://developers.cloudflare.com/workers/wrangler/configuration/ */
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "token-usage-ranking",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-01",
+  "send_metrics": false,
+
+  // The only public address.
+  "routes": [{ "pattern": "2026tokenworld.lightsoft.dev", "custom_domain": true }],
+  "workers_dev": false,
+  "preview_urls": false,
+
+  // The page, llms.txt, the skill as a zip, the sample report, and the app and pictures of the shared
+  // pages. Made by scripts/site.mjs. A file is served without running the Worker; every other path
+  // goes to the Worker, which makes /s/<id> and /signals itself.
+  "assets": { "directory": "./public", "binding": "ASSETS", "run_worker_first": ["/v1/*"] },
+
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "token-usage-ranking",
+      // Production. Local development and tests use a local copy.
+      "database_id": "b0d6b68a-2092-483c-9fe2-720965a47802"
+    }
+  ],
+
+  // The daily job (UTC): deletes old rows and computes the shared figures.
+  "triggers": { "crons": ["17 3 * * *"] },
+
+  // Per client network and minute; same numbers as LIMITS in src/ratelimit.ts.
+  "ratelimits": [
+    { "name": "RL_WRITE", "namespace_id": "7301", "simple": { "limit": 10, "period": 60 } },
+    { "name": "RL_READ", "namespace_id": "7302", "simple": { "limit": 60, "period": 60 } }
+  ],
+
+  // Request logs would hold the address and headers of visitors, so they stay off (PRIVACY.md).
+  "observability": {
+    "enabled": false,
+    "logs": { "enabled": false, "invocation_logs": false },
+    "traces": { "enabled": false }
+  },
+  "logpush": false
+}

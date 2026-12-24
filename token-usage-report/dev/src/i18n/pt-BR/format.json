@@ -1,0 +1,40 @@
+{
+  "format.ly": {
+    "one": "{n} ano-luz",
+    "many": "{n} de anos-luz",
+    "other": "{n} anos-luz"
+  },
+  "format.lyShort": {
+    "one": "{n} a.l.",
+    "other": "{n} a.l."
+  },
+  "format.ld": {
+    "one": "{n} dia-luz",
+    "many": "{n} de dias-luz",
+    "other": "{n} dias-luz"
+  },
+  "format.ldShort": {
+    "one": "{n} d.l.",
+    "other": "{n} d.l."
+  },
+  "format.big.15": {
+    "one": "{n} quatrilhão",
+    "other": "{n} quatrilhões"
+  },
+  "format.big.18": {
+    "one": "{n} quintilhão",
+    "other": "{n} quintilhões"
+  },
+  "format.big.21": {
+    "one": "{n} sextilhão",
+    "other": "{n} sextilhões"
+  },
+  "format.big.24": {
+    "one": "{n} septilhão",
+    "other": "{n} septilhões"
+  },
+  "format.big.27": {
+    "one": "{n} octilhão",
+    "other": "{n} octilhões"
+  }
+}

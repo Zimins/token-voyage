@@ -1,0 +1,30 @@
+{
+  "rail.label": "Высота: радиус обзора",
+  "rail.value.about": "{distance}, около отметки: {stage}",
+  "rail.value.past": "{distance}, дальше отметки: {stage}",
+  "rail.value.short": "{distance}, ближе отметки: {stage}",
+  "rail.near.about": "Около отметки: {stage}",
+  "rail.near.past": "Дальше отметки: {stage}",
+  "rail.near.short": "Ближе отметки: {stage}",
+  "rail.stageReached": "{distance} · пройдено {date}",
+  "rail.stageReachedBy": "{distance} · пройдено к {date}",
+  "rail.stageNext": {
+    "one": "{distance} · следующая, остался {tokens} токен",
+    "few": "{distance} · следующая, осталось {tokens} токена",
+    "many": "{distance} · следующая, осталось {tokens} токенов",
+    "other": "{distance} · следующая, осталось {tokens} токена"
+  },
+  "rail.stageAhead": "{distance} · ещё не пройдено",
+  "rail.ring": {
+    "one": "{tokens} токен · {distance}",
+    "few": "{tokens} токена · {distance}",
+    "many": "{tokens} токенов · {distance}",
+    "other": "{tokens} токена · {distance}"
+  },
+  "rail.ringEstimate": {
+    "one": "примерно {tokens} токен · {distance} (оценка)",
+    "few": "примерно {tokens} токена · {distance} (оценка)",
+    "many": "примерно {tokens} токенов · {distance} (оценка)",
+    "other": "примерно {tokens} токена · {distance} (оценка)"
+  }
+}

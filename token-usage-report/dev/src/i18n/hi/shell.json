@@ -1,0 +1,23 @@
+{
+  "shell.title": "Token Voyage",
+  "shell.modes": "व्यू",
+  "shell.mode.story": "कहानी",
+  "shell.mode.explore": "एक्सप्लोर",
+  "shell.mode.passport": "पासपोर्ट",
+  "shell.mode.data": "डेटा",
+  "shell.mode.rank": "रैंक",
+  "shell.scale": "व्यू का दायरा",
+  "shell.prev": "पिछली स्लाइड",
+  "shell.next": "अगली स्लाइड",
+  "shell.play": "चलाएँ",
+  "shell.pause": "रोकें",
+  "shell.language": "भाषा",
+  "shell.share": "शेयर करें",
+  "shell.export": "वीडियो एक्सपोर्ट करें",
+  "shell.settings": "सेटिंग",
+  "shell.close": "बंद करें",
+  "shell.noWebgl": "3D व्यू के लिए WebGL 2 चाहिए, जो इस ब्राउज़र या डिवाइस में उपलब्ध नहीं है। सारे आँकड़े डेटा व्यू में मौजूद हैं।",
+  "shell.contextLost": "3D व्यू रुक गया है। पेज दोबारा लोड करें या आँकड़े देखने के लिए डेटा खोलें।",
+  "shell.scaleNow": "व्यू का दायरा: {distance}",
+  "shell.panelError": "यह व्यू दिखाया नहीं जा सका। बाकी रिपोर्ट अब भी काम कर रही है।"
+}

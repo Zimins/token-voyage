@@ -1,0 +1,11 @@
+{
+  "moon.moon": "月球",
+  "moon.moon.sub": "距地球{distance}",
+  "moon.moon.fact": "月球距地球平均{distance}，直径{diameter}。沿途每个淡淡的圆环都和地球一样大：大约能并排放下{earths}个。",
+  "moon.earth": "地球",
+  "moon.earth.sub": "直径{diameter}",
+  "moon.earth.fact": "地球的直径是{diameter}。它周围的小圆环是地球静止轨道，位于赤道上空{altitude}。",
+  "moon.webb": "韦布望远镜",
+  "moon.webb.sub": "距地球{distance}",
+  "moon.webb.fact": "詹姆斯·韦布空间望远镜绕着小圆环标出的日地 L2 点运行。L2 在地球背向太阳的正后方，距地球{distance}，正是你的线所指的方向。它绕行的环大约和月球轨道一样宽。"
+}

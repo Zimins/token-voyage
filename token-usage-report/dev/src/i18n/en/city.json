@@ -1,0 +1,11 @@
+{
+  "city.downtown": "Downtown",
+  "city.river": "River",
+  "city.mark.burj": "Burj Khalifa, lying down",
+  "city.mark.everest": "Mount Everest, lying down",
+  "city.fact.downtown": "This city is invented: the near world is an archetype, not a map of where you live. Its tallest tower is {height} tall, the length of a line of {tokens} tokens.",
+  "city.fact.river": "The river is about {width} wide here. A line of {tokens} tokens would bridge it.",
+  "city.fact.burj": "The world's tallest building is {length} tall. Laid along your line it would end here, {tokens} tokens from your keyboard.",
+  "city.fact.everest": "The summit of Mount Everest is {length} above sea level. Laid along your line, that height would end here, {tokens} tokens from your keyboard.",
+  "city.source": "Token Voyage: an archetypal city generated from a fixed seed, not a map"
+}

@@ -1,0 +1,11 @@
+{
+  "moon.moon": "月",
+  "moon.moon.sub": "地球から{distance}",
+  "moon.moon.fact": "月までの距離は平均{distance}、直径は{diameter}です。途中に並ぶ淡いリングはどれも地球と同じ大きさで、横に約{earths}個並びます。",
+  "moon.earth": "地球",
+  "moon.earth.sub": "直径{diameter}",
+  "moon.earth.fact": "地球の直径は{diameter}です。まわりの小さなリングは、赤道上空{altitude}の静止軌道です。",
+  "moon.webb": "ウェッブ望遠鏡",
+  "moon.webb.sub": "地球から{distance}",
+  "moon.webb.fact": "ジェームズ・ウェッブ宇宙望遠鏡は、小さなリングで示した太陽・地球系のL2点のまわりを回っています。L2は地球から{distance}、太陽とは正反対の方向にあり、あなたの線が伸びる向きと同じです。望遠鏡が回る軌道の幅は、月の軌道とほぼ同じです。"
+}

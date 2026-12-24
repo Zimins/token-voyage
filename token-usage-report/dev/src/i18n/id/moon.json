@@ -1,0 +1,11 @@
+{
+  "moon.moon": "Bulan",
+  "moon.moon.sub": "{distance} dari Bumi",
+  "moon.moon.fact": "Bulan rata-rata berjarak {distance} dan diameternya {diameter}. Cincin-cincin samar di sepanjang jalan masing-masing seukuran Bumi: sekitar {earths} muat berjajar.",
+  "moon.earth": "Bumi",
+  "moon.earth.sub": "diameter {diameter}",
+  "moon.earth.fact": "Diameter Bumi {diameter}. Cincin kecil di sekelilingnya adalah orbit geostasioner, {altitude} di atas khatulistiwa.",
+  "moon.webb": "Teleskop Webb",
+  "moon.webb.sub": "{distance} dari Bumi",
+  "moon.webb.fact": "Teleskop Luar Angkasa James Webb mengitari titik L2 Matahari–Bumi, yang ditandai dengan cincin kecil. L2 berjarak {distance} dari Bumi, tepat menjauhi Matahari, searah dengan garis Anda. Lebar lintasannya kira-kira sama dengan orbit Bulan."
+}

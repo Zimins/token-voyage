@@ -1,0 +1,11 @@
+{
+  "reach.you": "你的線到這裡",
+  "reach.ringSub": "{tokens} Token · {distance}",
+  "reach.ringSubEstimate": "約 {tokens} Token · {distance}（估算）",
+  "reach.fact.stage": "{tokens}個 Token 連成的線能到這裡：{distance}。",
+  "reach.fact.stageReached": "{tokens}個 Token 連成的線能到這裡：{distance}。你的線在{date}經過了這裡。",
+  "reach.fact.stageReachedBy": "{tokens}個 Token 連成的線能到這裡：{distance}。你的線不晚於{date}經過了這裡。",
+  "reach.fact.ring": "{tokens}個 Token 連成的線會在這裡結束：{distance}。",
+  "reach.fact.ringEstimate": "約 {tokens}個 Token 連成的線會在這裡結束：{distance}。Token 數為估算值。",
+  "reach.ringKicker": "{kind} · {basis}"
+}

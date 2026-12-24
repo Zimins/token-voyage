@@ -1,0 +1,228 @@
+{
+  "share.title": "Share",
+  "share.about": "The image shows your token total, how far your line reaches, your top models and agents, your records and your stamps, and no name, place, time zone or project name except inside a model name you made up yourself.",
+  "share.aboutRank": "Because you joined the ranking, it also shows your percentile with its likely range.",
+  "share.size.label": "Image size",
+  "share.size.post": "Post",
+  "share.size.story": "Story",
+  "share.size.pixels": "{w} × {h} px",
+  "share.preview.alt": "Summary card ({ratio}). {summary}",
+  "share.download": "Download PNG",
+  "share.copy": "Copy image",
+  "share.send": "Share…",
+  "share.done.download": "Saved as {file}",
+  "share.done.copy": "The image is on the clipboard.",
+  "share.fail.copy": "This browser did not allow the copy. Download the PNG instead.",
+  "share.fail.send": "Sharing did not go through. Download the PNG instead.",
+  "share.fail.render": "The image could not be made in this browser.",
+  "share.note.downloadOnly": "This browser cannot copy an image or pass it to another app from here, so the image is offered as a download.",
+  "share.note.noCopy": "This browser cannot copy an image from here, so that button is left out.",
+  "share.note.noSend": "This browser cannot pass an image to another app from here, so that button is left out.",
+  "share.card.kicker": "Tokens used with AI agents",
+  "share.card.allTime": "All time",
+  "share.card.range": "{from} – {to}",
+  "share.card.tokens": {
+    "one": "token",
+    "other": "tokens"
+  },
+  "share.card.tokensCompact": {
+    "one": "token ({compact})",
+    "other": "tokens ({compact})"
+  },
+  "share.card.atLeast": "At least",
+  "share.card.reachLabel": "Printed as one line of text, at 1 cm a token",
+  "share.card.empty": "No tokens are recorded for this period.",
+  "share.card.start": "The line has only just left the keyboard.",
+  "share.card.next": {
+    "one": "Next stop: {stage} ({tokens} more token)",
+    "other": "Next stop: {stage} ({tokens} more tokens)"
+  },
+  "share.card.end": "Every stop on the map is behind you.",
+  "share.card.you": "You are here",
+  "share.card.logScale": "Log scale",
+  "share.card.models": "Top models",
+  "share.card.tools": "Top agents",
+  "share.card.unknownModel": "Unnamed model",
+  "share.card.outOf": "of {n}",
+  "share.card.under": "under {value}",
+  "share.card.bestDay": "Busiest day",
+  "share.card.streak": "Longest streak",
+  "share.card.activeDays": "Active days",
+  "share.card.activeOf": "in a span of {days}",
+  "share.card.from": "from {date}",
+  "share.card.stamps": "Stamps",
+  "share.card.stampsCount": "{n} of {total}",
+  "share.card.stampBy": "by {date}",
+  "share.card.nextTag": "Next",
+  "share.card.rank.top": "Top {percent}",
+  "share.card.rank.label": "30-day usage, among people who share their AI agent usage",
+  "share.card.rank.range": "Likely range: {lo} – {hi}",
+  "share.card.rank.basis.prior": "An estimate from public figures",
+  "share.card.rank.basis.blend": "An estimate from public figures and shared data",
+  "share.card.rank.basis.empirical": "From the data people have shared",
+  "share.card.tagline": "1 token ≈ 1 cm of printed text",
+  "share.axis.desk": "Desk",
+  "share.axis.city": "City",
+  "share.axis.earth": "Earth",
+  "share.axis.moon": "Moon",
+  "share.axis.sun": "Sun",
+  "share.axis.star": "Nearest star",
+  "share.axis.galaxy": "Galaxy",
+  "share.axis.universe": "Universe",
+  "share.far.desk": {
+    "one": "Far enough to cross your desk",
+    "other": "Far enough to cross your desk {n} times"
+  },
+  "share.far.room": {
+    "one": "Far enough to cross the room",
+    "other": "Far enough to cross the room {n} times"
+  },
+  "share.far.home": {
+    "one": "Far enough to cross your home",
+    "other": "Far enough to cross your home {n} times"
+  },
+  "share.far.street": {
+    "one": "Far enough to run the length of your street",
+    "other": "Far enough to run the length of your street {n} times"
+  },
+  "share.far.neighbourhood": {
+    "one": "Far enough to cross the neighbourhood",
+    "other": "Far enough to cross the neighbourhood {n} times"
+  },
+  "share.far.town": {
+    "one": "Far enough to cross a small town",
+    "other": "Far enough to cross a small town {n} times"
+  },
+  "share.far.city": {
+    "one": "Far enough to cross a large city",
+    "other": "Far enough to cross a large city {n} times"
+  },
+  "share.far.metro": {
+    "one": "Far enough to cross a metropolitan area",
+    "other": "Far enough to cross a metropolitan area {n} times"
+  },
+  "share.far.country": {
+    "one": "Far enough to run the length of a country",
+    "other": "Far enough to run the length of a country {n} times"
+  },
+  "share.far.continent": {
+    "one": "Far enough to cross a continent",
+    "other": "Far enough to cross a continent {n} times"
+  },
+  "share.far.earth-diameter": {
+    "one": "As long as the Earth is wide",
+    "other": "{n} times as long as the Earth is wide"
+  },
+  "share.far.earth-circumference": {
+    "one": "Far enough to circle the Earth once",
+    "other": "Far enough to circle the Earth {n} times"
+  },
+  "share.far.moon": {
+    "one": "Far enough to reach the Moon",
+    "other": "Far enough to reach the Moon {n} times"
+  },
+  "share.far.venus": {
+    "one": "Far enough to reach the orbit of Venus",
+    "other": "Far enough to reach the orbit of Venus {n} times"
+  },
+  "share.far.mars": {
+    "one": "Far enough to reach the orbit of Mars",
+    "other": "Far enough to reach the orbit of Mars {n} times"
+  },
+  "share.far.sun": {
+    "one": "Far enough to reach the Sun",
+    "other": "Far enough to reach the Sun {n} times"
+  },
+  "share.far.jupiter": {
+    "one": "Far enough to reach the orbit of Jupiter",
+    "other": "Far enough to reach the orbit of Jupiter {n} times"
+  },
+  "share.far.saturn": {
+    "one": "Far enough to reach the orbit of Saturn",
+    "other": "Far enough to reach the orbit of Saturn {n} times"
+  },
+  "share.far.uranus": {
+    "one": "Far enough to reach the orbit of Uranus",
+    "other": "Far enough to reach the orbit of Uranus {n} times"
+  },
+  "share.far.neptune": {
+    "one": "Far enough to reach the orbit of Neptune",
+    "other": "Far enough to reach the orbit of Neptune {n} times"
+  },
+  "share.far.light-day": {
+    "one": "So far that light needs a whole day to cover it",
+    "other": "So far that light needs {n} days to cover it"
+  },
+  "share.far.oort": {
+    "one": "Far enough to reach the Oort cloud",
+    "other": "Far enough to reach the Oort cloud {n} times"
+  },
+  "share.far.light-year": {
+    "one": "So far that light needs a whole year to cover it",
+    "other": "So far that light needs {n} years to cover it"
+  },
+  "share.far.karman": {
+    "one": "Far enough to reach the edge of space",
+    "other": "Far enough to reach the edge of space {n} times"
+  },
+  "share.far.iss": {
+    "one": "Far enough to reach the space station",
+    "other": "Far enough to reach the space station {n} times"
+  },
+  "share.far.l2": {
+    "one": "Far enough to reach the Webb telescope",
+    "other": "Far enough to reach the Webb telescope {n} times"
+  },
+  "share.far.light-minute": {
+    "one": "So far that light needs a whole minute to cover it",
+    "other": "So far that light needs {n} minutes to cover it"
+  },
+  "share.far.solar-system": {
+    "one": "Far enough to cross the orbits of all the planets",
+    "other": "Far enough to cross the orbits of all the planets {n} times"
+  },
+  "share.far.proxima": {
+    "one": "Far enough to reach the nearest star",
+    "other": "Far enough to reach the nearest star {n} times"
+  },
+  "share.link.about": "A link puts your 2026 token voyage on a web page. Anyone who has the link can watch it without installing anything.",
+  "share.link.sends": "What goes online",
+  "share.link.total": "Your 2026 token total: {tokens}",
+  "share.link.models": {
+    "one": "Model names with the tokens of each: {n} model",
+    "other": "Model names with the tokens of each: {n} models"
+  },
+  "share.link.not": "Dates, agent names, costs and conversations stay on this computer.",
+  "share.link.name": "Name (optional)",
+  "share.link.nameHint": "Leave it empty to share without a name.",
+  "share.link.nameBad": "Use letters, digits, spaces and - _ ' & · only, up to 20 characters.",
+  "share.link.listed": "Also show me in “Signals from others”",
+  "share.link.listedHint": "Without your name or link: only a rounded token count and up to three of your top models.",
+  "share.link.make": "Create and copy link",
+  "share.link.making": "Creating the link…",
+  "share.link.unsure": "There was no answer from the server, so the link may or may not be online. You can create it again or delete it.",
+  "share.link.address": "Share link",
+  "share.link.copy": "Copy link",
+  "share.link.send": "Send to another app",
+  "share.link.email": "Send by email",
+  "share.email.make": "Make your own: {url}",
+  "share.email.source": "Source code (GitHub): {url}",
+  "share.link.open": "Open it",
+  "share.link.stale": "The link currently shows {before} tokens. This report has {now} tokens.",
+  "share.link.update": "Update the numbers and copy",
+  "share.link.save": "Save changes",
+  "share.link.saved": "Changes saved. The link stays the same.",
+  "share.link.remove": "Delete link",
+  "share.link.removeAsk": "Delete the link? People who have it will no longer be able to open it.",
+  "share.link.keep": "Keep it",
+  "share.link.removing": "Deleting the link…",
+  "share.link.removed": "Link deleted. It no longer opens.",
+  "share.link.copied": "Link copied. Paste it wherever you like.",
+  "share.link.copyFail": "The link could not be copied automatically. Copy the address above.",
+  "share.link.error.offline": "Could not reach the server. Check your internet connection and try again.",
+  "share.link.error.rate": "Too many requests. Try again in a minute.",
+  "share.link.error.rejected": "The server did not accept this. Try another name.",
+  "share.link.error.server": "Something went wrong on the server. Try again in a moment.",
+  "share.link.error.storage": "This browser could not save the record, so no link was created: you would not be able to delete it later. Try Chrome or Edge.",
+  "share.image.title": "Save as an image"
+}

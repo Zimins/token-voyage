@@ -1,0 +1,24 @@
+{
+  "rail.label": "ऊँचाई: व्यू का दायरा",
+  "rail.value.about": "{distance}, लगभग यहाँ: {stage}",
+  "rail.value.past": "{distance}, पीछे छूटा: {stage}",
+  "rail.value.short": "{distance}, अभी आगे है: {stage}",
+  "rail.near.about": "लगभग यहाँ: {stage}",
+  "rail.near.past": "पीछे छूटा: {stage}",
+  "rail.near.short": "अभी आगे है: {stage}",
+  "rail.stageReached": "{distance} · {date} को पहुँचे",
+  "rail.stageReachedBy": "{distance} · {date} तक पहुँच चुके थे",
+  "rail.stageNext": {
+    "one": "{distance} · अगला पड़ाव, {tokens} टोकन बाकी",
+    "other": "{distance} · अगला पड़ाव, {tokens} टोकन बाकी"
+  },
+  "rail.stageAhead": "{distance} · अभी नहीं पहुँचे",
+  "rail.ring": {
+    "one": "{tokens} टोकन · {distance}",
+    "other": "{tokens} टोकन · {distance}"
+  },
+  "rail.ringEstimate": {
+    "one": "लगभग {tokens} टोकन · {distance} (अनुमान)",
+    "other": "लगभग {tokens} टोकन · {distance} (अनुमान)"
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "story.period.all": "Todo o período",
+  "story.period.range": "{from} – {to}",
+  "story.intro.kicker": "Token Voyage · {period}",
+  "story.intro.title": "Todos os seus tokens, impressos em uma única linha.",
+  "story.intro.note": "Um token impresso ocupa cerca de 1 cm. A linha começa no seu teclado.",
+  "story.empty.title": "Ainda não há tokens.",
+  "story.empty.note": "Não há uso registrado neste período.",
+  "story.total.context": "{period}: você usou",
+  "story.total.contextAtLeast": "{period}: você usou pelo menos",
+  "story.total.note": {
+    "one": "token ({compact})",
+    "other": "tokens ({compact})"
+  },
+  "story.total.unit": {
+    "one": "token",
+    "other": "tokens"
+  },
+  "story.total.days": {
+    "one": "{n} dia ativo",
+    "other": "{n} dias ativos"
+  },
+  "story.zoom.context": "Impressa de ponta a ponta, sua linha mede",
+  "story.zoom.note": {
+    "one": "{tokens} token em uma única linha",
+    "many": "{tokens} de tokens em uma única linha",
+    "other": "{tokens} tokens em uma única linha"
+  },
+  "story.here.context": "A última parada por onde sua linha passou",
+  "story.here.date": "Alcançada em {date}.",
+  "story.here.dateBy": "Alcançada até {date}.",
+  "story.here.end": "Você passou por todas as paradas do mapa.",
+  "story.here.first.context": "Sua linha segue para a primeira parada",
+  "story.here.first.note": {
+    "one": "Falta {tokens} token para chegar lá.",
+    "many": "Faltam {tokens} de tokens para chegar lá.",
+    "other": "Faltam {tokens} tokens para chegar lá."
+  },
+  "story.here.next": "Próxima parada",
+  "story.here.toGo": {
+    "one": "{percent} do caminho · falta {tokens} token",
+    "many": "{percent} do caminho · faltam {tokens} de tokens",
+    "other": "{percent} do caminho · faltam {tokens} tokens"
+  },
+  "story.here.count": "Parada {n} de {total}",
+  "story.books.context": "Se todos os tokens fossem prosa em inglês, seriam aproximadamente",
+  "story.books.novels": {
+    "one": "{n} romance",
+    "many": "{n} de romances",
+    "other": "{n} romances"
+  },
+  "story.books.pages": {
+    "one": "{n} página",
+    "many": "{n} de páginas",
+    "other": "{n} páginas"
+  },
+  "story.books.words": {
+    "one": "{n} palavra",
+    "many": "{n} de palavras",
+    "other": "{n} palavras"
+  },
+  "story.books.note": "Cerca de {time} de leitura sem parar.",
+  "story.books.list": "Os mesmos tokens como texto",
+  "story.books.row.novels": "Romances",
+  "story.books.row.pages": "Páginas",
+  "story.books.row.words": "Palavras",
+  "story.books.row.characters": "Caracteres",
+  "story.model.context": "Seu modelo mais usado",
+  "story.model.share": "{share} de todos os seus tokens",
+  "story.model.only": "Todos os tokens passaram por este único modelo.",
+  "story.model.list": "Modelos mais usados",
+  "story.agents.context": {
+    "one": "{n} agente, o mais usado",
+    "other": "Entre {n} agentes, o mais usado"
+  },
+  "story.agents.list": "Agentes",
+  "story.records.context": "Seu dia de maior uso: {date}",
+  "story.records.onlyDay": "Tudo aconteceu em um só dia: {date}",
+  "story.records.hero": {
+    "one": "{tokens} token",
+    "many": "{tokens} de tokens",
+    "other": "{tokens} tokens"
+  },
+  "story.records.streak": {
+    "one": "Maior sequência: {n} dia, {from} – {to}",
+    "other": "Maior sequência: {n} dias seguidos, {from} – {to}"
+  },
+  "story.records.best": "Recorde pessoal",
+  "story.records.bestOf": "Recorde de {period}",
+  "story.records.list": "Recordes",
+  "story.records.row.month": "Mês de maior uso",
+  "story.records.row.active": "Dias ativos",
+  "story.records.days": {
+    "one": "{n} dia",
+    "other": "{n} dias"
+  },
+  "story.rank.context": "Seu uso de 30 dias, entre os participantes",
+  "story.rank.band": "Em algum ponto entre o top {lo} e o top {hi}.",
+  "story.rank.list": "O que os participantes usam",
+  "story.beyond.context": "Afaste-se mais. Outras linhas terminam aqui.",
+  "story.beyond.contextPassed": "Afaste-se mais. Todas as outras linhas terminam dentro da sua.",
+  "story.beyond.contextPlain": "Continue se afastando.",
+  "story.beyond.horizon": "O horizonte que nenhuma linha alcançou",
+  "story.beyond.list": "Ao lado da sua linha",
+  "story.beyond.you": "Sua linha",
+  "story.beyond.tokens": {
+    "one": "{tokens} token",
+    "many": "{tokens} de tokens",
+    "other": "{tokens} tokens"
+  },
+  "story.beyond.tokensAbout": {
+    "one": "cerca de {tokens} token",
+    "many": "cerca de {tokens} de tokens",
+    "other": "cerca de {tokens} tokens"
+  },
+  "story.beyond.passed": "Ultrapassada",
+  "story.beyond.times": "{n}×",
+  "story.beyond.timesAbout": "cerca de {n}×",
+  "story.summary.title": "Sua viagem · {period}",
+  "story.summary.hero": {
+    "one": "{tokens} token · {distance}",
+    "many": "{tokens} de tokens · {distance}",
+    "other": "{tokens} tokens · {distance}"
+  },
+  "story.summary.heroAtLeast": {
+    "one": "Pelo menos {tokens} token · {distance}",
+    "many": "Pelo menos {tokens} de tokens · {distance}",
+    "other": "Pelo menos {tokens} tokens · {distance}"
+  },
+  "story.summary.next": {
+    "one": "Próxima parada: {stage} (falta {tokens} token)",
+    "many": "Próxima parada: {stage} (faltam {tokens} de tokens)",
+    "other": "Próxima parada: {stage} (faltam {tokens} tokens)"
+  },
+  "story.summary.end": "Você passou por todas as paradas do mapa.",
+  "story.summary.list": "Esta viagem",
+  "story.summary.row.stops": "Paradas percorridas",
+  "story.summary.row.model": "Modelo mais usado",
+  "story.summary.row.busiest": "Dia de maior uso",
+  "story.summary.row.active": "Dias ativos",
+  "story.summary.stops": "{n} de {total}",
+  "story.spoken.list": "{title}: {items}.",
+  "story.spoken.row": "{name} {value}",
+  "story.spoken.ring": "{name}: {amount}, {value}",
+  "story.actions.label": "Ao fim da história",
+  "story.actions.share": "Salvar cartão",
+  "story.actions.explore": "Explorar",
+  "story.actions.replay": "Ver de novo",
+  "story.actions.link": "Compartilhar link"
+}

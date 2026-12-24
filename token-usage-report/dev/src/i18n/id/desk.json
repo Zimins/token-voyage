@@ -1,0 +1,11 @@
+{
+  "desk.computer": "Komputer Anda",
+  "desk.computerFact": "Garisnya dimulai di sini: setiap token yang Anda pakai dicetak menjadi teks sepanjang {length}.",
+  "desk.keys": "Keyboard",
+  "desk.keysFact": "Satu token kira-kira {characters} karakter. Dicetak dengan huruf {points} poin, panjangnya {length}.",
+  "desk.edge": "Tepi meja",
+  "desk.edgeFact": "Garis keluar dari meja pada jarak {distance} dari layar: itulah {tokens} token pertama.",
+  "desk.sourceLine": "skala yang dipakai laporan ini",
+  "desk.sourceToken": "patokan kasar untuk teks bahasa Inggris dengan huruf seukuran mesin tik",
+  "desk.sourceTypical": "meja pada umumnya, bukan ukuran meja Anda"
+}

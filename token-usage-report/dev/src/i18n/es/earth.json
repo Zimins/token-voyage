@@ -1,0 +1,20 @@
+{
+  "earth.home": "Estás aquí",
+  "earth.home.sub": "según la zona horaria",
+  "earth.home.subGuessed": "según el idioma",
+  "earth.home.fact": "Este punto es la ciudad principal de la zona horaria de tu ordenador, no tu dirección. El informe solo lee la zona horaria, que nunca sale de esta página.",
+  "earth.home.factGuessed": "La zona horaria de tu ordenador no indica ningún lugar, así que este punto es solo una ciudad predeterminada para el idioma de este informe. No es tu dirección, y nada sobre tu ubicación sale de esta página.",
+  "earth.earth": "Tierra",
+  "earth.earth.sub": "{diameter} de diámetro",
+  "earth.earth.fact": "La Tierra mide {diameter} de diámetro. Tu línea empieza en lo alto de ella y sigue recta, así que el suelo redondo se va alejando por debajo.",
+  "earth.karman": "Línea de Kármán",
+  "earth.karman.fact": "Por convención, el espacio empieza a {altitude} sobre el nivel del mar. Una línea recta se separa de un planeta redondo: a {distance} de tu escritorio, tu línea ya está a esta altura.",
+  "earth.iss": "Estación Espacial",
+  "earth.iss.fact": "La Estación Espacial Internacional vuela a una altura aproximada de {altitude} y da una vuelta a la Tierra cada {period}. Aquí se mueve {speed} veces más rápido que la real.",
+  "earth.iss.factStill": "La Estación Espacial Internacional vuela a una altura aproximada de {altitude} y da una vuelta a la Tierra cada {period}.",
+  "earth.geostationary": "Satélites geoestacionarios",
+  "earth.geostationary.fact": "A {altitude} sobre el ecuador, un satélite da una vuelta al día, así que permanece sobre el mismo punto. En este anillo están los satélites meteorológicos y de radiodifusión.",
+  "earth.altitudeSub": "a {altitude} de altura",
+  "earth.altitude": "{distance} sobre el suelo",
+  "earth.altitude.fact": "Tu línea es recta y la Tierra es redonda. Al final de la línea, a {reach} de tu escritorio, el suelo queda {distance} más abajo."
+}

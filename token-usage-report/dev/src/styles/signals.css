@@ -1,0 +1,27 @@
+/* /signals: 찾은 수 · 다니는 법 (src/web/signals.js). 넓은 화면은 왼쪽 위, 좁은 화면은 조작부 바로 위.
+   목록과 설명 카드는 탐색 모드의 것을 그대로 쓴다 (explore.css 의 --signal). */
+.tv-ui .signals { position: absolute; top: calc(var(--bar-h) + 14px); inset-inline-start: 14px; width: max-content; max-width: min(340px, calc(100% - var(--rail-w) - 40px)); z-index: var(--z-rail); pointer-events: none; outline: none;
+  text-shadow: 0 1px 3px #000, 0 0 14px rgba(5, 6, 10, 0.95); animation: signals-in 0.8s ease-out backwards; }
+/* 책상의 전등처럼 밝은 것 위에서도 읽히게 뒤를 어둡게 깐다 */
+.signals::before { content: ""; position: absolute; inset: -40px -70px -44px -40px; z-index: -1; background: radial-gradient(closest-side, rgba(5, 6, 10, 0.86), rgba(5, 6, 10, 0.74) 55%, rgba(5, 6, 10, 0)); }
+.signals__status { margin: 0; font-size: 22px; font-weight: 700; line-height: 1.35; letter-spacing: -0.01em; color: #e6fff4; }
+.signals[data-status="loading"] .signals__status, .signals[data-status="empty"] .signals__status, .signals[data-status="error"] .signals__status { font-size: 15.5px; font-weight: 600; line-height: 1.55; letter-spacing: 0; color: #dbe2ea; }
+/* 기다리는 동안: 물결 하나가 번진다 */
+.signals[data-status="loading"] .signals__status::before { content: ""; display: inline-block; width: 6px; height: 6px; margin-inline: 4px 12px; vertical-align: 0.14em; border-radius: 50%; background: var(--signal); animation: signals-ping 1.6s ease-out infinite; }
+.signals__guide { margin: 6px 0 0; font-size: 13.5px; line-height: 1.55; color: #b4bfcd; transition: opacity 0.6s; }
+.signals__guide.is-leaving { opacity: 0; }
+.signals__retry { margin-top: 12px; font-size: 13px; font-weight: 600; pointer-events: auto; text-shadow: none; }
+@keyframes signals-in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+@keyframes signals-ping { from { box-shadow: 0 0 0 0 rgba(141, 255, 203, 0.55); } to { box-shadow: 0 0 0 10px rgba(141, 255, 203, 0); } }
+
+/* 배율 숫자가 막대 아래로 내려오는 폭 (shell.css) */
+@media (min-width: 721px) and (max-width: 1100px) { .tv-ui .signals { top: calc(var(--bar-h) + 34px); } }
+@media (min-width: 721px) and (max-height: 520px) { .signals__guide { display: none; } }
+@media (max-width: 720px) {
+  .tv-ui .signals { top: auto; bottom: calc(var(--tabbar-h) + 64px); inset-inline: 16px calc(var(--rail-w) + 8px); width: auto; max-width: none; }
+  .signals__status { font-size: 19px; }
+  .signals__guide { margin-top: 4px; font-size: 13px; }
+  /* 설명 카드 · 목록 · 도움말 · 서랍이 같은 자리에 뜬다 */
+  .signals.is-aside, html[data-sheet] .signals, html[data-panel] .signals { visibility: hidden; }
+}
+@media (max-width: 720px) and (max-height: 520px) { .signals__guide { display: none; } }

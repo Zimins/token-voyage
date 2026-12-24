@@ -1,0 +1,118 @@
+{
+  "passport.title": "Paspor",
+  "passport.about": "Satu stempel untuk setiap jarak yang dilewati garis Anda.",
+  "passport.empty": "Belum ada token yang tercatat. Garis Anda dimulai dengan token pertama.",
+  "passport.tokens": {
+    "other": "{n} token"
+  },
+  "passport.toGo": {
+    "other": "{n} token lagi"
+  },
+  "passport.stampAt": "Stempel di {distance}",
+  "passport.reachedOn": "Tercapai pada {date}",
+  "passport.reachedBy": "Tercapai paling lambat {date}",
+  "passport.earnedOn": "Diraih pada {date}",
+  "passport.earnedBy": "Diraih paling lambat {date}",
+  "passport.gold": "Emas",
+  "passport.share": "Bagikan kartu ringkasan",
+  "passport.cover.eyebrow": "Garis Anda sejauh ini",
+  "passport.cover.eyebrow.period": "Garis Anda pada {year}",
+  "passport.cover.atLeast": {
+    "other": "Setidaknya {n} token"
+  },
+  "passport.cover.furthest": "Stempel terjauh: {stage}",
+  "passport.cover.next": "Perhentian berikutnya: {stage}",
+  "passport.cover.have": "{have} dari {need} token",
+  "passport.cover.complete": "Semua stempel sudah terkumpul.",
+  "passport.cover.stamps": "{n} dari {total} stempel",
+  "passport.cover.badges": "{n} dari {total} lencana",
+  "passport.stamps.title": "Stempel",
+  "passport.stamps.count": "{n} dari {total} terkumpul",
+  "passport.stamp.next": "Stempel berikutnya",
+  "passport.locked.title": "Masih di depan",
+  "passport.locked.count": {
+    "other": "{n} stempel lagi menunggu lebih jauh di luar sana."
+  },
+  "passport.locked.item": "Stempel terkunci di {distance}",
+  "passport.history.note": "Riwayat Claude Code dari sebelum {date} mungkin sudah terhapus dari komputer ini, jadi stempel dan lencana mungkin diraih lebih awal dari tanggal yang ditampilkan.",
+  "passport.period.note": "Hanya menampilkan {year}. Stempel dan lencana hanya menghitung token tahun itu, dimulai dari nol.",
+  "passport.badges.title": "Lencana",
+  "passport.badges.count": "{n} dari {total} diraih",
+  "passport.tier.of": "Tingkat {tier} dari {total}",
+  "passport.tier.none": "Belum diraih",
+  "passport.tier.max": "Tingkat tertinggi tercapai",
+  "passport.tier.next": "Tingkat berikutnya: {target}",
+  "passport.tier.nextToGo": "Tingkat berikutnya: {target} ({missing} lagi)",
+  "passport.tier.nextOn": "Tingkat berikutnya: {target} pada {date}",
+  "passport.tier.first": "Untuk meraihnya: {target}",
+  "passport.tier.firstToGo": "Untuk meraihnya: {target} ({missing} lagi)",
+  "passport.tier.firstOn": "Untuk meraihnya: {target} pada {date}",
+  "passport.badge.rank.name": "Peringkat pemakaian",
+  "passport.badge.rank.value": "{percent} teratas",
+  "passport.badge.rank.detail": "Kemungkinan besar antara {lo} teratas dan {hi} teratas",
+  "passport.badge.rank.target": "{percent} teratas",
+  "passport.badge.rank.basis.prior": "Perkiraan dari angka publik, bukan dari data terukur",
+  "passport.badge.rank.basis.blend": "Perkiraan dari angka publik dan data yang dibagikan sejauh ini",
+  "passport.badge.rank.basis.empirical": "Dari data yang dibagikan orang-orang",
+  "passport.badge.first.name": "Token pertama",
+  "passport.badge.first.value": "Pertama tercatat pada {date}",
+  "passport.badge.first.target": {
+    "other": "{n} token tercatat"
+  },
+  "passport.badge.anniversary.name": "Hari jadi",
+  "passport.badge.anniversary.value": "{days} sejak token pertama Anda tercatat",
+  "passport.badge.streak.name": "Rentetan terpanjang",
+  "passport.badge.streak.value": "{days} berturut-turut",
+  "passport.badge.streak.target": "{days} berturut-turut",
+  "passport.badge.activeDays.name": "Hari aktif",
+  "passport.badge.activeDays.value": "{days} dengan token",
+  "passport.badge.months.name": "Bulan aktif",
+  "passport.badge.months.value": "{months} dengan token",
+  "passport.badge.weekend.name": "Sif akhir pekan",
+  "passport.badge.weekend.value": {
+    "other": "{n} akhir pekan dengan token"
+  },
+  "passport.badge.weekend.target": {
+    "other": "{n} akhir pekan"
+  },
+  "passport.badge.bigDay.name": "Hari tersibuk",
+  "passport.badge.bigDay.value": {
+    "other": "{n} token dalam satu hari"
+  },
+  "passport.badge.bigDay.detail": "Garis sepanjang {distance} pada {date}",
+  "passport.badge.bigDay.target": "{distance} dalam satu hari",
+  "passport.badge.author.name": "Novelis",
+  "passport.badge.author.value": {
+    "other": "Output setara sekitar {n} novel"
+  },
+  "passport.badge.author.words": {
+    "other": "Output setara sekitar {n} kata"
+  },
+  "passport.badge.author.detail": "Perkiraan: {perToken} kata per token, {perNovel} kata per novel",
+  "passport.badge.author.target": {
+    "other": "{n} novel"
+  },
+  "passport.badge.cache.name": "Hemat berkat cache",
+  "passport.badge.cache.value": "{percent} token dibaca dari cache",
+  "passport.badge.cache.target": "{percent} dari cache",
+  "passport.badge.models.name": "Penjelajah model",
+  "passport.badge.models.value": {
+    "other": "{n} model dipakai"
+  },
+  "passport.badge.models.target": {
+    "other": "{n} model"
+  },
+  "passport.badge.agents.name": "Tim agen",
+  "passport.badge.agents.value": {
+    "other": "{n} agen dipakai"
+  },
+  "passport.badge.agents.detail": "Ada {n} entri agen dalam data. Alat yang sama lewat jalur berbeda dihitung satu kali.",
+  "passport.badge.agents.target": {
+    "other": "{n} agen"
+  },
+  "passport.card.title": "Kartu ringkasan",
+  "passport.card.about": "Satu gambar perjalanan Anda, siap disimpan atau dibagikan.",
+  "passport.card.alt": "Pratinjau kartu ringkasan. Jarak: {distance}. Token: {tokens}. Stempel terjauh: {stage}.",
+  "passport.card.pending": "Kartu ringkasan belum siap.",
+  "passport.card.noStamp": "belum ada"
+}

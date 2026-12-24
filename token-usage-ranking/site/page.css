@@ -1,0 +1,16 @@
+/* The text of a shared page (src/page.ts): seen until the app runs, and all there is without JavaScript or WebGL. */
+html, body { margin: 0; background: #05060a; }
+#plain { position: fixed; inset: 0; z-index: 1; overflow: auto; display: grid; place-items: center; box-sizing: border-box; padding: 32px 24px; background: #05060a; color: #eef3f8; font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans", sans-serif; }
+#plain:lang(ko) { word-break: keep-all; }
+#plain div { width: min(100%, 34rem); overflow-wrap: anywhere; }
+#plain h1, #plain h2, #plain p, #plain ul { margin: 0; padding: 0; }
+#plain h1 { font-size: 1.25rem; font-weight: 650; line-height: 1.4; }
+#plain h2 { margin-top: 32px; font-size: 0.9rem; font-weight: 500; color: #8b95a7; }
+#plain li { display: flex; justify-content: space-between; gap: 16px; padding: 6px 0; border-bottom: 1px solid #232937; }
+#plain .total { margin-top: 16px; font-size: clamp(1.6rem, 7vw, 2.75rem); font-weight: 700; line-height: 1.2; }
+#plain .far { margin-top: 8px; color: #bff3ff; }
+#plain .text { margin-top: 12px; color: #b3bccb; }
+#plain .links { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; margin-top: 32px; }
+#plain a { color: #bff3ff; text-underline-offset: 3px; }
+#plain .make { padding: 10px 20px; border-radius: 999px; background: #bff3ff; color: #05060a; font-weight: 650; text-decoration: none; }
+#plain a:focus-visible { outline: 2px solid #7fdcff; outline-offset: 3px; }

@@ -1,0 +1,23 @@
+{
+  "shell.title": "Token Voyage",
+  "shell.modes": "查看方式",
+  "shell.mode.story": "故事",
+  "shell.mode.explore": "探索",
+  "shell.mode.passport": "护照",
+  "shell.mode.data": "数据",
+  "shell.mode.rank": "排名",
+  "shell.scale": "视野半径",
+  "shell.prev": "上一页",
+  "shell.next": "下一页",
+  "shell.play": "播放",
+  "shell.pause": "暂停",
+  "shell.language": "语言",
+  "shell.share": "分享",
+  "shell.export": "导出视频",
+  "shell.settings": "设置",
+  "shell.close": "关闭",
+  "shell.noWebgl": "3D 视图需要 WebGL 2，而此浏览器或设备不支持。所有数字都可以在“数据”页面查看。",
+  "shell.contextLost": "3D 视图已停止。请重新加载页面，或打开“数据”查看数字。",
+  "shell.scaleNow": "视野半径：{distance}",
+  "shell.panelError": "无法显示此页面。报告的其他部分仍可正常使用。"
+}

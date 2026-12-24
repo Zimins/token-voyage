@@ -1,0 +1,12 @@
+{
+  "street.street": "집 앞 길",
+  "street.streetFact": "길을 따라 늘어선 마당은 하나의 폭이 {distance}입니다. 줄이 마당 하나를 지나려면 토큰 {tokens}개가 필요합니다.",
+  "street.park": "공원",
+  "street.parkFact": "공원은 문에서 문까지 {distance}입니다. 줄이 공원을 가로지르려면 토큰 {tokens}개가 필요합니다.",
+  "street.road": "큰길로",
+  "street.roadFact": "줄은 {distance} 지점에서 다음 길에 닿아 그 한가운데를 따라 달립니다. 여기까지 토큰 {tokens}개입니다.",
+  "street.walk": "걸어서 {duration}",
+  "street.walkFact": "느긋하게 걸으면 책상에서 여기까지 {duration} 걸립니다. {distance}, 줄로는 토큰 {tokens}개입니다.",
+  "street.sourceTypical": "실제 지도가 아닌 본보기 동네",
+  "street.sourceWalk": "느긋한 걸음 속도"
+}

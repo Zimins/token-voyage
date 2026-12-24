@@ -1,0 +1,11 @@
+{
+  "desk.computer": "حاسوبك",
+  "desk.computerFact": "يبدأ السطر هنا: كل رمز تستخدمه يُطبع نصًا بطول {length}.",
+  "desk.keys": "لوحة المفاتيح",
+  "desk.keysFact": "الرمز الواحد نحو {characters} أحرف. وإذا طُبعت بخط حجمه {points} نقطة، شغلت من السطر {length}.",
+  "desk.edge": "حافة المكتب",
+  "desk.edgeFact": "يغادر السطر المكتب على بُعد {distance} من الشاشة: هذه أول {tokens} رمزًا.",
+  "desk.sourceLine": "المقياس المعتمد في هذا التقرير",
+  "desk.sourceToken": "قاعدة تقريبية لنص إنجليزي بحجم خط الآلة الكاتبة",
+  "desk.sourceTypical": "مكتب نموذجي، وليس قياسًا لمكتبك"
+}

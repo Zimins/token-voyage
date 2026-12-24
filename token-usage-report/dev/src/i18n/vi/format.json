@@ -1,0 +1,15 @@
+{
+  "format.ly": {
+    "other": "{n} năm ánh sáng"
+  },
+  "format.lyShort": "{n} năm ánh sáng",
+  "format.ld": {
+    "other": "{n} ngày ánh sáng"
+  },
+  "format.ldShort": "{n} ngày ánh sáng",
+  "format.big.15": "{n} triệu tỷ",
+  "format.big.18": "{n} tỷ tỷ",
+  "format.big.21": "{n} nghìn tỷ tỷ",
+  "format.big.24": "{n} triệu tỷ tỷ",
+  "format.big.27": "{n} tỷ tỷ tỷ"
+}

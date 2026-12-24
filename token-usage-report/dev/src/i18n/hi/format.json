@@ -1,0 +1,22 @@
+{
+  "format.ly": {
+    "one": "{n} प्रकाश वर्ष",
+    "other": "{n} प्रकाश वर्ष"
+  },
+  "format.lyShort": {
+    "one": "{n} प्रकाश वर्ष",
+    "other": "{n} प्रकाश वर्ष"
+  },
+  "format.ld": {
+    "one": "{n} प्रकाश दिन",
+    "other": "{n} प्रकाश दिन"
+  },
+  "format.ldShort": {
+    "one": "{n} प्रकाश दिन",
+    "other": "{n} प्रकाश दिन"
+  },
+  "format.big.15": "{n} पद्म",
+  "format.big.18": "{n} हज़ार पद्म",
+  "format.big.20": "{n} लाख पद्म",
+  "format.big.24": "{n} अरब पद्म"
+}

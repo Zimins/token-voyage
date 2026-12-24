@@ -1,0 +1,11 @@
+{
+  "reach.you": "내 줄의 끝",
+  "reach.ringSub": "{tokens} 토큰 · {distance}",
+  "reach.ringSubEstimate": "약 {tokens} 토큰 · {distance} (추정)",
+  "reach.fact.stage": "토큰 {tokens}개를 한 줄로 이으면 여기까지 닿습니다: {distance}.",
+  "reach.fact.stageReached": "토큰 {tokens}개를 한 줄로 이으면 여기까지 닿습니다: {distance}. 내 줄은 {date}에 이곳을 지났습니다.",
+  "reach.fact.stageReachedBy": "토큰 {tokens}개를 한 줄로 이으면 여기까지 닿습니다: {distance}. 내 줄은 늦어도 {date}에는 이곳을 지났습니다.",
+  "reach.fact.ring": "토큰 {tokens}개를 한 줄로 이으면 여기서 끝납니다: {distance}.",
+  "reach.fact.ringEstimate": "토큰 약 {tokens}개를 한 줄로 이으면 여기서 끝납니다: {distance}. 토큰 수는 추정치입니다.",
+  "reach.ringKicker": "{kind} · {basis}"
+}

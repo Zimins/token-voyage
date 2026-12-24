@@ -1,0 +1,191 @@
+{
+  "share.title": "分享",
+  "share.about": "图片会显示你的 Token 总量、线到达的距离、用得最多的模型和智能体、纪录和印章。除非出现在你自己起的模型名称里，否则不会包含任何人名、地点、时区或项目名称。",
+  "share.aboutRank": "因为你参与了排名，图片还会显示你的百分位及其可能范围。",
+  "share.size.label": "图片尺寸",
+  "share.size.post": "帖子",
+  "share.size.story": "快拍",
+  "share.size.pixels": "{w} × {h} px",
+  "share.preview.alt": "摘要卡片（{ratio}）。{summary}",
+  "share.download": "下载 PNG",
+  "share.copy": "复制图片",
+  "share.send": "分享…",
+  "share.done.download": "已保存为 {file}",
+  "share.done.copy": "图片已复制到剪贴板。",
+  "share.fail.copy": "此浏览器不允许复制。请改为下载 PNG。",
+  "share.fail.send": "分享没有成功。请改为下载 PNG。",
+  "share.fail.render": "无法在此浏览器中生成图片。",
+  "share.note.downloadOnly": "此浏览器无法从这里复制图片或把图片传给其他应用，所以只提供下载。",
+  "share.note.noCopy": "此浏览器无法从这里复制图片，所以没有显示复制按钮。",
+  "share.note.noSend": "此浏览器无法从这里把图片传给其他应用，所以没有显示分享按钮。",
+  "share.card.kicker": "AI 智能体用掉的 Token",
+  "share.card.allTime": "全部时间",
+  "share.card.range": "{from}至{to}",
+  "share.card.tokens": {
+    "other": "Token"
+  },
+  "share.card.tokensCompact": "Token（{compact}）",
+  "share.card.atLeast": "至少",
+  "share.card.reachLabel": "每个 Token 按1厘米印成一行字的长度",
+  "share.card.empty": "这段时间没有 Token 记录。",
+  "share.card.start": "这条线才刚刚离开键盘。",
+  "share.card.next": {
+    "other": "下一站：{stage}（还差{tokens} Token）"
+  },
+  "share.card.end": "地图上的每一站都已在你身后。",
+  "share.card.you": "你在这里",
+  "share.card.logScale": "对数刻度",
+  "share.card.models": "用得最多的模型",
+  "share.card.tools": "用得最多的智能体",
+  "share.card.unknownModel": "未命名模型",
+  "share.card.outOf": "共{n}个",
+  "share.card.under": "低于{value}",
+  "share.card.bestDay": "最忙的一天",
+  "share.card.streak": "最长连续使用",
+  "share.card.activeDays": "使用天数",
+  "share.card.activeOf": "在{days}当中",
+  "share.card.from": "自{date}起",
+  "share.card.stamps": "印章",
+  "share.card.stampsCount": "{n}/{total}",
+  "share.card.stampBy": "不晚于{date}",
+  "share.card.nextTag": "下一站",
+  "share.card.rank.top": "前{percent}",
+  "share.card.rank.label": "30天用量，在分享 AI 智能体用量的人当中",
+  "share.card.rank.range": "可能范围：{lo}～{hi}",
+  "share.card.rank.basis.prior": "根据公开数字估算",
+  "share.card.rank.basis.blend": "根据公开数字和分享的数据估算",
+  "share.card.rank.basis.empirical": "来自大家分享的数据",
+  "share.card.tagline": "1 Token ≈ 1厘米印刷文字",
+  "share.axis.desk": "书桌",
+  "share.axis.city": "城市",
+  "share.axis.earth": "地球",
+  "share.axis.moon": "月球",
+  "share.axis.sun": "太阳",
+  "share.axis.star": "最近的恒星",
+  "share.axis.galaxy": "银河系",
+  "share.axis.universe": "宇宙",
+  "share.far.desk": {
+    "other": "足以横跨你的书桌{n}次"
+  },
+  "share.far.room": {
+    "other": "足以横穿房间{n}次"
+  },
+  "share.far.home": {
+    "other": "足以横穿你的家{n}次"
+  },
+  "share.far.street": {
+    "other": "足以从街头走到街尾{n}次"
+  },
+  "share.far.neighbourhood": {
+    "other": "足以横穿街区{n}次"
+  },
+  "share.far.town": {
+    "other": "足以横穿一座小镇{n}次"
+  },
+  "share.far.city": {
+    "other": "足以横穿一座大城市{n}次"
+  },
+  "share.far.metro": {
+    "other": "足以横穿一个大都市圈{n}次"
+  },
+  "share.far.country": {
+    "other": "足以纵贯一个国家{n}次"
+  },
+  "share.far.continent": {
+    "other": "足以横穿一片大陆{n}次"
+  },
+  "share.far.earth-diameter": {
+    "other": "相当于地球直径的{n}倍"
+  },
+  "share.far.earth-circumference": {
+    "other": "足以绕地球{n}圈"
+  },
+  "share.far.moon": {
+    "other": "相当于地月距离的{n}倍"
+  },
+  "share.far.venus": {
+    "other": "相当于到金星轨道距离的{n}倍"
+  },
+  "share.far.mars": {
+    "other": "相当于到火星轨道距离的{n}倍"
+  },
+  "share.far.sun": {
+    "other": "相当于日地距离的{n}倍"
+  },
+  "share.far.jupiter": {
+    "other": "相当于到木星轨道距离的{n}倍"
+  },
+  "share.far.saturn": {
+    "other": "相当于到土星轨道距离的{n}倍"
+  },
+  "share.far.uranus": {
+    "other": "相当于到天王星轨道距离的{n}倍"
+  },
+  "share.far.neptune": {
+    "other": "相当于到海王星轨道距离的{n}倍"
+  },
+  "share.far.light-day": {
+    "other": "远到光也要走{n}天"
+  },
+  "share.far.oort": {
+    "other": "相当于到奥尔特云距离的{n}倍"
+  },
+  "share.far.light-year": {
+    "other": "远到光也要走{n}年"
+  },
+  "share.far.karman": {
+    "other": "相当于太空边缘高度的{n}倍"
+  },
+  "share.far.iss": {
+    "other": "相当于空间站高度的{n}倍"
+  },
+  "share.far.l2": {
+    "other": "相当于到韦布望远镜距离的{n}倍"
+  },
+  "share.far.light-minute": {
+    "other": "远到光也要走{n}分钟"
+  },
+  "share.far.solar-system": {
+    "other": "足以横跨所有行星的轨道{n}次"
+  },
+  "share.far.proxima": {
+    "other": "相当于到最近恒星距离的{n}倍"
+  },
+  "share.link.about": "创建链接后，你的2026年 Token 旅程会放到一个网页上。拿到链接的人不用安装任何东西就能观看。",
+  "share.link.sends": "会公开的内容",
+  "share.link.total": "2026年 Token 总量：{tokens}",
+  "share.link.models": "模型名称和每个模型的 Token 数：{n}个模型",
+  "share.link.not": "日期、智能体名称、费用和对话内容都留在这台电脑上。",
+  "share.link.name": "名字（可选）",
+  "share.link.nameHint": "留空就不带名字分享。",
+  "share.link.nameBad": "只能使用文字、数字、空格和 - _ ' & ·，最多20个字符。",
+  "share.link.listed": "同时显示在“其他人的信号”中",
+  "share.link.listedHint": "不显示你的名字和链接：只显示大概的 Token 数，以及最多三个用得最多的模型。",
+  "share.link.make": "创建并复制链接",
+  "share.link.making": "正在创建链接…",
+  "share.link.unsure": "服务器没有回应，所以无法确定链接是否已经公开。你可以重新创建，也可以删除。",
+  "share.link.address": "分享链接",
+  "share.link.copy": "复制链接",
+  "share.link.send": "发送到其他应用",
+  "share.link.email": "用邮件发送",
+  "share.email.make": "制作你自己的旅程：{url}",
+  "share.email.source": "源代码（GitHub）：{url}",
+  "share.link.open": "打开看看",
+  "share.link.stale": "链接目前显示的是{before} Token，这份报告是{now} Token。",
+  "share.link.update": "更新数字并复制",
+  "share.link.save": "保存更改",
+  "share.link.saved": "更改已保存，链接保持不变。",
+  "share.link.remove": "删除链接",
+  "share.link.removeAsk": "要删除链接吗？收到链接的人也将无法再打开它。",
+  "share.link.keep": "保留",
+  "share.link.removing": "正在删除链接…",
+  "share.link.removed": "链接已删除，无法再打开。",
+  "share.link.copied": "链接已复制，可以粘贴到任何地方。",
+  "share.link.copyFail": "无法自动复制链接。请复制上面的地址。",
+  "share.link.error.offline": "无法连接到服务器。请检查网络连接，然后再试一次。",
+  "share.link.error.rate": "请求过多。请过一分钟再试。",
+  "share.link.error.rejected": "服务器没有接受这些内容。请换一个名字再试。",
+  "share.link.error.server": "服务器出了问题。请稍后再试。",
+  "share.link.error.storage": "此浏览器无法保存记录，所以没有创建链接，否则你以后就无法删除它。请改用 Chrome 或 Edge。",
+  "share.image.title": "保存为图片"
+}

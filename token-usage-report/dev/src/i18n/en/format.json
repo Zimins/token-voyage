@@ -1,0 +1,23 @@
+{
+  "format.ly": {
+    "one": "{n} light-year",
+    "other": "{n} light-years"
+  },
+  "format.lyShort": {
+    "one": "{n} ly",
+    "other": "{n} ly"
+  },
+  "format.ld": {
+    "one": "{n} light-day",
+    "other": "{n} light-days"
+  },
+  "format.ldShort": {
+    "one": "{n} ld",
+    "other": "{n} ld"
+  },
+  "format.big.15": "{n} quadrillion",
+  "format.big.18": "{n} quintillion",
+  "format.big.21": "{n} sextillion",
+  "format.big.24": "{n} septillion",
+  "format.big.27": "{n} octillion"
+}

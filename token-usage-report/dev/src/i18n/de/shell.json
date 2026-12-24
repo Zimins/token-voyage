@@ -1,0 +1,23 @@
+{
+  "shell.title": "Token Voyage",
+  "shell.modes": "Ansicht",
+  "shell.mode.story": "Story",
+  "shell.mode.explore": "Erkunden",
+  "shell.mode.passport": "Reisepass",
+  "shell.mode.data": "Daten",
+  "shell.mode.rank": "Ranking",
+  "shell.scale": "Sichtradius",
+  "shell.prev": "Vorherige Folie",
+  "shell.next": "Nächste Folie",
+  "shell.play": "Abspielen",
+  "shell.pause": "Pause",
+  "shell.language": "Sprache",
+  "shell.share": "Teilen",
+  "shell.export": "Video exportieren",
+  "shell.settings": "Einstellungen",
+  "shell.close": "Schließen",
+  "shell.noWebgl": "Die 3D-Ansicht braucht WebGL 2, das dieser Browser oder dieses Gerät nicht bietet. Alle Zahlen findest du in der Ansicht „Daten“.",
+  "shell.contextLost": "Die 3D-Ansicht wurde angehalten. Lade die Seite neu oder öffne „Daten“, um die Zahlen zu sehen.",
+  "shell.scaleNow": "Sichtradius: {distance}",
+  "shell.panelError": "Diese Ansicht konnte nicht angezeigt werden. Der Rest des Berichts funktioniert weiterhin."
+}

@@ -1,0 +1,12 @@
+{
+  "street.street": "门外的街道",
+  "street.streetFact": "街边每个院子宽{distance}：线要用{tokens}个 Token 才能经过一个。",
+  "street.park": "公园",
+  "street.parkFact": "公园从一头的门到另一头的门有{distance}：线要用{tokens}个 Token 才能穿过。",
+  "street.road": "走上马路",
+  "street.roadFact": "线延伸{distance}后到达下一条马路，并沿着路中央向前：到这里一共{tokens}个 Token。",
+  "street.walk": "步行{duration}",
+  "street.walkFact": "以轻松的步速，从你的书桌走到这里要{duration}：{distance}，也就是{tokens}个 Token 的线。",
+  "street.sourceTypical": "典型的街区，不是你所在街区的地图",
+  "street.sourceWalk": "不慌不忙的步行速度"
+}

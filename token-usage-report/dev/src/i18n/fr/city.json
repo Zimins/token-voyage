@@ -1,0 +1,11 @@
+{
+  "city.downtown": "Centre-ville",
+  "city.river": "Rivière",
+  "city.mark.burj": "Le Burj Khalifa, couché",
+  "city.mark.everest": "L’Everest, couché",
+  "city.fact.downtown": "Cette ville est inventée : le monde proche est un modèle, pas une carte de l’endroit où vous vivez. Sa plus haute tour mesure {height}, la longueur d’une ligne de {tokens} tokens.",
+  "city.fact.river": "Ici, la rivière fait environ {width} de large. Une ligne de {tokens} tokens irait d’une rive à l’autre.",
+  "city.fact.burj": "Le plus haut bâtiment du monde mesure {length}. Couché le long de votre ligne, il se terminerait ici, à {tokens} tokens de votre clavier.",
+  "city.fact.everest": "Le sommet de l’Everest est à {length} au-dessus du niveau de la mer. Couchée le long de votre ligne, cette hauteur se terminerait ici, à {tokens} tokens de votre clavier.",
+  "city.source": "Token Voyage : une ville type générée à partir d’une graine fixe, pas une carte"
+}

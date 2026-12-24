@@ -1,0 +1,12 @@
+{
+  "street.street": "Con phố bên ngoài",
+  "street.streetFact": "Mỗi khu vườn dọc phố rộng {distance}: dòng chữ cần {tokens} token để đi qua một khu vườn.",
+  "street.park": "Công viên",
+  "street.parkFact": "Từ cổng này sang cổng kia, công viên rộng {distance}: dòng chữ cần {tokens} token để băng qua.",
+  "street.road": "Ra đường lớn",
+  "street.roadFact": "Sau {distance}, dòng chữ tới con đường kế tiếp và chạy dọc giữa đường: đến đây là {tokens} token.",
+  "street.walk": "{duration} đi bộ",
+  "street.walkFact": "Đi bộ thong thả thì chỗ này cách bàn của bạn {duration}: {distance}, tức {tokens} token trên dòng chữ.",
+  "street.sourceTypical": "một khu phố mẫu, không phải bản đồ nơi bạn ở",
+  "street.sourceWalk": "tốc độ đi bộ thong thả"
+}

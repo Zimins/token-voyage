@@ -1,0 +1,11 @@
+{
+  "city.downtown": "市中心",
+  "city.river": "河流",
+  "city.mark.burj": "放倒的哈利法塔",
+  "city.mark.everest": "放倒的珠穆朗玛峰",
+  "city.fact.downtown": "这座城市是虚构的：近处的世界只是一个典型样本，不是你所在地方的地图。最高的塔楼高{height}，也就是{tokens}个 Token 连成的线的长度。",
+  "city.fact.river": "这里的河宽约{width}。{tokens}个 Token 连成的线就能跨过它。",
+  "city.fact.burj": "世界最高的建筑高{length}。如果沿着你的线放倒，它的顶端就在这里，距离你的键盘{tokens}个 Token。",
+  "city.fact.everest": "珠穆朗玛峰的峰顶海拔{length}。如果沿着你的线放倒，这个高度的顶端就在这里，距离你的键盘{tokens}个 Token。",
+  "city.source": "Token Voyage：由固定种子生成的典型城市，不是地图"
+}

@@ -1,0 +1,64 @@
+/* 진행 레일 = 고도 사다리. 화면 끝(글 방향의 끝쪽)의 --rail-w 폭 띠 안에 선다: 넓은 화면 44px, 좁은 화면 30px.
+   .rail__track 은 폭이 0 인 가운데 선이고, 눈금 · 표시 · 손잡이는 모두 그 선 위의 % 자리에 놓인다 (위 = 멀리, 아래 = 가까이).
+   아래 62px 은 탐색 모드의 아래 줄(조작부)을 위해 비운다: 스토리와 탐색에서 레일의 자리가 같아야 같은 물건으로 읽힌다. */
+.rail { position: absolute; inset-inline-end: 0; top: calc(var(--bar-h) + 22px); bottom: calc(var(--tabbar-h) + 62px); width: var(--rail-w); z-index: var(--z-rail);
+  outline: none; touch-action: none; user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent; }
+.rail__track { position: absolute; top: 0; bottom: 0; left: 50%; width: 0; }
+.rail__track::before { content: ""; position: absolute; top: 0; bottom: 0; left: -1px; width: 2px; border-radius: 1px; background: rgba(255, 255, 255, 0.13); transition: background-color 0.2s; }
+/* 원점에서 내 줄 끝까지(스토리에서는 카메라가 지나온 데까지) 빛나는 줄 */
+.rail__fill { position: absolute; left: -1px; bottom: 0; width: 2px; border-radius: 1px; background: linear-gradient(to top, rgba(191, 243, 255, 0.3), var(--line)); box-shadow: 0 0 8px rgba(53, 201, 255, 0.55); }
+/* /signals: 신호가 모인 높이가 밝다 (안쪽 옆에 까는 빛) */
+.rail__glow { position: absolute; top: 0; bottom: 0; inset-inline-end: 4px; width: 4px; border-radius: 2px; filter: drop-shadow(0 0 3px rgba(141, 255, 203, 0.5)); pointer-events: none; }
+
+/* 눈금: 사다리 단계. 닿은 것은 켜지고(is-lit) 다음 것들은 어둡다. 바로 다음 단계(is-next)만 조금 길다. */
+.rail__ticks { position: absolute; top: 0; bottom: 0; left: 0; width: 0; }
+.rail__tick { position: absolute; left: 0; width: 7px; height: 1px; transform: translate(-50%, -50%); border-radius: 1px; background: rgba(255, 255, 255, 0.28); transition: width 0.25s, background-color 0.25s, box-shadow 0.25s; }
+.rail__tick.is-next { width: 11px; background: rgba(255, 255, 255, 0.5); }
+.rail__tick.is-lit { width: 11px; background: var(--line); box-shadow: 0 0 6px rgba(53, 201, 255, 0.6); }
+/* 스탬프가 찍히는 순간: 그 눈금이 터지듯 밝아진다 (네온 청백색. 금색은 업적에만 쓴다) */
+.rail__tick.is-igniting { width: 22px; height: 2px; background: #fff; box-shadow: 0 0 8px var(--line-glow), 0 0 20px var(--line-glow); animation: rail-ignite 0.9s ease-out both; }
+@keyframes rail-ignite { 0% { width: 7px; opacity: 0.5; } 35% { width: 32px; opacity: 1; } 100% { width: 22px; opacity: 1; } }
+/* 큰 이야기 고리: 선 안쪽 옆의 작은 보라 점. 내 줄이 넘어선 고리는 채워진다. */
+.rail__ring { position: absolute; inset-inline-start: -9px; width: 5px; height: 5px; margin-top: -2.5px; border-radius: 50%; border: 1px solid var(--violet); background: var(--bg); }
+.rail__ring.is-exceeded { background: var(--violet); box-shadow: 0 0 6px rgba(155, 140, 255, 0.7); }
+
+/* 손잡이 = 지금 보는 배율, 마름모 = 내 줄의 끝. 마름모가 손잡이 위에 그려져서, 내 줄 끝을 볼 때는 고리 안에 마름모가 들어온다. */
+.rail__thumb { position: absolute; left: 0; width: 16px; height: 16px; transform: translate(-50%, -50%); border: 2px solid var(--fg); border-radius: 50%; background: rgba(5, 6, 10, 0.72); box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.45); transition: width 0.15s, height 0.15s, border-color 0.15s; }
+.rail__you { position: absolute; left: 0; width: 8px; height: 8px; transform: translate(-50%, -50%) rotate(45deg); background: var(--line); box-shadow: 0 0 10px var(--line-glow); pointer-events: none; }
+
+/* 이름표: 눈금 옆(화면 안쪽)에 뜬다 */
+.rail__tip { position: absolute; inset-inline-end: calc(var(--rail-w) / 2 + 2px); transform: translateY(-50%); display: grid; gap: 1px; width: max-content; max-width: min(250px, 64vw); padding: 6px 10px; border-radius: 10px;
+  background: var(--surface-solid); border: 1px solid var(--border); box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5); font-size: 12px; line-height: 1.35; text-align: start; pointer-events: none; opacity: 0; visibility: hidden; transition: opacity 0.16s, visibility 0.16s; }
+.rail.is-tip .rail__tip { opacity: 1; visibility: visible; }
+.rail__tip-name { font-weight: 650; color: var(--fg); unicode-bidi: plaintext; }
+.rail__tip-sub { color: var(--muted); font-variant-numeric: tabular-nums; unicode-bidi: plaintext; }
+.rail__tip-sub:empty { display: none; }
+
+/* 탐색: 슬라이더다 */
+html[data-mode="explore"] .rail { cursor: ns-resize; }
+html[data-mode="explore"] .rail.is-over { cursor: pointer; }
+html[data-mode="explore"] .rail:hover .rail__track::before, .rail.is-dragging .rail__track::before, .rail:focus-visible .rail__track::before { background: rgba(255, 255, 255, 0.3); }
+html[data-mode="explore"] .rail:hover .rail__thumb, .rail.is-dragging .rail__thumb { width: 18px; height: 18px; border-color: var(--line); }
+.rail:focus-visible .rail__thumb { outline: 2px solid var(--focus); outline-offset: 3px; }
+/* 스토리: 진행 표시일 뿐이다. 누르는 것은 그대로 무대로 간다. */
+html[data-mode="story"] .rail { pointer-events: none; }
+html[data-mode="story"] .rail__thumb { width: 10px; height: 10px; background: var(--fg); box-shadow: 0 0 10px rgba(255, 255, 255, 0.55); }
+html:not([data-mode="story"]):not([data-mode="explore"]) .rail { display: none; }
+/* 고정 화면(#freeze · 내보내기): 그 순간의 모습이 바로 나와야 한다 */
+.rail.is-frozen .rail__tick, .rail.is-frozen .rail__tip, .rail.is-frozen .rail__thumb { transition: none; animation: none; }
+
+/* 요약 슬라이드의 세로 화면: 카드가 무대를 다 쓴다. 레일은 비켜 준다 */
+@media (max-aspect-ratio: 6/5) { .rail.is-quiet { opacity: 0; } .rail.is-quiet:not(.is-frozen) { transition: opacity 0.4s; } }
+
+@media (max-width: 720px) {
+  /* 손가락으로 잡기 쉽게: 보이는 것은 30px 띠 그대로, 닿는 범위만 안쪽으로 12px 넓힌다 */
+  .rail::before { content: ""; position: absolute; top: -10px; bottom: -10px; inset-inline: -12px 0; }
+  .rail__tick { width: 6px; }
+  .rail__tick.is-next, .rail__tick.is-lit { width: 9px; }
+  .rail__tick.is-igniting { width: 16px; }
+  .rail__ring { inset-inline-start: -8px; }
+  .rail__tip { font-size: 11.5px; padding: 5px 9px; }
+  .rail.is-low .rail__tip { visibility: hidden; } /* 스토리에서 저절로 뜨는 이름표가 자막을 덮지 않게 */
+  /* 화면을 덮는 서랍 옆으로 손잡이만 삐져나오지 않게 */
+  html[data-panel] .rail { visibility: hidden; }
+}

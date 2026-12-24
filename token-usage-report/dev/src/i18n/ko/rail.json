@@ -1,0 +1,15 @@
+{
+  "rail.label": "고도: 보이는 반경",
+  "rail.value.about": "{distance}, 이쯤 되는 거리: {stage}",
+  "rail.value.past": "{distance}, 넘어선 곳: {stage}",
+  "rail.value.short": "{distance}, 못 미친 곳: {stage}",
+  "rail.near.about": "이쯤 되는 거리: {stage}",
+  "rail.near.past": "넘어선 곳: {stage}",
+  "rail.near.short": "못 미친 곳: {stage}",
+  "rail.stageReached": "{distance} · {date}에 닿음",
+  "rail.stageReachedBy": "{distance} · 늦어도 {date}에 닿음",
+  "rail.stageNext": "{distance} · 다음 단계, {tokens} 토큰 남음",
+  "rail.stageAhead": "{distance} · 아직 닿지 않음",
+  "rail.ring": "{tokens} 토큰 · {distance}",
+  "rail.ringEstimate": "약 {tokens} 토큰 · {distance} (추정)"
+}

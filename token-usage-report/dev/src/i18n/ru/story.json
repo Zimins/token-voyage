@@ -1,0 +1,174 @@
+{
+  "story.period.all": "Всё время",
+  "story.period.range": "{from} — {to}",
+  "story.intro.kicker": "Token Voyage · {period}",
+  "story.intro.title": "Напечатаем все токены в одну строку.",
+  "story.intro.note": "Один токен — примерно 1 см печатного текста. Строка начинается у вашей клавиатуры.",
+  "story.empty.title": "Токенов пока нет.",
+  "story.empty.note": "За этот период нет записей об использовании.",
+  "story.total.context": "{period}: вы использовали",
+  "story.total.contextAtLeast": "{period}: вы использовали как минимум",
+  "story.total.note": {
+    "one": "{compact} токен",
+    "few": "{compact} токена",
+    "many": "{compact} токенов",
+    "other": "{compact} токена"
+  },
+  "story.total.unit": {
+    "one": "токен",
+    "few": "токена",
+    "many": "токенов",
+    "other": "токена"
+  },
+  "story.total.days": {
+    "one": "{n} активный день",
+    "few": "{n} активных дня",
+    "many": "{n} активных дней",
+    "other": "{n} активного дня"
+  },
+  "story.zoom.context": "Если печатать подряд, длина вашей строки:",
+  "story.zoom.note": {
+    "one": "{tokens} токен в одной строке",
+    "few": "{tokens} токена в одной строке",
+    "many": "{tokens} токенов в одной строке",
+    "other": "{tokens} токена в одной строке"
+  },
+  "story.here.context": "Последняя остановка, которую прошла ваша строка",
+  "story.here.date": "Пройдено {date}",
+  "story.here.dateBy": "Пройдено к {date}",
+  "story.here.end": "Вы прошли все остановки на карте.",
+  "story.here.first.context": "Ваша строка движется к первой остановке",
+  "story.here.first.note": {
+    "one": "До неё ещё {tokens} токен.",
+    "few": "До неё ещё {tokens} токена.",
+    "many": "До неё ещё {tokens} токенов.",
+    "other": "До неё ещё {tokens} токена."
+  },
+  "story.here.next": "Следующая остановка",
+  "story.here.toGo": {
+    "one": "Пройдено {percent} пути · остался {tokens} токен",
+    "few": "Пройдено {percent} пути · осталось {tokens} токена",
+    "many": "Пройдено {percent} пути · осталось {tokens} токенов",
+    "other": "Пройдено {percent} пути · осталось {tokens} токена"
+  },
+  "story.here.count": "Остановка {n} из {total}",
+  "story.books.context": "Если бы все токены были английской прозой, вышло бы примерно",
+  "story.books.novels": {
+    "one": "{n} роман",
+    "few": "{n} романа",
+    "many": "{n} романов",
+    "other": "{n} романа"
+  },
+  "story.books.pages": {
+    "one": "{n} страница",
+    "few": "{n} страницы",
+    "many": "{n} страниц",
+    "other": "{n} страницы"
+  },
+  "story.books.words": {
+    "one": "{n} слово",
+    "few": "{n} слова",
+    "many": "{n} слов",
+    "other": "{n} слова"
+  },
+  "story.books.note": "Примерно {time} непрерывного чтения.",
+  "story.books.list": "Те же токены в виде текста",
+  "story.books.row.novels": "Романы",
+  "story.books.row.pages": "Страницы",
+  "story.books.row.words": "Слова",
+  "story.books.row.characters": "Символы",
+  "story.model.context": "Ваша основная модель",
+  "story.model.share": "{share} всех ваших токенов",
+  "story.model.only": "Все токены прошли через одну эту модель.",
+  "story.model.list": "Основные модели",
+  "story.agents.context": {
+    "one": "Из {n} агента ваш основной",
+    "few": "Из {n} агентов ваш основной",
+    "many": "Из {n} агентов ваш основной",
+    "other": "Из {n} агента ваш основной"
+  },
+  "story.agents.list": "Агенты",
+  "story.records.context": "Ваш самый активный день: {date}",
+  "story.records.onlyDay": "Всё это за один день: {date}",
+  "story.records.hero": {
+    "one": "{tokens} токен",
+    "few": "{tokens} токена",
+    "many": "{tokens} токенов",
+    "other": "{tokens} токена"
+  },
+  "story.records.streak": {
+    "one": "Самая длинная серия: {n} день подряд, {from} — {to}",
+    "few": "Самая длинная серия: {n} дня подряд, {from} — {to}",
+    "many": "Самая длинная серия: {n} дней подряд, {from} — {to}",
+    "other": "Самая длинная серия: {n} дня подряд, {from} — {to}"
+  },
+  "story.records.best": "Личный рекорд",
+  "story.records.bestOf": "Рекорд за {period}",
+  "story.records.list": "Рекорды",
+  "story.records.row.month": "Самый активный месяц",
+  "story.records.row.active": "Активные дни",
+  "story.records.days": {
+    "one": "{n} день",
+    "few": "{n} дня",
+    "many": "{n} дней",
+    "other": "{n} дня"
+  },
+  "story.rank.context": "Ваше использование за 30 дней среди участников",
+  "story.rank.band": "Где-то между топ-{lo} и топ-{hi}.",
+  "story.rank.list": "Чем пользуются участники",
+  "story.beyond.context": "Отъедем ещё дальше. Здесь заканчиваются другие строки.",
+  "story.beyond.contextPassed": "Отъедем ещё дальше. Все другие строки заканчиваются внутри вашей.",
+  "story.beyond.contextPlain": "Отъезжаем дальше.",
+  "story.beyond.horizon": "Горизонт, до которого не дошла ни одна строка",
+  "story.beyond.list": "Рядом с вашей строкой",
+  "story.beyond.you": "Ваша строка",
+  "story.beyond.tokens": {
+    "one": "{tokens} токен",
+    "few": "{tokens} токена",
+    "many": "{tokens} токенов",
+    "other": "{tokens} токена"
+  },
+  "story.beyond.tokensAbout": {
+    "one": "примерно {tokens} токен",
+    "few": "примерно {tokens} токена",
+    "many": "примерно {tokens} токенов",
+    "other": "примерно {tokens} токена"
+  },
+  "story.beyond.passed": "Пройдено",
+  "story.beyond.times": "×{n}",
+  "story.beyond.timesAbout": "примерно ×{n}",
+  "story.summary.title": "Ваше путешествие · {period}",
+  "story.summary.hero": {
+    "one": "{tokens} токен · {distance}",
+    "few": "{tokens} токена · {distance}",
+    "many": "{tokens} токенов · {distance}",
+    "other": "{tokens} токена · {distance}"
+  },
+  "story.summary.heroAtLeast": {
+    "one": "Как минимум {tokens} токен · {distance}",
+    "few": "Как минимум {tokens} токена · {distance}",
+    "many": "Как минимум {tokens} токенов · {distance}",
+    "other": "Как минимум {tokens} токена · {distance}"
+  },
+  "story.summary.next": {
+    "one": "Следующая остановка: {stage} (ещё {tokens} токен)",
+    "few": "Следующая остановка: {stage} (ещё {tokens} токена)",
+    "many": "Следующая остановка: {stage} (ещё {tokens} токенов)",
+    "other": "Следующая остановка: {stage} (ещё {tokens} токена)"
+  },
+  "story.summary.end": "Вы прошли все остановки на карте.",
+  "story.summary.list": "Это путешествие",
+  "story.summary.row.stops": "Пройдено остановок",
+  "story.summary.row.model": "Основная модель",
+  "story.summary.row.busiest": "Самый активный день",
+  "story.summary.row.active": "Активные дни",
+  "story.summary.stops": "{n} из {total}",
+  "story.spoken.list": "{title}: {items}.",
+  "story.spoken.row": "{name} — {value}",
+  "story.spoken.ring": "{name} — {amount}, {value}",
+  "story.actions.label": "После истории",
+  "story.actions.share": "Сохранить карточку",
+  "story.actions.explore": "Обзор",
+  "story.actions.replay": "Смотреть ещё раз",
+  "story.actions.link": "Поделиться ссылкой"
+}

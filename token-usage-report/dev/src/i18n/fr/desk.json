@@ -1,0 +1,11 @@
+{
+  "desk.computer": "Votre ordinateur",
+  "desk.computerFact": "La ligne commence ici : chaque token que vous utilisez est imprimé et occupe {length} de texte.",
+  "desk.keys": "Clavier",
+  "desk.keysFact": "Un token représente environ {characters} caractères. Imprimé en corps {points}, cela fait {length} de texte.",
+  "desk.edge": "Bord du bureau",
+  "desk.edgeFact": "La ligne quitte le bureau à {distance} de l’écran : voilà les {tokens} premiers tokens.",
+  "desk.sourceLine": "l’échelle utilisée par ce rapport",
+  "desk.sourceToken": "un ordre de grandeur pour du texte anglais, en caractères de la taille d’une machine à écrire",
+  "desk.sourceTypical": "un bureau type, pas une mesure du vôtre"
+}

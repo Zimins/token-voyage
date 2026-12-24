@@ -1,0 +1,15 @@
+{
+  "rail.label": "Độ cao: bán kính khung nhìn",
+  "rail.value.about": "{distance}, khoảng chừng: {stage}",
+  "rail.value.past": "{distance}, đã vượt qua: {stage}",
+  "rail.value.short": "{distance}, chưa tới: {stage}",
+  "rail.near.about": "Khoảng chừng: {stage}",
+  "rail.near.past": "Đã vượt qua: {stage}",
+  "rail.near.short": "Chưa tới: {stage}",
+  "rail.stageReached": "{distance} · đã tới vào ngày {date}",
+  "rail.stageReachedBy": "{distance} · đã tới, muộn nhất ngày {date}",
+  "rail.stageNext": "{distance} · điểm tiếp theo, còn {tokens} token",
+  "rail.stageAhead": "{distance} · chưa tới",
+  "rail.ring": "{tokens} token · {distance}",
+  "rail.ringEstimate": "khoảng {tokens} token · {distance} (ước tính)"
+}

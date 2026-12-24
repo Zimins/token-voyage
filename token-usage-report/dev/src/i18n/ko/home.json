@@ -1,0 +1,10 @@
+{
+  "home.home": "우리 집",
+  "home.homeFact": "폭 {width}의 평범한 단층집입니다. 리포트는 실제 집을 알지 못하므로, 이 집을 본보기로 세워 두었습니다.",
+  "home.wall": "집 밖으로",
+  "home.wallFact": "줄은 화면에서 {distance} 떨어진 곳에서 집을 벗어납니다. 토큰 {tokens}개, 문고판 책으로 약 {pages}쪽 분량입니다.",
+  "home.gate": "마당 문",
+  "home.gateFact": "마당 문에 이르면 줄의 길이는 {distance}입니다. 토큰 {tokens}개, 문고판 책으로 약 {pages}쪽 분량입니다.",
+  "home.sourceTypical": "실제 주소가 아닌 본보기 집",
+  "home.sourcePages": "영어 글 기준의 어림값"
+}

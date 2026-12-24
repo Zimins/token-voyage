@@ -1,0 +1,11 @@
+{
+  "city.downtown": "Centro",
+  "city.river": "Río",
+  "city.mark.burj": "El Burj Khalifa, tumbado",
+  "city.mark.everest": "El monte Everest, tumbado",
+  "city.fact.downtown": "Esta ciudad es inventada: el mundo cercano es un ejemplo, no un mapa del lugar donde vives. Su torre más alta mide {height}, lo mismo que una línea de {tokens} tokens.",
+  "city.fact.river": "Aquí el río mide alrededor de {width} de ancho. Una línea de {tokens} tokens lo cruzaría.",
+  "city.fact.burj": "El edificio más alto del mundo mide {length}. Tumbado sobre tu línea, terminaría aquí, a {tokens} tokens de tu teclado.",
+  "city.fact.everest": "La cima del monte Everest está a {length} sobre el nivel del mar. Tumbada sobre tu línea, esa altura terminaría aquí, a {tokens} tokens de tu teclado.",
+  "city.source": "Token Voyage: una ciudad de ejemplo generada a partir de una semilla fija, no un mapa"
+}

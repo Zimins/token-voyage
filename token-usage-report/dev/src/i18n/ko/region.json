@@ -1,0 +1,13 @@
+{
+  "region.city": "우리 도시",
+  "region.pair": "건너편 도시",
+  "region.pair.sub": "줄에서 {height} 아래",
+  "region.drop": "지면은 {height} 아래",
+  "region.mark.marathon": "마라톤 한 번",
+  "region.fact.city": "이 도시는 지어낸 도시입니다. 지름: 약 {width}. 토큰 보이저는 위치가 아니라 시간대만 읽기 때문에, 우리 도시가 있을 자리에 본보기 도시를 그립니다.",
+  "region.fact.pair": "줄은 곧고 지구는 둥급니다. 줄이 나아간 거리: {distance}. 그 사이에 땅은 줄 아래로 굽어 내려갔습니다. 줄에서 지면까지: {height}.",
+  "region.fact.drop": "키보드에서 잰 거리: {distance}. 이곳에서 줄과 지면 사이: {height}. 줄은 곧게 가고 지구는 둥글어서 벌어집니다.",
+  "region.fact.marathon": "마라톤의 거리: {length}. 줄은 토큰 {tokens}개째에 이 거리를 지났습니다.",
+  "region.fact.pairAhead": "지구는 둥글고 줄은 곧습니다. 줄이 여기까지 오려면 나아가야 할 거리: {distance}. 그때 이곳에서 줄과 지면 사이: {height}.",
+  "region.source": "토큰 보이저: 고정된 씨앗에서 만들어 낸 본보기 나라이며 지도가 아닙니다"
+}

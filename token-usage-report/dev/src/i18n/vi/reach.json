@@ -1,0 +1,11 @@
+{
+  "reach.you": "Tầm với của bạn",
+  "reach.ringSub": "{tokens} token · {distance}",
+  "reach.ringSubEstimate": "khoảng {tokens} token · {distance} (ước tính)",
+  "reach.fact.stage": "Một dòng chữ {tokens} token vươn tới đây: {distance}.",
+  "reach.fact.stageReached": "Một dòng chữ {tokens} token vươn tới đây: {distance}. Dòng chữ của bạn đã đi qua vào ngày {date}.",
+  "reach.fact.stageReachedBy": "Một dòng chữ {tokens} token vươn tới đây: {distance}. Dòng chữ của bạn đã đi qua, muộn nhất là vào ngày {date}.",
+  "reach.fact.ring": "Một dòng chữ {tokens} token sẽ kết thúc ở đây: {distance}.",
+  "reach.fact.ringEstimate": "Một dòng chữ khoảng {tokens} token sẽ kết thúc ở đây: {distance}. Số token là con số ước tính.",
+  "reach.ringKicker": "{kind} · {basis}"
+}

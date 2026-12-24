@@ -1,0 +1,118 @@
+{
+  "story.period.all": "Toàn bộ thời gian",
+  "story.period.range": "{from} – {to}",
+  "story.intro.kicker": "Token Voyage · {period}",
+  "story.intro.title": "In mọi token thành một dòng chữ.",
+  "story.intro.note": "Một token in ra dài khoảng 1 cm. Dòng chữ bắt đầu từ bàn phím của bạn.",
+  "story.empty.title": "Chưa có token nào.",
+  "story.empty.note": "Không có dữ liệu sử dụng nào trong khoảng thời gian này.",
+  "story.total.context": "{period}: bạn đã dùng",
+  "story.total.contextAtLeast": "{period}: bạn đã dùng ít nhất",
+  "story.total.note": "token ({compact})",
+  "story.total.unit": {
+    "other": "token"
+  },
+  "story.total.days": {
+    "other": "{n} ngày hoạt động"
+  },
+  "story.zoom.context": "In nối tiếp nhau, dòng chữ của bạn dài",
+  "story.zoom.note": {
+    "other": "{tokens} token trên một dòng duy nhất"
+  },
+  "story.here.context": "Điểm dừng gần nhất mà dòng chữ của bạn đã đi qua",
+  "story.here.date": "Đã tới vào ngày {date}.",
+  "story.here.dateBy": "Đã tới, muộn nhất là ngày {date}.",
+  "story.here.end": "Bạn đã đi qua mọi điểm dừng trên bản đồ.",
+  "story.here.first.context": "Dòng chữ của bạn đang hướng tới điểm dừng đầu tiên",
+  "story.here.first.note": {
+    "other": "Còn {tokens} token nữa là tới."
+  },
+  "story.here.next": "Điểm dừng tiếp theo",
+  "story.here.toGo": {
+    "other": "Đã đi {percent} · còn {tokens} token"
+  },
+  "story.here.count": "Điểm dừng {n} trên {total}",
+  "story.books.context": "Nếu mọi token đều là văn xuôi tiếng Anh, đó là khoảng",
+  "story.books.novels": {
+    "other": "{n} cuốn tiểu thuyết"
+  },
+  "story.books.pages": {
+    "other": "{n} trang"
+  },
+  "story.books.words": {
+    "other": "{n} từ"
+  },
+  "story.books.note": "Khoảng {time} đọc không nghỉ.",
+  "story.books.list": "Cũng số token đó, tính theo chữ",
+  "story.books.row.novels": "Tiểu thuyết",
+  "story.books.row.pages": "Trang",
+  "story.books.row.words": "Từ",
+  "story.books.row.characters": "Ký tự",
+  "story.model.context": "Mô hình bạn dùng nhiều nhất",
+  "story.model.share": "{share} tổng số token của bạn",
+  "story.model.only": "Mọi token đều đi qua một mô hình này.",
+  "story.model.list": "Mô hình hàng đầu",
+  "story.agents.context": {
+    "other": "Trong {n} agent, bạn dùng nhiều nhất"
+  },
+  "story.agents.list": "Agent",
+  "story.records.context": "Ngày bận rộn nhất của bạn: {date}",
+  "story.records.onlyDay": "Tất cả diễn ra trong một ngày: {date}",
+  "story.records.hero": {
+    "other": "{tokens} token"
+  },
+  "story.records.streak": {
+    "other": "Chuỗi dài nhất: {n} ngày, {from} – {to}"
+  },
+  "story.records.best": "Kỷ lục cá nhân",
+  "story.records.bestOf": "Kỷ lục {period}",
+  "story.records.list": "Kỷ lục",
+  "story.records.row.month": "Tháng bận rộn nhất",
+  "story.records.row.active": "Ngày hoạt động",
+  "story.records.days": {
+    "other": "{n} ngày"
+  },
+  "story.rank.context": "Mức sử dụng trong 30 ngày của bạn, trong số người tham gia",
+  "story.rank.band": "Nằm đâu đó giữa top {lo} và top {hi}.",
+  "story.rank.list": "Người tham gia dùng gì",
+  "story.beyond.context": "Lùi ra xa hơn. Những dòng chữ khác kết thúc ngoài này.",
+  "story.beyond.contextPassed": "Lùi ra xa hơn. Mọi dòng chữ khác đều kết thúc bên trong dòng của bạn.",
+  "story.beyond.contextPlain": "Tiếp tục lùi ra xa.",
+  "story.beyond.horizon": "Chân trời chưa dòng chữ nào chạm tới",
+  "story.beyond.list": "So với dòng chữ của bạn",
+  "story.beyond.you": "Dòng chữ của bạn",
+  "story.beyond.tokens": {
+    "other": "{tokens} token"
+  },
+  "story.beyond.tokensAbout": {
+    "other": "khoảng {tokens} token"
+  },
+  "story.beyond.passed": "Đã vượt",
+  "story.beyond.times": "{n}×",
+  "story.beyond.timesAbout": "khoảng {n}×",
+  "story.summary.title": "Hành trình của bạn · {period}",
+  "story.summary.hero": {
+    "other": "{tokens} token · {distance}"
+  },
+  "story.summary.heroAtLeast": {
+    "other": "Ít nhất {tokens} token · {distance}"
+  },
+  "story.summary.next": {
+    "other": "Điểm dừng tiếp theo: {stage} (còn {tokens} token)"
+  },
+  "story.summary.end": "Bạn đã đi qua mọi điểm dừng trên bản đồ.",
+  "story.summary.list": "Hành trình này",
+  "story.summary.row.stops": "Điểm dừng đã qua",
+  "story.summary.row.model": "Mô hình hàng đầu",
+  "story.summary.row.busiest": "Ngày bận rộn nhất",
+  "story.summary.row.active": "Ngày hoạt động",
+  "story.summary.stops": "{n} trên {total}",
+  "story.spoken.list": "{title}: {items}.",
+  "story.spoken.row": "{name} {value}",
+  "story.spoken.ring": "{name}: {amount}, {value}",
+  "story.actions.label": "Sau câu chuyện",
+  "story.actions.share": "Lưu thẻ",
+  "story.actions.explore": "Khám phá",
+  "story.actions.replay": "Xem lại",
+  "story.actions.link": "Chia sẻ liên kết"
+}

@@ -1,0 +1,15 @@
+{
+  "rail.label": "Ketinggian: radius pandang",
+  "rail.value.about": "{distance}, kira-kira di sini: {stage}",
+  "rail.value.past": "{distance}, sudah melewati: {stage}",
+  "rail.value.short": "{distance}, belum sampai: {stage}",
+  "rail.near.about": "Kira-kira di sini: {stage}",
+  "rail.near.past": "Sudah melewati: {stage}",
+  "rail.near.short": "Belum sampai: {stage}",
+  "rail.stageReached": "{distance} · tercapai pada {date}",
+  "rail.stageReachedBy": "{distance} · tercapai paling lambat {date}",
+  "rail.stageNext": "{distance} · berikutnya, {tokens} token lagi",
+  "rail.stageAhead": "{distance} · belum tercapai",
+  "rail.ring": "{tokens} token · {distance}",
+  "rail.ringEstimate": "sekitar {tokens} token · {distance} (perkiraan)"
+}

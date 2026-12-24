@@ -1,0 +1,191 @@
+{
+  "share.title": "共有",
+  "share.about": "画像には、トークンの合計、線が届いた距離、よく使ったモデルとエージェント、記録、スタンプが入ります。人名、地名、タイムゾーン、プロジェクト名は入りません。ただし、自分で付けたモデル名に含まれている場合は、そのまま表示されます。",
+  "share.aboutRank": "ランキングに参加しているため、あなたが上位何%にいるかと、その想定範囲も入ります。",
+  "share.size.label": "画像サイズ",
+  "share.size.post": "投稿",
+  "share.size.story": "ストーリーズ",
+  "share.size.pixels": "{w} × {h} px",
+  "share.preview.alt": "サマリーカード（{ratio}）。{summary}",
+  "share.download": "PNGをダウンロード",
+  "share.copy": "画像をコピー",
+  "share.send": "共有…",
+  "share.done.download": "{file}として保存しました",
+  "share.done.copy": "画像をクリップボードにコピーしました。",
+  "share.fail.copy": "このブラウザではコピーが許可されませんでした。代わりにPNGをダウンロードしてください。",
+  "share.fail.send": "共有できませんでした。代わりにPNGをダウンロードしてください。",
+  "share.fail.render": "このブラウザでは画像を作成できませんでした。",
+  "share.note.downloadOnly": "このブラウザでは、ここから画像をコピーしたり、ほかのアプリに渡したりできないため、ダウンロードだけを用意しています。",
+  "share.note.noCopy": "このブラウザでは、ここから画像をコピーできないため、コピーボタンは表示していません。",
+  "share.note.noSend": "このブラウザでは、ここからほかのアプリに画像を渡せないため、共有ボタンは表示していません。",
+  "share.card.kicker": "AIエージェントで使ったトークン",
+  "share.card.allTime": "全期間",
+  "share.card.range": "{from}〜{to}",
+  "share.card.tokens": {
+    "other": "トークン"
+  },
+  "share.card.tokensCompact": "トークン（{compact}）",
+  "share.card.atLeast": "少なくとも",
+  "share.card.reachLabel": "1トークン1 cmで、一本の線に印刷した長さ",
+  "share.card.empty": "この期間のトークンの記録はありません。",
+  "share.card.start": "線はキーボードを離れたばかりです。",
+  "share.card.next": {
+    "other": "次の目的地：{stage}（あと{tokens}トークン）"
+  },
+  "share.card.end": "地図上のすべての目的地を通過しました。",
+  "share.card.you": "現在地",
+  "share.card.logScale": "対数目盛",
+  "share.card.models": "よく使ったモデル",
+  "share.card.tools": "よく使ったエージェント",
+  "share.card.unknownModel": "名前のないモデル",
+  "share.card.outOf": "全{n}種類",
+  "share.card.under": "{value}未満",
+  "share.card.bestDay": "最も使った日",
+  "share.card.streak": "最長連続日数",
+  "share.card.activeDays": "使用日数",
+  "share.card.activeOf": "{days}間のうち",
+  "share.card.from": "{date}から",
+  "share.card.stamps": "スタンプ",
+  "share.card.stampsCount": "{total}個中{n}個",
+  "share.card.stampBy": "{date}までに",
+  "share.card.nextTag": "次",
+  "share.card.rank.top": "上位{percent}",
+  "share.card.rank.label": "30日間の使用量、AIエージェントの使用量を共有している人の中で",
+  "share.card.rank.range": "想定範囲：{lo}〜{hi}",
+  "share.card.rank.basis.prior": "公開された数値からの推定",
+  "share.card.rank.basis.blend": "公開された数値と共有データからの推定",
+  "share.card.rank.basis.empirical": "参加者が共有したデータに基づく値",
+  "share.card.tagline": "1トークン ≈ 印刷した文字1 cm",
+  "share.axis.desk": "机",
+  "share.axis.city": "街",
+  "share.axis.earth": "地球",
+  "share.axis.moon": "月",
+  "share.axis.sun": "太陽",
+  "share.axis.star": "最も近い恒星",
+  "share.axis.galaxy": "銀河",
+  "share.axis.universe": "宇宙",
+  "share.far.desk": {
+    "other": "机を{n}回横切る長さ"
+  },
+  "share.far.room": {
+    "other": "部屋を{n}回横切る長さ"
+  },
+  "share.far.home": {
+    "other": "家を{n}回横切る長さ"
+  },
+  "share.far.street": {
+    "other": "家の前の通りを{n}回通り抜ける長さ"
+  },
+  "share.far.neighbourhood": {
+    "other": "近所を{n}回横切る距離"
+  },
+  "share.far.town": {
+    "other": "小さな町を{n}回横切る距離"
+  },
+  "share.far.city": {
+    "other": "大都市を{n}回横切る距離"
+  },
+  "share.far.metro": {
+    "other": "大都市圏を{n}回横切る距離"
+  },
+  "share.far.country": {
+    "other": "一つの国を{n}回縦断する距離"
+  },
+  "share.far.continent": {
+    "other": "大陸を{n}回横断する距離"
+  },
+  "share.far.earth-diameter": {
+    "other": "地球の直径の{n}倍の長さ"
+  },
+  "share.far.earth-circumference": {
+    "other": "地球を{n}周する距離"
+  },
+  "share.far.moon": {
+    "other": "月まで{n}回分の距離"
+  },
+  "share.far.venus": {
+    "other": "金星の軌道まで{n}回分の距離"
+  },
+  "share.far.mars": {
+    "other": "火星の軌道まで{n}回分の距離"
+  },
+  "share.far.sun": {
+    "other": "太陽まで{n}回分の距離"
+  },
+  "share.far.jupiter": {
+    "other": "木星の軌道まで{n}回分の距離"
+  },
+  "share.far.saturn": {
+    "other": "土星の軌道まで{n}回分の距離"
+  },
+  "share.far.uranus": {
+    "other": "天王星の軌道まで{n}回分の距離"
+  },
+  "share.far.neptune": {
+    "other": "海王星の軌道まで{n}回分の距離"
+  },
+  "share.far.light-day": {
+    "other": "光でも{n}日かかる距離"
+  },
+  "share.far.oort": {
+    "other": "オールトの雲まで{n}回分の距離"
+  },
+  "share.far.light-year": {
+    "other": "光でも{n}年かかる距離"
+  },
+  "share.far.karman": {
+    "other": "宇宙が始まる高さまで{n}回分の距離"
+  },
+  "share.far.iss": {
+    "other": "宇宙ステーションまで{n}回分の距離"
+  },
+  "share.far.l2": {
+    "other": "ウェッブ望遠鏡まで{n}回分の距離"
+  },
+  "share.far.light-minute": {
+    "other": "光でも{n}分かかる距離"
+  },
+  "share.far.solar-system": {
+    "other": "全惑星の軌道を{n}回横切る距離"
+  },
+  "share.far.proxima": {
+    "other": "最も近い恒星まで{n}回分の距離"
+  },
+  "share.link.about": "リンクを作ると、あなたの2026年のトークンの旅がウェブページになります。リンクを知っている人なら誰でも、何もインストールせずに見られます。",
+  "share.link.sends": "公開される内容",
+  "share.link.total": "2026年のトークン合計：{tokens}",
+  "share.link.models": "モデル名とモデルごとのトークン数：{n}件",
+  "share.link.not": "日付、エージェント名、コスト、会話の内容は、このコンピューターの外に出ません。",
+  "share.link.name": "名前（任意）",
+  "share.link.nameHint": "空欄のままなら、名前なしで共有します。",
+  "share.link.nameBad": "使えるのは文字、数字、スペースと - _ ' & · だけで、20文字までです。",
+  "share.link.listed": "「ほかの人のシグナル」にも表示する",
+  "share.link.listedHint": "名前とリンクは表示されません。見えるのは、おおよそのトークン数と、よく使ったモデル（3つまで）だけです。",
+  "share.link.make": "リンクを作成してコピー",
+  "share.link.making": "リンクを作成しています…",
+  "share.link.unsure": "サーバーから応答がなかったため、リンクが公開されたかどうか分かりません。もう一度作成するか、削除できます。",
+  "share.link.address": "共有リンク",
+  "share.link.copy": "リンクをコピー",
+  "share.link.send": "ほかのアプリに送る",
+  "share.link.email": "メールで送る",
+  "share.email.make": "自分の旅を作る：{url}",
+  "share.email.source": "ソースコード（GitHub）：{url}",
+  "share.link.open": "開いてみる",
+  "share.link.stale": "今のリンクには{before}トークンと表示されています。このレポートでは{now}トークンです。",
+  "share.link.update": "この数値に更新してコピー",
+  "share.link.save": "変更を保存",
+  "share.link.saved": "変更を保存しました。リンクはそのままです。",
+  "share.link.remove": "リンクを削除",
+  "share.link.removeAsk": "リンクを削除しますか？リンクを受け取った人も、もう開けなくなります。",
+  "share.link.keep": "削除しない",
+  "share.link.removing": "リンクを削除しています…",
+  "share.link.removed": "リンクを削除しました。もう開けません。",
+  "share.link.copied": "リンクをコピーしました。好きな場所に貼り付けてください。",
+  "share.link.copyFail": "リンクを自動でコピーできませんでした。上のアドレスをコピーしてください。",
+  "share.link.error.offline": "サーバーに接続できませんでした。インターネット接続を確認して、もう一度お試しください。",
+  "share.link.error.rate": "リクエストが多すぎます。1分ほど待ってから、もう一度お試しください。",
+  "share.link.error.rejected": "サーバーがこの内容を受け付けませんでした。別の名前をお試しください。",
+  "share.link.error.server": "サーバーに問題が発生しました。少し待ってから、もう一度お試しください。",
+  "share.link.error.storage": "このブラウザに記録を保存できなかったため、リンクは作成していません。作成しても、後で削除できなくなるためです。ChromeかEdgeでお試しください。",
+  "share.image.title": "画像として保存"
+}

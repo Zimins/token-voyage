@@ -1,0 +1,23 @@
+{
+  "shell.title": "Token Voyage",
+  "shell.modes": "表示モード",
+  "shell.mode.story": "ストーリー",
+  "shell.mode.explore": "探索",
+  "shell.mode.passport": "パスポート",
+  "shell.mode.data": "データ",
+  "shell.mode.rank": "ランキング",
+  "shell.scale": "表示半径",
+  "shell.prev": "前のスライド",
+  "shell.next": "次のスライド",
+  "shell.play": "再生",
+  "shell.pause": "一時停止",
+  "shell.language": "言語",
+  "shell.share": "共有",
+  "shell.export": "動画を書き出す",
+  "shell.settings": "設定",
+  "shell.close": "閉じる",
+  "shell.noWebgl": "3D表示にはWebGL 2が必要ですが、このブラウザまたはデバイスでは利用できません。数値はすべてデータ画面で確認できます。",
+  "shell.contextLost": "3D表示が停止しました。ページを再読み込みするか、データ画面で数値を確認してください。",
+  "shell.scaleNow": "表示半径：{distance}",
+  "shell.panelError": "この画面を表示できませんでした。レポートのほかの部分はそのまま使えます。"
+}

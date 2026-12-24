@@ -1,0 +1,13 @@
+{
+  "region.city": "Deine Stadt",
+  "region.pair": "Die andere Stadt",
+  "region.pair.sub": "{height} unter der Linie",
+  "region.drop": "Boden: {height} tiefer",
+  "region.mark.marathon": "Ein Marathon",
+  "region.fact.city": "Diese Stadt ist erfunden und misst etwa {width} im Durchmesser. Token Voyage liest nur deine Zeitzone, nie deinen Standort, und zeichnet deshalb eine Beispielstadt dort, wo deine wäre.",
+  "region.fact.pair": "Die Linie ist gerade und die Erde ist rund. Nach {distance} liegt der Boden durch die Krümmung schon {height} unter der Linie.",
+  "region.fact.drop": "{distance} von deiner Tastatur entfernt liegt der Boden {height} unter der Linie. Die Linie bleibt gerade, während sich die Erde wegkrümmt.",
+  "region.fact.marathon": "Ein Marathon ist {length} lang. Diese Marke hat deine Linie {tokens} Tokens von deiner Tastatur entfernt passiert.",
+  "region.fact.pairAhead": "Die Erde ist rund und die Linie ist gerade. Eine Linie, die bis hierher reicht, also {distance}, wäre hier {height} über dem Boden.",
+  "region.source": "Token Voyage: ein Beispielland, erzeugt aus einem festen Startwert, keine Karte"
+}

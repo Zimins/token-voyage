@@ -1,0 +1,10 @@
+{
+  "home.home": "Chez vous",
+  "home.homeFact": "Une maison de plain-pied ordinaire, large de {width}. Le rapport ne connaît pas votre vrai logement : celle-ci en tient lieu.",
+  "home.wall": "Hors de la maison",
+  "home.wallFact": "La ligne sort de la maison à {distance} de l’écran : {tokens} tokens, soit environ {pages} pages de livre de poche.",
+  "home.gate": "Portail du jardin",
+  "home.gateFact": "Au portail du jardin, la ligne mesure {distance} : {tokens} tokens, soit environ {pages} pages de livre de poche.",
+  "home.sourceTypical": "une maison type, pas votre adresse",
+  "home.sourcePages": "un ordre de grandeur pour de la prose anglaise"
+}

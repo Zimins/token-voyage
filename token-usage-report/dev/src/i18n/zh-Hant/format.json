@@ -1,0 +1,14 @@
+{
+  "format.ly": {
+    "other": "{n}光年"
+  },
+  "format.lyShort": "{n}光年",
+  "format.ld": {
+    "other": "{n}光日"
+  },
+  "format.ldShort": "{n}光日",
+  "format.big.16": "{n}京",
+  "format.big.20": "{n}垓",
+  "format.big.24": "{n}秭",
+  "format.big.28": "{n}穰"
+}

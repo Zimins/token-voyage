@@ -1,0 +1,191 @@
+{
+  "share.title": "Bagikan",
+  "share.about": "Gambar ini menampilkan total token Anda, sejauh mana garis Anda mencapai, model dan agen teratas Anda, rekor Anda, dan stempel Anda. Tidak ada nama orang, tempat, zona waktu, atau nama proyek, kecuali jika ada di dalam nama model yang Anda buat sendiri.",
+  "share.aboutRank": "Karena Anda ikut dalam pemeringkatan, gambar ini juga menampilkan persentil Anda beserta kisaran kemungkinannya.",
+  "share.size.label": "Ukuran gambar",
+  "share.size.post": "Postingan",
+  "share.size.story": "Story",
+  "share.size.pixels": "{w} × {h} px",
+  "share.preview.alt": "Kartu ringkasan ({ratio}). {summary}",
+  "share.download": "Unduh PNG",
+  "share.copy": "Salin gambar",
+  "share.send": "Bagikan…",
+  "share.done.download": "Disimpan sebagai {file}",
+  "share.done.copy": "Gambar ada di papan klip.",
+  "share.fail.copy": "Browser ini tidak mengizinkan penyalinan. Unduh saja PNG-nya.",
+  "share.fail.send": "Gagal membagikan. Unduh saja PNG-nya.",
+  "share.fail.render": "Gambar tidak dapat dibuat di browser ini.",
+  "share.note.downloadOnly": "Browser ini tidak dapat menyalin gambar atau meneruskannya ke aplikasi lain dari sini, jadi gambarnya disediakan sebagai unduhan.",
+  "share.note.noCopy": "Browser ini tidak dapat menyalin gambar dari sini, jadi tombol itu tidak ditampilkan.",
+  "share.note.noSend": "Browser ini tidak dapat meneruskan gambar ke aplikasi lain dari sini, jadi tombol itu tidak ditampilkan.",
+  "share.card.kicker": "Token yang dipakai bersama agen AI",
+  "share.card.allTime": "Sepanjang waktu",
+  "share.card.range": "{from} – {to}",
+  "share.card.tokens": {
+    "other": "token"
+  },
+  "share.card.tokensCompact": "token ({compact})",
+  "share.card.atLeast": "Setidaknya",
+  "share.card.reachLabel": "Dicetak menjadi satu garis teks, 1 cm per token",
+  "share.card.empty": "Tidak ada token yang tercatat untuk periode ini.",
+  "share.card.start": "Garisnya baru saja meninggalkan keyboard.",
+  "share.card.next": {
+    "other": "Perhentian berikutnya: {stage} ({tokens} token lagi)"
+  },
+  "share.card.end": "Semua perhentian di peta sudah terlewati.",
+  "share.card.you": "Anda di sini",
+  "share.card.logScale": "Skala log",
+  "share.card.models": "Model teratas",
+  "share.card.tools": "Agen teratas",
+  "share.card.unknownModel": "Model tanpa nama",
+  "share.card.outOf": "dari {n}",
+  "share.card.under": "di bawah {value}",
+  "share.card.bestDay": "Hari tersibuk",
+  "share.card.streak": "Rentetan terpanjang",
+  "share.card.activeDays": "Hari aktif",
+  "share.card.activeOf": "dalam rentang {days}",
+  "share.card.from": "sejak {date}",
+  "share.card.stamps": "Stempel",
+  "share.card.stampsCount": "{n} dari {total}",
+  "share.card.stampBy": "paling lambat {date}",
+  "share.card.nextTag": "Berikutnya",
+  "share.card.rank.top": "{percent} teratas",
+  "share.card.rank.label": "Pemakaian 30 hari, di antara orang yang membagikan pemakaian agen AI mereka",
+  "share.card.rank.range": "Kemungkinan besar: {lo} – {hi}",
+  "share.card.rank.basis.prior": "Perkiraan dari angka publik",
+  "share.card.rank.basis.blend": "Perkiraan dari angka publik dan data yang dibagikan",
+  "share.card.rank.basis.empirical": "Dari data yang dibagikan orang-orang",
+  "share.card.tagline": "1 token ≈ 1 cm teks cetak",
+  "share.axis.desk": "Meja",
+  "share.axis.city": "Kota",
+  "share.axis.earth": "Bumi",
+  "share.axis.moon": "Bulan",
+  "share.axis.sun": "Matahari",
+  "share.axis.star": "Bintang terdekat",
+  "share.axis.galaxy": "Galaksi",
+  "share.axis.universe": "Semesta",
+  "share.far.desk": {
+    "other": "Cukup panjang untuk melintasi meja Anda {n} kali"
+  },
+  "share.far.room": {
+    "other": "Cukup panjang untuk melintasi kamar {n} kali"
+  },
+  "share.far.home": {
+    "other": "Cukup panjang untuk melintasi rumah Anda {n} kali"
+  },
+  "share.far.street": {
+    "other": "Cukup panjang untuk menyusuri jalan rumah Anda {n} kali"
+  },
+  "share.far.neighbourhood": {
+    "other": "Cukup panjang untuk melintasi sebuah lingkungan {n} kali"
+  },
+  "share.far.town": {
+    "other": "Cukup panjang untuk melintasi kota kecil {n} kali"
+  },
+  "share.far.city": {
+    "other": "Cukup panjang untuk melintasi kota besar {n} kali"
+  },
+  "share.far.metro": {
+    "other": "Cukup panjang untuk melintasi wilayah metropolitan {n} kali"
+  },
+  "share.far.country": {
+    "other": "Cukup panjang untuk menyusuri sebuah negara {n} kali"
+  },
+  "share.far.continent": {
+    "other": "Cukup panjang untuk melintasi sebuah benua {n} kali"
+  },
+  "share.far.earth-diameter": {
+    "other": "{n} kali diameter Bumi"
+  },
+  "share.far.earth-circumference": {
+    "other": "Cukup panjang untuk mengelilingi Bumi {n} kali"
+  },
+  "share.far.moon": {
+    "other": "Cukup panjang untuk mencapai Bulan {n} kali"
+  },
+  "share.far.venus": {
+    "other": "Cukup panjang untuk mencapai orbit Venus {n} kali"
+  },
+  "share.far.mars": {
+    "other": "Cukup panjang untuk mencapai orbit Mars {n} kali"
+  },
+  "share.far.sun": {
+    "other": "Cukup panjang untuk mencapai Matahari {n} kali"
+  },
+  "share.far.jupiter": {
+    "other": "Cukup panjang untuk mencapai orbit Jupiter {n} kali"
+  },
+  "share.far.saturn": {
+    "other": "Cukup panjang untuk mencapai orbit Saturnus {n} kali"
+  },
+  "share.far.uranus": {
+    "other": "Cukup panjang untuk mencapai orbit Uranus {n} kali"
+  },
+  "share.far.neptune": {
+    "other": "Cukup panjang untuk mencapai orbit Neptunus {n} kali"
+  },
+  "share.far.light-day": {
+    "other": "Begitu jauh sampai cahaya perlu {n} hari untuk menempuhnya"
+  },
+  "share.far.oort": {
+    "other": "Cukup panjang untuk mencapai Awan Oort {n} kali"
+  },
+  "share.far.light-year": {
+    "other": "Begitu jauh sampai cahaya perlu {n} tahun untuk menempuhnya"
+  },
+  "share.far.karman": {
+    "other": "Cukup panjang untuk mencapai batas luar angkasa {n} kali"
+  },
+  "share.far.iss": {
+    "other": "Cukup panjang untuk mencapai stasiun luar angkasa {n} kali"
+  },
+  "share.far.l2": {
+    "other": "Cukup panjang untuk mencapai Teleskop Webb {n} kali"
+  },
+  "share.far.light-minute": {
+    "other": "Begitu jauh sampai cahaya perlu {n} menit untuk menempuhnya"
+  },
+  "share.far.solar-system": {
+    "other": "Cukup panjang untuk melintasi orbit semua planet {n} kali"
+  },
+  "share.far.proxima": {
+    "other": "Cukup panjang untuk mencapai bintang terdekat {n} kali"
+  },
+  "share.link.about": "Tautan menampilkan perjalanan token 2026 Anda di sebuah halaman web. Siapa pun yang punya tautannya bisa menonton tanpa memasang apa pun.",
+  "share.link.sends": "Yang diunggah",
+  "share.link.total": "Total token 2026 Anda: {tokens}",
+  "share.link.models": "Nama model dengan jumlah token masing-masing: {n} model",
+  "share.link.not": "Tanggal, nama agen, biaya, dan percakapan tetap berada di komputer ini.",
+  "share.link.name": "Nama (opsional)",
+  "share.link.nameHint": "Kosongkan untuk berbagi tanpa nama.",
+  "share.link.nameBad": "Gunakan hanya huruf, angka, spasi, dan - _ ' & ·, paling banyak 20 karakter.",
+  "share.link.listed": "Tampilkan saya juga di “Sinyal dari orang lain”",
+  "share.link.listedHint": "Tanpa nama dan tautan Anda: hanya jumlah token yang dibulatkan dan paling banyak tiga model teratas Anda.",
+  "share.link.make": "Buat dan salin tautan",
+  "share.link.making": "Membuat tautan…",
+  "share.link.unsure": "Server tidak menjawab, jadi tidak pasti apakah tautannya sudah aktif. Anda bisa membuatnya lagi atau menghapusnya.",
+  "share.link.address": "Tautan berbagi",
+  "share.link.copy": "Salin tautan",
+  "share.link.send": "Kirim ke aplikasi lain",
+  "share.link.email": "Kirim lewat email",
+  "share.email.make": "Buat perjalanan Anda sendiri: {url}",
+  "share.email.source": "Kode sumber (GitHub): {url}",
+  "share.link.open": "Buka tautan",
+  "share.link.stale": "Tautan saat ini menampilkan {before} token. Laporan ini berisi {now} token.",
+  "share.link.update": "Perbarui angka dan salin",
+  "share.link.save": "Simpan perubahan",
+  "share.link.saved": "Perubahan disimpan. Tautannya tetap sama.",
+  "share.link.remove": "Hapus tautan",
+  "share.link.removeAsk": "Hapus tautan? Orang yang memilikinya tidak akan bisa membukanya lagi.",
+  "share.link.keep": "Pertahankan",
+  "share.link.removing": "Menghapus tautan…",
+  "share.link.removed": "Tautan dihapus dan tidak bisa dibuka lagi.",
+  "share.link.copied": "Tautan disalin. Tempelkan di mana saja.",
+  "share.link.copyFail": "Tautan tidak bisa disalin secara otomatis. Salin alamat di atas.",
+  "share.link.error.offline": "Server tidak dapat dihubungi. Periksa koneksi internet Anda dan coba lagi.",
+  "share.link.error.rate": "Terlalu banyak permintaan. Coba lagi dalam satu menit.",
+  "share.link.error.rejected": "Server tidak menerima data ini. Coba nama lain.",
+  "share.link.error.server": "Server mengalami masalah. Coba lagi beberapa saat lagi.",
+  "share.link.error.storage": "Browser ini tidak dapat menyimpan catatannya, jadi tidak ada tautan yang dibuat: Anda tidak akan bisa menghapusnya nanti. Coba Chrome atau Edge.",
+  "share.image.title": "Simpan sebagai gambar"
+}

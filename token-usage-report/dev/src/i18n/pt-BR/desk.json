@@ -1,0 +1,11 @@
+{
+  "desk.computer": "Seu computador",
+  "desk.computerFact": "A linha começa aqui: cada token que você usa é impresso como {length} de texto.",
+  "desk.keys": "Teclado",
+  "desk.keysFact": "Um token tem cerca de {characters} caracteres. Impresso em fonte de {points} pontos, equivale a {length} de texto.",
+  "desk.edge": "Borda da mesa",
+  "desk.edgeFact": "A linha sai da mesa a {distance} da tela: até ali vão os primeiros {tokens} tokens.",
+  "desk.sourceLine": "a escala que este relatório usa",
+  "desk.sourceToken": "uma regra aproximada para texto em inglês com letra do tamanho de máquina de escrever",
+  "desk.sourceTypical": "uma mesa típica, não uma medida da sua"
+}

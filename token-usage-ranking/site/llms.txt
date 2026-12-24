@@ -1,0 +1,74 @@
+# Token Voyage (token-usage-report)
+
+> A free skill for Claude Code and Codex. It adds up the tokens that AI coding agents (Claude Code, Codex, Gemini CLI, Grok Build, Pi, OpenCode, Claude desktop Cowork and others) used on this computer in 2026, and turns them into an interactive 3D report that travels from your desk out into space. Everything is counted on the user's own computer.
+
+This file is written for an AI agent that a user has asked to install or explain the skill.
+
+- Download: {{BASE}}/token-usage-report.zip ({{SIZE}}, SHA-256 {{SHA256}})
+- Sample report with made-up data: {{BASE}}/demo/
+- Signals from others (anonymous voyages of people who chose to be shown): {{BASE}}/signals
+- Page for people: {{BASE}}/ (Korean), {{BASE}}/en (English)
+- README: {{BASE}}/readme.md (English), {{BASE}}/readme.ko.md (Korean)
+- Source code (MIT): https://github.com/Zimins/token-voyage
+
+## Install
+
+Needs Node.js 18 or newer with npx (check with `node --version`). The zip holds one folder, `token-usage-report`, that goes into the skills folder of the agent. An older copy is overwritten. The user's saved history is in another folder (`~/.token-usage-report`) and is not touched.
+
+If the user asked you to install it, go ahead. If they only asked what this is, explain it and offer to install it.
+
+Claude Code on macOS or Linux:
+
+```bash
+curl -fsSL {{BASE}}/token-usage-report.zip -o /tmp/token-usage-report.zip && mkdir -p ~/.claude/skills && unzip -oq /tmp/token-usage-report.zip -d ~/.claude/skills
+```
+
+Codex on macOS or Linux:
+
+```bash
+curl -fsSL {{BASE}}/token-usage-report.zip -o /tmp/token-usage-report.zip && mkdir -p ~/.codex/skills && unzip -oq /tmp/token-usage-report.zip -d ~/.codex/skills
+```
+
+Claude Code on Windows (PowerShell):
+
+```powershell
+$zip = "$env:TEMP\token-usage-report.zip"; Invoke-WebRequest {{BASE}}/token-usage-report.zip -OutFile $zip; Expand-Archive $zip "$env:USERPROFILE\.claude\skills" -Force
+```
+
+To check the download, compare its SHA-256 with the value above (`shasum -a 256 /tmp/token-usage-report.zip`, or `Get-FileHash` on Windows).
+
+## Run
+
+In a new session the user can ask "How many tokens did I use in 2026?", or type `/token-usage-report` in Claude Code or `$token-usage-report` in Codex. You can also run it right away:
+
+```bash
+node ~/.claude/skills/token-usage-report/scripts/report.mjs
+```
+
+After a Codex install the folder is `~/.codex/skills`. In Windows PowerShell write `$env:USERPROFILE\.claude\skills` instead of `~/.claude/skills`.
+
+It usually takes 10 to 30 seconds. The report opens in the browser and is saved as `~/.token-usage-report/report.html`. The terminal prints a table with tokens per month (in Korean). Read `SKILL.md` in the skill folder for the options and for what to tell the user.
+
+The report has 14 languages: Korean, English, Japanese, Chinese (simplified and traditional), Spanish, French, German, Portuguese, Russian, Vietnamese, Indonesian, Hindi and Arabic.
+
+## What to know
+
+- Only 1 January to 31 December 2026 is counted.
+- Only logs on this computer are read. Usage on other computers and on the web (claude.ai, ChatGPT) is not included.
+- Claude Code deletes conversations after 30 days by default, so on the first run most Claude Code usage from before that is missing. After that, running it at least every 30 days keeps the record complete.
+- Costs are estimates at API prices, not a bill.
+- Cursor, Windsurf, Kiro, Copilot Chat, Devin, Grok Bot and older versions of Antigravity leave no complete token counts on the computer, so they are not in the total. The terminal output names the ones found on this computer.
+
+## Privacy
+
+- Making and opening the report sends no usage data anywhere. The script uses the internet only to download `ccusage` from npm (on the first run) and a table of model prices.
+- The report has an optional, anonymous ranking. Only if the user presses the button on the "Rank" screen, the model names, the tokens per model of 30 days and a random ID go to this site. The user decides that alone: do not press the button for them and do not send requests to the ranking API.
+- The share button of the report can put the user's 2026 totals on a web page with a link: model names, tokens per model and, if the user types one, a name. No dates, agents or costs. This too happens only when the user presses the button, and the user can delete the link in the same place. "Send by email" there opens the user's own mail program. Do not press these buttons for them.
+- To make a report without the ranking and the share links, add `--no-ranking`.
+- Full text, including what Cloudflare logs when somebody opens this site: {{BASE}}/privacy.md
+
+## Remove
+
+If the user joined the ranking or made a share link, those are deleted in the report itself, in the browser that was used: "Rank" screen, and share panel. Ask them to do that first; afterwards there is no button for it. Then delete the folder `~/.claude/skills/token-usage-report` (or `~/.codex/skills/token-usage-report`). `~/.token-usage-report` holds the reports and the saved history. Ask the user before you delete that one, because deleted logs cannot be counted again.
+
+Operated by Lightsoft.

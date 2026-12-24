@@ -1,0 +1,258 @@
+{
+  "share.title": "Partager",
+  "share.about": "L’image montre votre total de tokens, jusqu’où va votre ligne, vos principaux modèles et agents, vos records et vos tampons. Elle ne montre aucun nom, lieu, fuseau horaire ou nom de projet, sauf à l’intérieur d’un nom de modèle que vous avez inventé vous-même.",
+  "share.aboutRank": "Comme vous participez au classement, elle montre aussi votre percentile avec sa fourchette probable.",
+  "share.size.label": "Taille de l’image",
+  "share.size.post": "Publication",
+  "share.size.story": "Story",
+  "share.size.pixels": "{w} × {h} px",
+  "share.preview.alt": "Carte récapitulative ({ratio}). {summary}",
+  "share.download": "Télécharger en PNG",
+  "share.copy": "Copier l’image",
+  "share.send": "Partager…",
+  "share.done.download": "Enregistré sous {file}",
+  "share.done.copy": "L’image est dans le presse-papiers.",
+  "share.fail.copy": "Ce navigateur n’a pas autorisé la copie. Téléchargez plutôt le PNG.",
+  "share.fail.send": "Le partage n’a pas abouti. Téléchargez plutôt le PNG.",
+  "share.fail.render": "L’image n’a pas pu être créée dans ce navigateur.",
+  "share.note.downloadOnly": "Ce navigateur ne peut ni copier une image ni la transmettre à une autre application depuis cette page : l’image est donc proposée en téléchargement.",
+  "share.note.noCopy": "Ce navigateur ne peut pas copier une image depuis cette page : ce bouton n’est donc pas affiché.",
+  "share.note.noSend": "Ce navigateur ne peut pas transmettre une image à une autre application depuis cette page : ce bouton n’est donc pas affiché.",
+  "share.card.kicker": "Tokens utilisés avec des agents IA",
+  "share.card.allTime": "Depuis le début",
+  "share.card.range": "{from} – {to}",
+  "share.card.tokens": {
+    "one": "token",
+    "other": "tokens"
+  },
+  "share.card.tokensCompact": {
+    "one": "token ({compact})",
+    "other": "tokens ({compact})"
+  },
+  "share.card.atLeast": "Au moins",
+  "share.card.reachLabel": "Imprimés sur une seule ligne de texte, à 1 cm par token",
+  "share.card.empty": "Aucun token n’est enregistré pour cette période.",
+  "share.card.start": "La ligne vient tout juste de quitter le clavier.",
+  "share.card.next": {
+    "one": "Prochaine étape : {stage} (encore {tokens} token)",
+    "many": "Prochaine étape : {stage} (encore {tokens} de tokens)",
+    "other": "Prochaine étape : {stage} (encore {tokens} tokens)"
+  },
+  "share.card.end": "Vous avez franchi toutes les étapes de la carte.",
+  "share.card.you": "Vous êtes ici",
+  "share.card.logScale": "Échelle log",
+  "share.card.models": "Principaux modèles",
+  "share.card.tools": "Principaux agents",
+  "share.card.unknownModel": "Modèle sans nom",
+  "share.card.outOf": "sur {n}",
+  "share.card.under": "moins de {value}",
+  "share.card.bestDay": "Journée record",
+  "share.card.streak": "Plus longue série",
+  "share.card.activeDays": "Jours actifs",
+  "share.card.activeOf": "sur une durée de {days}",
+  "share.card.from": "à partir du {date}",
+  "share.card.stamps": "Tampons",
+  "share.card.stampsCount": "{n} sur {total}",
+  "share.card.stampBy": "{date} ou avant",
+  "share.card.nextTag": "Prochain",
+  "share.card.rank.top": "Top {percent}",
+  "share.card.rank.label": "Utilisation sur 30 jours, parmi les personnes qui partagent leur utilisation d’agents IA",
+  "share.card.rank.range": "Fourchette probable : {lo} – {hi}",
+  "share.card.rank.basis.prior": "Une estimation d’après des chiffres publics",
+  "share.card.rank.basis.blend": "Une estimation d’après des chiffres publics et des données partagées",
+  "share.card.rank.basis.empirical": "D’après les données partagées par les participants",
+  "share.card.tagline": "1 token ≈ 1 cm de texte imprimé",
+  "share.axis.desk": "Bureau",
+  "share.axis.city": "Ville",
+  "share.axis.earth": "Terre",
+  "share.axis.moon": "Lune",
+  "share.axis.sun": "Soleil",
+  "share.axis.star": "Étoile voisine",
+  "share.axis.galaxy": "Galaxie",
+  "share.axis.universe": "Univers",
+  "share.far.desk": {
+    "one": "De quoi traverser votre bureau {n} fois",
+    "many": "De quoi traverser votre bureau {n} de fois",
+    "other": "De quoi traverser votre bureau {n} fois"
+  },
+  "share.far.room": {
+    "one": "De quoi traverser la pièce {n} fois",
+    "many": "De quoi traverser la pièce {n} de fois",
+    "other": "De quoi traverser la pièce {n} fois"
+  },
+  "share.far.home": {
+    "one": "De quoi traverser votre logement {n} fois",
+    "many": "De quoi traverser votre logement {n} de fois",
+    "other": "De quoi traverser votre logement {n} fois"
+  },
+  "share.far.street": {
+    "one": "De quoi parcourir {n} fois toute votre rue",
+    "many": "De quoi parcourir {n} de fois toute votre rue",
+    "other": "De quoi parcourir {n} fois toute votre rue"
+  },
+  "share.far.neighbourhood": {
+    "one": "De quoi traverser le quartier {n} fois",
+    "many": "De quoi traverser le quartier {n} de fois",
+    "other": "De quoi traverser le quartier {n} fois"
+  },
+  "share.far.town": {
+    "one": "De quoi traverser une petite ville {n} fois",
+    "many": "De quoi traverser une petite ville {n} de fois",
+    "other": "De quoi traverser une petite ville {n} fois"
+  },
+  "share.far.city": {
+    "one": "De quoi traverser une grande ville {n} fois",
+    "many": "De quoi traverser une grande ville {n} de fois",
+    "other": "De quoi traverser une grande ville {n} fois"
+  },
+  "share.far.metro": {
+    "one": "De quoi traverser une métropole {n} fois",
+    "many": "De quoi traverser une métropole {n} de fois",
+    "other": "De quoi traverser une métropole {n} fois"
+  },
+  "share.far.country": {
+    "one": "De quoi parcourir {n} fois un pays dans toute sa longueur",
+    "many": "De quoi parcourir {n} de fois un pays dans toute sa longueur",
+    "other": "De quoi parcourir {n} fois un pays dans toute sa longueur"
+  },
+  "share.far.continent": {
+    "one": "De quoi traverser un continent {n} fois",
+    "many": "De quoi traverser un continent {n} de fois",
+    "other": "De quoi traverser un continent {n} fois"
+  },
+  "share.far.earth-diameter": {
+    "one": "{n} fois le diamètre de la Terre",
+    "many": "{n} de fois le diamètre de la Terre",
+    "other": "{n} fois le diamètre de la Terre"
+  },
+  "share.far.earth-circumference": {
+    "one": "De quoi faire {n} fois le tour de la Terre",
+    "many": "De quoi faire {n} de fois le tour de la Terre",
+    "other": "De quoi faire {n} fois le tour de la Terre"
+  },
+  "share.far.moon": {
+    "one": "De quoi atteindre la Lune {n} fois",
+    "many": "De quoi atteindre la Lune {n} de fois",
+    "other": "De quoi atteindre la Lune {n} fois"
+  },
+  "share.far.venus": {
+    "one": "De quoi atteindre l’orbite de Vénus {n} fois",
+    "many": "De quoi atteindre l’orbite de Vénus {n} de fois",
+    "other": "De quoi atteindre l’orbite de Vénus {n} fois"
+  },
+  "share.far.mars": {
+    "one": "De quoi atteindre l’orbite de Mars {n} fois",
+    "many": "De quoi atteindre l’orbite de Mars {n} de fois",
+    "other": "De quoi atteindre l’orbite de Mars {n} fois"
+  },
+  "share.far.sun": {
+    "one": "De quoi atteindre le Soleil {n} fois",
+    "many": "De quoi atteindre le Soleil {n} de fois",
+    "other": "De quoi atteindre le Soleil {n} fois"
+  },
+  "share.far.jupiter": {
+    "one": "De quoi atteindre l’orbite de Jupiter {n} fois",
+    "many": "De quoi atteindre l’orbite de Jupiter {n} de fois",
+    "other": "De quoi atteindre l’orbite de Jupiter {n} fois"
+  },
+  "share.far.saturn": {
+    "one": "De quoi atteindre l’orbite de Saturne {n} fois",
+    "many": "De quoi atteindre l’orbite de Saturne {n} de fois",
+    "other": "De quoi atteindre l’orbite de Saturne {n} fois"
+  },
+  "share.far.uranus": {
+    "one": "De quoi atteindre l’orbite d’Uranus {n} fois",
+    "many": "De quoi atteindre l’orbite d’Uranus {n} de fois",
+    "other": "De quoi atteindre l’orbite d’Uranus {n} fois"
+  },
+  "share.far.neptune": {
+    "one": "De quoi atteindre l’orbite de Neptune {n} fois",
+    "many": "De quoi atteindre l’orbite de Neptune {n} de fois",
+    "other": "De quoi atteindre l’orbite de Neptune {n} fois"
+  },
+  "share.far.light-day": {
+    "one": "Si loin que la lumière met {n} jour à parcourir cette distance",
+    "many": "Si loin que la lumière met {n} de jours à parcourir cette distance",
+    "other": "Si loin que la lumière met {n} jours à parcourir cette distance"
+  },
+  "share.far.oort": {
+    "one": "De quoi atteindre le nuage d’Oort {n} fois",
+    "many": "De quoi atteindre le nuage d’Oort {n} de fois",
+    "other": "De quoi atteindre le nuage d’Oort {n} fois"
+  },
+  "share.far.light-year": {
+    "one": "Si loin que la lumière met {n} an à parcourir cette distance",
+    "many": "Si loin que la lumière met {n} d’années à parcourir cette distance",
+    "other": "Si loin que la lumière met {n} ans à parcourir cette distance"
+  },
+  "share.far.karman": {
+    "one": "De quoi atteindre le bord de l’espace {n} fois",
+    "many": "De quoi atteindre le bord de l’espace {n} de fois",
+    "other": "De quoi atteindre le bord de l’espace {n} fois"
+  },
+  "share.far.iss": {
+    "one": "De quoi atteindre la Station spatiale {n} fois",
+    "many": "De quoi atteindre la Station spatiale {n} de fois",
+    "other": "De quoi atteindre la Station spatiale {n} fois"
+  },
+  "share.far.l2": {
+    "one": "De quoi atteindre le télescope Webb {n} fois",
+    "many": "De quoi atteindre le télescope Webb {n} de fois",
+    "other": "De quoi atteindre le télescope Webb {n} fois"
+  },
+  "share.far.light-minute": {
+    "one": "Si loin que la lumière met {n} minute à parcourir cette distance",
+    "many": "Si loin que la lumière met {n} de minutes à parcourir cette distance",
+    "other": "Si loin que la lumière met {n} minutes à parcourir cette distance"
+  },
+  "share.far.solar-system": {
+    "one": "De quoi traverser {n} fois les orbites de toutes les planètes",
+    "many": "De quoi traverser {n} de fois les orbites de toutes les planètes",
+    "other": "De quoi traverser {n} fois les orbites de toutes les planètes"
+  },
+  "share.far.proxima": {
+    "one": "De quoi atteindre l’étoile la plus proche {n} fois",
+    "many": "De quoi atteindre l’étoile la plus proche {n} de fois",
+    "other": "De quoi atteindre l’étoile la plus proche {n} fois"
+  },
+  "share.link.about": "Un lien met votre voyage de tokens 2026 sur une page web. Toute personne qui a le lien peut le regarder sans rien installer.",
+  "share.link.sends": "Ce qui est mis en ligne",
+  "share.link.total": "Votre total de tokens en 2026 : {tokens}",
+  "share.link.models": {
+    "one": "Noms des modèles et leurs tokens : {n}",
+    "other": "Noms des modèles et leurs tokens : {n}"
+  },
+  "share.link.not": "Les dates, les noms des agents, les coûts et les conversations restent sur cet ordinateur.",
+  "share.link.name": "Nom (facultatif)",
+  "share.link.nameHint": "Laissez vide pour partager sans nom.",
+  "share.link.nameBad": "Utilisez uniquement des lettres, des chiffres, des espaces et - _ ' & ·, 20 caractères au maximum.",
+  "share.link.listed": "M’afficher aussi dans « Signaux des autres »",
+  "share.link.listedHint": "Sans votre nom ni votre lien : seulement un nombre de tokens arrondi et jusqu’à trois de vos principaux modèles.",
+  "share.link.make": "Créer et copier le lien",
+  "share.link.making": "Création du lien…",
+  "share.link.unsure": "Le serveur n’a pas répondu : impossible de savoir si le lien est en ligne. Vous pouvez le créer à nouveau ou le supprimer.",
+  "share.link.address": "Lien de partage",
+  "share.link.copy": "Copier le lien",
+  "share.link.send": "Envoyer vers une autre application",
+  "share.link.email": "Envoyer par e-mail",
+  "share.email.make": "Créez votre propre voyage : {url}",
+  "share.email.source": "Code source (GitHub) : {url}",
+  "share.link.open": "Ouvrir le lien",
+  "share.link.stale": "Le lien affiche actuellement {before} tokens. Ce rapport en compte {now}.",
+  "share.link.update": "Mettre à jour les chiffres et copier",
+  "share.link.save": "Enregistrer les modifications",
+  "share.link.saved": "Modifications enregistrées. Le lien reste le même.",
+  "share.link.remove": "Supprimer le lien",
+  "share.link.removeAsk": "Supprimer le lien ? Les personnes qui l’ont ne pourront plus l’ouvrir.",
+  "share.link.keep": "Le garder",
+  "share.link.removing": "Suppression du lien…",
+  "share.link.removed": "Lien supprimé. Il ne s’ouvre plus.",
+  "share.link.copied": "Lien copié. Collez-le où vous voulez.",
+  "share.link.copyFail": "Le lien n’a pas pu être copié automatiquement. Copiez l’adresse ci-dessus.",
+  "share.link.error.offline": "Le serveur est injoignable. Vérifiez votre connexion Internet et réessayez.",
+  "share.link.error.rate": "Trop de requêtes. Réessayez dans une minute.",
+  "share.link.error.rejected": "Le serveur n’a pas accepté ces données. Essayez un autre nom.",
+  "share.link.error.server": "Le serveur a rencontré un problème. Réessayez dans un moment.",
+  "share.link.error.storage": "Ce navigateur n’a pas pu enregistrer les informations du lien. Aucun lien n’a donc été créé : vous ne pourriez pas le supprimer plus tard. Essayez avec Chrome ou Edge.",
+  "share.image.title": "Enregistrer en image"
+}

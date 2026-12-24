@@ -1,0 +1,10 @@
+{
+  "home.home": "Zuhause",
+  "home.homeFact": "Ein typisches eingeschossiges Haus, {width} breit. Der Bericht kennt dein echtes Zuhause nicht, deshalb steht dieses Haus stellvertretend dafür.",
+  "home.wall": "Aus dem Haus",
+  "home.wallFact": "{distance} vom Bildschirm entfernt verlässt die Linie das Haus: {tokens} Tokens, etwa {pages} Taschenbuchseiten.",
+  "home.gate": "Gartentor",
+  "home.gateFact": "Am Gartentor ist die Linie {distance} lang: {tokens} Tokens, etwa {pages} Taschenbuchseiten.",
+  "home.sourceTypical": "ein Beispielhaus, nicht deine Adresse",
+  "home.sourcePages": "eine Faustregel für englische Prosa"
+}

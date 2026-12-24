@@ -1,0 +1,228 @@
+{
+  "share.title": "Teilen",
+  "share.about": "Das Bild zeigt deine Token-Summe, wie weit deine Linie reicht, deine Top-Modelle und Top-Agenten, deine Rekorde und deine Stempel. Es zeigt keinen Namen, keinen Ort, keine Zeitzone und keinen Projektnamen, außer in einem Modellnamen, den du selbst vergeben hast.",
+  "share.aboutRank": "Weil du beim Ranking mitmachst, zeigt es auch deinen Prozentrang mit seiner wahrscheinlichen Spanne.",
+  "share.size.label": "Bildgröße",
+  "share.size.post": "Beitrag",
+  "share.size.story": "Story",
+  "share.size.pixels": "{w} × {h} px",
+  "share.preview.alt": "Übersichtskarte ({ratio}). {summary}",
+  "share.download": "PNG herunterladen",
+  "share.copy": "Bild kopieren",
+  "share.send": "Teilen …",
+  "share.done.download": "Gespeichert als {file}",
+  "share.done.copy": "Das Bild ist in der Zwischenablage.",
+  "share.fail.copy": "Dieser Browser hat das Kopieren nicht erlaubt. Lade stattdessen das PNG herunter.",
+  "share.fail.send": "Das Teilen hat nicht geklappt. Lade stattdessen das PNG herunter.",
+  "share.fail.render": "Das Bild konnte in diesem Browser nicht erstellt werden.",
+  "share.note.downloadOnly": "Dieser Browser kann von hier aus kein Bild kopieren oder an eine andere App übergeben. Deshalb gibt es das Bild als Download.",
+  "share.note.noCopy": "Dieser Browser kann von hier aus kein Bild kopieren. Deshalb fehlt diese Schaltfläche.",
+  "share.note.noSend": "Dieser Browser kann von hier aus kein Bild an eine andere App übergeben. Deshalb fehlt diese Schaltfläche.",
+  "share.card.kicker": "Mit KI-Agenten verbrauchte Tokens",
+  "share.card.allTime": "Gesamt",
+  "share.card.range": "{from} – {to}",
+  "share.card.tokens": {
+    "one": "Token",
+    "other": "Tokens"
+  },
+  "share.card.tokensCompact": {
+    "one": "Token ({compact})",
+    "other": "Tokens ({compact})"
+  },
+  "share.card.atLeast": "Mindestens",
+  "share.card.reachLabel": "Gedruckt als eine einzige Zeile Text, 1 cm pro Token",
+  "share.card.empty": "Für diesen Zeitraum sind keine Tokens erfasst.",
+  "share.card.start": "Die Linie hat die Tastatur gerade erst verlassen.",
+  "share.card.next": {
+    "one": "Nächste Station: {stage} (noch {tokens} Token)",
+    "other": "Nächste Station: {stage} (noch {tokens} Tokens)"
+  },
+  "share.card.end": "Du hast alle Stationen der Karte passiert.",
+  "share.card.you": "Du bist hier",
+  "share.card.logScale": "Log. Skala",
+  "share.card.models": "Top-Modelle",
+  "share.card.tools": "Top-Agenten",
+  "share.card.unknownModel": "Modell ohne Namen",
+  "share.card.outOf": "von {n}",
+  "share.card.under": "unter {value}",
+  "share.card.bestDay": "Rekordtag",
+  "share.card.streak": "Längste Serie",
+  "share.card.activeDays": "Aktive Tage",
+  "share.card.activeOf": "Zeitspanne: {days}",
+  "share.card.from": "ab {date}",
+  "share.card.stamps": "Stempel",
+  "share.card.stampsCount": "{n} von {total}",
+  "share.card.stampBy": "spätestens {date}",
+  "share.card.nextTag": "Als Nächstes",
+  "share.card.rank.top": "Top {percent}",
+  "share.card.rank.label": "Nutzung über 30 Tage, unter Menschen, die ihre Nutzung von KI-Agenten teilen",
+  "share.card.rank.range": "Wahrscheinliche Spanne: {lo} – {hi}",
+  "share.card.rank.basis.prior": "Eine Schätzung aus öffentlichen Zahlen",
+  "share.card.rank.basis.blend": "Eine Schätzung aus öffentlichen Zahlen und geteilten Daten",
+  "share.card.rank.basis.empirical": "Aus den Daten, die Teilnehmende geteilt haben",
+  "share.card.tagline": "1 Token ≈ 1 cm gedruckter Text",
+  "share.axis.desk": "Schreibtisch",
+  "share.axis.city": "Stadt",
+  "share.axis.earth": "Erde",
+  "share.axis.moon": "Mond",
+  "share.axis.sun": "Sonne",
+  "share.axis.star": "Nächster Stern",
+  "share.axis.galaxy": "Galaxie",
+  "share.axis.universe": "Universum",
+  "share.far.desk": {
+    "one": "Reicht einmal quer über deinen Schreibtisch",
+    "other": "Reicht {n}-mal quer über deinen Schreibtisch"
+  },
+  "share.far.room": {
+    "one": "Reicht einmal quer durch das Zimmer",
+    "other": "Reicht {n}-mal quer durch das Zimmer"
+  },
+  "share.far.home": {
+    "one": "Reicht einmal quer durch dein Zuhause",
+    "other": "Reicht {n}-mal quer durch dein Zuhause"
+  },
+  "share.far.street": {
+    "one": "Reicht einmal deine ganze Straße entlang",
+    "other": "Reicht {n}-mal deine ganze Straße entlang"
+  },
+  "share.far.neighbourhood": {
+    "one": "Reicht einmal quer durch das Viertel",
+    "other": "Reicht {n}-mal quer durch das Viertel"
+  },
+  "share.far.town": {
+    "one": "Reicht einmal quer durch eine Kleinstadt",
+    "other": "Reicht {n}-mal quer durch eine Kleinstadt"
+  },
+  "share.far.city": {
+    "one": "Reicht einmal quer durch eine Großstadt",
+    "other": "Reicht {n}-mal quer durch eine Großstadt"
+  },
+  "share.far.metro": {
+    "one": "Reicht einmal quer durch eine Metropolregion",
+    "other": "Reicht {n}-mal quer durch eine Metropolregion"
+  },
+  "share.far.country": {
+    "one": "Reicht einmal der Länge nach durch ein Land",
+    "other": "Reicht {n}-mal der Länge nach durch ein Land"
+  },
+  "share.far.continent": {
+    "one": "Reicht einmal quer durch einen Kontinent",
+    "other": "Reicht {n}-mal quer durch einen Kontinent"
+  },
+  "share.far.earth-diameter": {
+    "one": "So lang wie der Durchmesser der Erde",
+    "other": "{n}-mal so lang wie der Durchmesser der Erde"
+  },
+  "share.far.earth-circumference": {
+    "one": "Reicht einmal um die Erde",
+    "other": "Reicht {n}-mal um die Erde"
+  },
+  "share.far.moon": {
+    "one": "Reicht einmal bis zum Mond",
+    "other": "Reicht {n}-mal bis zum Mond"
+  },
+  "share.far.venus": {
+    "one": "Reicht einmal bis zur Umlaufbahn der Venus",
+    "other": "Reicht {n}-mal bis zur Umlaufbahn der Venus"
+  },
+  "share.far.mars": {
+    "one": "Reicht einmal bis zur Umlaufbahn des Mars",
+    "other": "Reicht {n}-mal bis zur Umlaufbahn des Mars"
+  },
+  "share.far.sun": {
+    "one": "Reicht einmal bis zur Sonne",
+    "other": "Reicht {n}-mal bis zur Sonne"
+  },
+  "share.far.jupiter": {
+    "one": "Reicht einmal bis zur Umlaufbahn des Jupiters",
+    "other": "Reicht {n}-mal bis zur Umlaufbahn des Jupiters"
+  },
+  "share.far.saturn": {
+    "one": "Reicht einmal bis zur Umlaufbahn des Saturns",
+    "other": "Reicht {n}-mal bis zur Umlaufbahn des Saturns"
+  },
+  "share.far.uranus": {
+    "one": "Reicht einmal bis zur Umlaufbahn des Uranus",
+    "other": "Reicht {n}-mal bis zur Umlaufbahn des Uranus"
+  },
+  "share.far.neptune": {
+    "one": "Reicht einmal bis zur Umlaufbahn des Neptuns",
+    "other": "Reicht {n}-mal bis zur Umlaufbahn des Neptuns"
+  },
+  "share.far.light-day": {
+    "one": "So weit, dass Licht dafür einen ganzen Tag braucht",
+    "other": "So weit, dass Licht dafür {n} Tage braucht"
+  },
+  "share.far.oort": {
+    "one": "Reicht einmal bis zur Oortschen Wolke",
+    "other": "Reicht {n}-mal bis zur Oortschen Wolke"
+  },
+  "share.far.light-year": {
+    "one": "So weit, dass Licht dafür ein ganzes Jahr braucht",
+    "other": "So weit, dass Licht dafür {n} Jahre braucht"
+  },
+  "share.far.karman": {
+    "one": "Reicht einmal bis zum Rand des Weltraums",
+    "other": "Reicht {n}-mal bis zum Rand des Weltraums"
+  },
+  "share.far.iss": {
+    "one": "Reicht einmal bis zur Raumstation",
+    "other": "Reicht {n}-mal bis zur Raumstation"
+  },
+  "share.far.l2": {
+    "one": "Reicht einmal bis zum Webb-Teleskop",
+    "other": "Reicht {n}-mal bis zum Webb-Teleskop"
+  },
+  "share.far.light-minute": {
+    "one": "So weit, dass Licht dafür eine ganze Minute braucht",
+    "other": "So weit, dass Licht dafür {n} Minuten braucht"
+  },
+  "share.far.solar-system": {
+    "one": "Reicht einmal quer durch die Umlaufbahnen aller Planeten",
+    "other": "Reicht {n}-mal quer durch die Umlaufbahnen aller Planeten"
+  },
+  "share.far.proxima": {
+    "one": "Reicht einmal bis zum nächsten Stern",
+    "other": "Reicht {n}-mal bis zum nächsten Stern"
+  },
+  "share.link.about": "Ein Link stellt deine Token-Reise 2026 auf eine Webseite. Wer den Link hat, kann sie ansehen, ohne etwas zu installieren.",
+  "share.link.sends": "Das kommt ins Netz",
+  "share.link.total": "Deine Token-Summe 2026: {tokens}",
+  "share.link.models": {
+    "one": "Modellnamen und ihre Tokens: {n} Modell",
+    "other": "Modellnamen und ihre Tokens: {n} Modelle"
+  },
+  "share.link.not": "Datumsangaben, Agentennamen, Kosten und Gespräche bleiben auf diesem Computer.",
+  "share.link.name": "Name (freiwillig)",
+  "share.link.nameHint": "Lass das Feld leer, um ohne Namen zu teilen.",
+  "share.link.nameBad": "Nur Buchstaben, Ziffern, Leerzeichen und - _ ' & · verwenden, höchstens 20 Zeichen.",
+  "share.link.listed": "Mich auch unter „Signale von anderen“ zeigen",
+  "share.link.listedHint": "Ohne deinen Namen und ohne Link: nur eine gerundete Token-Zahl und bis zu drei deiner Top-Modelle.",
+  "share.link.make": "Link erstellen und kopieren",
+  "share.link.making": "Link wird erstellt …",
+  "share.link.unsure": "Der Server hat nicht geantwortet. Deshalb ist nicht sicher, ob der Link online ist. Du kannst ihn noch einmal erstellen oder löschen.",
+  "share.link.address": "Link zum Teilen",
+  "share.link.copy": "Link kopieren",
+  "share.link.send": "An andere App senden",
+  "share.link.email": "Per E-Mail senden",
+  "share.email.make": "Eigene Reise erstellen: {url}",
+  "share.email.source": "Quellcode (GitHub): {url}",
+  "share.link.open": "Link öffnen",
+  "share.link.stale": "Der Link zeigt derzeit {before} Tokens. Dieser Bericht hat {now} Tokens.",
+  "share.link.update": "Zahlen aktualisieren und kopieren",
+  "share.link.save": "Änderungen speichern",
+  "share.link.saved": "Änderungen gespeichert. Der Link bleibt gleich.",
+  "share.link.remove": "Link löschen",
+  "share.link.removeAsk": "Link löschen? Wer ihn hat, kann ihn dann nicht mehr öffnen.",
+  "share.link.keep": "Behalten",
+  "share.link.removing": "Link wird gelöscht …",
+  "share.link.removed": "Link gelöscht. Er lässt sich nicht mehr öffnen.",
+  "share.link.copied": "Link kopiert. Füge ihn ein, wo du möchtest.",
+  "share.link.copyFail": "Der Link konnte nicht automatisch kopiert werden. Kopiere die Adresse oben.",
+  "share.link.error.offline": "Der Server war nicht erreichbar. Prüfe deine Internetverbindung und versuche es noch einmal.",
+  "share.link.error.rate": "Zu viele Anfragen. Versuche es in einer Minute noch einmal.",
+  "share.link.error.rejected": "Der Server hat diese Angaben nicht angenommen. Versuche es mit einem anderen Namen.",
+  "share.link.error.server": "Beim Server gab es ein Problem. Versuche es gleich noch einmal.",
+  "share.link.error.storage": "Dieser Browser konnte die Angaben zum Link nicht speichern. Deshalb wurde kein Link erstellt: Du könntest ihn später nicht löschen. Versuche es mit Chrome oder Edge.",
+  "share.image.title": "Als Bild speichern"
+}

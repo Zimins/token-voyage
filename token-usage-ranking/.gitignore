@@ -1,0 +1,9 @@
+node_modules/
+public/
+src/gen/*
+!src/gen/*.d.ts
+.wrangler/
+worker-configuration.d.ts
+.dev.vars*
+.env*
+*.log

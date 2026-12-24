@@ -1,0 +1,20 @@
+{
+  "earth.home": "You are here",
+  "earth.home.sub": "placed by time zone",
+  "earth.home.subGuessed": "placed by language",
+  "earth.home.fact": "This spot is the main city of your computer's time zone, not your address. The report reads only the time zone, and it never leaves this page.",
+  "earth.home.factGuessed": "Your computer's time zone names no place, so this spot is only a default city for the language of this report. It is not your address, and nothing about your location leaves this page.",
+  "earth.earth": "Earth",
+  "earth.earth.sub": "{diameter} across",
+  "earth.earth.fact": "Earth is {diameter} across. Your line starts on top of it and runs straight, so the round ground falls away beneath it.",
+  "earth.karman": "Kármán line",
+  "earth.karman.fact": "By convention, space begins {altitude} above sea level. A straight line leaves a round planet: {distance} from your desk, your line is already this high.",
+  "earth.iss": "Space Station",
+  "earth.iss.fact": "The International Space Station flies about {altitude} up and circles Earth every {period}. Here it moves {speed} times faster than the real one.",
+  "earth.iss.factStill": "The International Space Station flies about {altitude} up and circles Earth every {period}.",
+  "earth.geostationary": "Geostationary satellites",
+  "earth.geostationary.fact": "At {altitude} above the equator a satellite circles once a day, so it hangs over one spot. Weather and broadcast satellites sit on this ring.",
+  "earth.altitudeSub": "{altitude} up",
+  "earth.altitude": "{distance} above the ground",
+  "earth.altitude.fact": "Your line is straight and Earth is round. At the end of the line, {reach} from your desk, the ground is {distance} below."
+}

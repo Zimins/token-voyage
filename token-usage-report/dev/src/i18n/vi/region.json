@@ -1,0 +1,13 @@
+{
+  "region.city": "Thành phố của bạn",
+  "region.pair": "Thành phố bên kia",
+  "region.pair.sub": "thấp hơn dòng chữ {height}",
+  "region.drop": "Mặt đất: thấp hơn {height}",
+  "region.mark.marathon": "Một chặng marathon",
+  "region.fact.city": "Thành phố này là hư cấu, rộng khoảng {width}. Token Voyage chỉ đọc múi giờ, không bao giờ đọc vị trí của bạn, nên ở chỗ thành phố của bạn báo cáo vẽ một thành phố mẫu.",
+  "region.fact.pair": "Dòng chữ thì thẳng còn Trái Đất thì tròn. Sau {distance}, mặt đất đã cong xuống thấp hơn dòng chữ {height}.",
+  "region.fact.drop": "Cách bàn phím của bạn {distance}, mặt đất thấp hơn dòng chữ {height}. Dòng chữ vẫn thẳng trong khi Trái Đất cong đi.",
+  "region.fact.marathon": "Một chặng marathon dài {length}. Dòng chữ của bạn đã vượt mốc đó ở vị trí cách bàn phím {tokens} token.",
+  "region.fact.pairAhead": "Trái Đất thì tròn còn dòng chữ thì thẳng. Một dòng chữ dài tới tận đây, {distance}, sẽ cao hơn mặt đất ở chỗ này {height}.",
+  "region.source": "Token Voyage: đất nước mẫu được tạo từ một seed cố định, không phải bản đồ"
+}

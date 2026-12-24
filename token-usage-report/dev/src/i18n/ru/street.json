@@ -1,0 +1,12 @@
+{
+  "street.street": "Улица у дома",
+  "street.streetFact": "Ширина каждого участка вдоль улицы — {distance}: чтобы пройти один, строке нужно {tokens} токенов.",
+  "street.park": "Парк",
+  "street.parkFact": "Парк от ворот до ворот — {distance}: чтобы пересечь его, строке нужно {tokens} токенов.",
+  "street.road": "Выход на дорогу",
+  "street.roadFact": "Через {distance} строка доходит до соседней дороги и идёт посередине неё: пока это {tokens} токенов.",
+  "street.walk": "{duration} пешком",
+  "street.walkFact": "Неспешным шагом от вашего стола досюда — {duration}. Это {distance}, или {tokens} токенов строки.",
+  "street.sourceTypical": "условный район, а не карта вашего",
+  "street.sourceWalk": "неторопливый шаг"
+}

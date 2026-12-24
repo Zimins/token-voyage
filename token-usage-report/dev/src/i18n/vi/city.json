@@ -1,0 +1,11 @@
+{
+  "city.downtown": "Trung tâm thành phố",
+  "city.river": "Sông",
+  "city.mark.burj": "Tháp Burj Khalifa đặt nằm",
+  "city.mark.everest": "Núi Everest đặt nằm",
+  "city.fact.downtown": "Thành phố này là hư cấu: thế giới xung quanh chỉ là hình mẫu, không phải bản đồ nơi bạn sống. Tòa tháp cao nhất ở đây cao {height}, bằng chiều dài của dòng chữ {tokens} token.",
+  "city.fact.river": "Ở đây sông rộng khoảng {width}. Một dòng chữ {tokens} token đủ để bắc qua.",
+  "city.fact.burj": "Tòa nhà cao nhất thế giới cao {length}. Nếu đặt nằm dọc theo dòng chữ của bạn, nó sẽ kết thúc ở đây, cách bàn phím {tokens} token.",
+  "city.fact.everest": "Đỉnh Everest cao {length} so với mực nước biển. Nếu đặt nằm dọc theo dòng chữ của bạn, độ cao ấy sẽ kết thúc ở đây, cách bàn phím {tokens} token.",
+  "city.source": "Token Voyage: thành phố mẫu được tạo từ một seed cố định, không phải bản đồ"
+}

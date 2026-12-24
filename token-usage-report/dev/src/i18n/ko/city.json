@@ -1,0 +1,11 @@
+{
+  "city.downtown": "도심",
+  "city.river": "강",
+  "city.mark.burj": "눕혀 놓은 부르즈 할리파",
+  "city.mark.everest": "눕혀 놓은 에베레스트산",
+  "city.fact.downtown": "이 도시는 지어낸 도시입니다. 가까운 세계는 실제로 사는 곳의 지도가 아니라 본보기로 그린 그림입니다. 가장 높은 탑의 높이: {height}. 토큰 {tokens}개를 한 줄로 찍으면 이만한 길이가 됩니다.",
+  "city.fact.river": "이곳의 강폭: 약 {width}. 토큰 {tokens}개를 한 줄로 찍으면 강을 건넙니다.",
+  "city.fact.burj": "세계에서 가장 높은 건물의 높이: {length}. 줄을 따라 눕히면 키보드에서 토큰 {tokens}개째인 이 자리에서 끝납니다.",
+  "city.fact.everest": "에베레스트산 꼭대기의 해발 고도: {length}. 줄을 따라 눕히면 키보드에서 토큰 {tokens}개째인 이 자리에서 끝납니다.",
+  "city.source": "토큰 보이저: 고정된 씨앗에서 만들어 낸 본보기 도시이며 지도가 아닙니다"
+}

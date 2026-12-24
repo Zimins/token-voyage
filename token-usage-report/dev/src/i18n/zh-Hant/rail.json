@@ -1,0 +1,15 @@
+{
+  "rail.label": "高度：視野半徑",
+  "rail.value.about": "{distance}，大約相當於：{stage}",
+  "rail.value.past": "{distance}，已超過：{stage}",
+  "rail.value.short": "{distance}，還不到：{stage}",
+  "rail.near.about": "大約相當於：{stage}",
+  "rail.near.past": "已超過：{stage}",
+  "rail.near.short": "還不到：{stage}",
+  "rail.stageReached": "{distance} · {date}到達",
+  "rail.stageReachedBy": "{distance} · 不晚於{date}到達",
+  "rail.stageNext": "{distance} · 下一站，還差 {tokens} Token",
+  "rail.stageAhead": "{distance} · 尚未到達",
+  "rail.ring": "{tokens} Token · {distance}",
+  "rail.ringEstimate": "約 {tokens} Token · {distance}（估算）"
+}

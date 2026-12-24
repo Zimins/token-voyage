@@ -1,0 +1,11 @@
+{
+  "moon.moon": "Moon",
+  "moon.moon.sub": "{distance} from Earth",
+  "moon.moon.fact": "The Moon is {distance} away on average and {diameter} across. The faint rings on the way are each the size of Earth: about {earths} fit side by side.",
+  "moon.earth": "Earth",
+  "moon.earth.sub": "{diameter} across",
+  "moon.earth.fact": "Earth is {diameter} across. The small ring around it is the geostationary orbit, {altitude} above the equator.",
+  "moon.webb": "Webb telescope",
+  "moon.webb.sub": "{distance} from Earth",
+  "moon.webb.fact": "The James Webb Space Telescope loops around the Sun–Earth L2 point, marked by the small ring. L2 is {distance} from Earth, straight away from the Sun, the way your line points. The loop is about as wide as the Moon's orbit."
+}

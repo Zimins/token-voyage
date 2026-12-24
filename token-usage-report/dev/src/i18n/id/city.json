@@ -1,0 +1,11 @@
+{
+  "city.downtown": "Pusat kota",
+  "city.river": "Sungai",
+  "city.mark.burj": "Burj Khalifa direbahkan",
+  "city.mark.everest": "Gunung Everest direbahkan",
+  "city.fact.downtown": "Kota ini rekaan: dunia di sekitar adalah contoh, bukan peta tempat tinggal Anda. Menara tertingginya setinggi {height}, sama dengan panjang garis {tokens} token.",
+  "city.fact.river": "Lebar sungai di sini sekitar {width}. Garis sepanjang {tokens} token bisa menyeberanginya.",
+  "city.fact.burj": "Tinggi gedung tertinggi di dunia adalah {length}. Jika direbahkan di sepanjang garis Anda, ujungnya ada di sini, {tokens} token dari keyboard Anda.",
+  "city.fact.everest": "Puncak Gunung Everest berada {length} di atas permukaan laut. Jika direbahkan di sepanjang garis Anda, ketinggian itu berakhir di sini, {tokens} token dari keyboard Anda.",
+  "city.source": "Token Voyage: kota contoh yang dibuat dari seed tetap, bukan peta"
+}

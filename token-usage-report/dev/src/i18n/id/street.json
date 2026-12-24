@@ -1,0 +1,12 @@
+{
+  "street.street": "Jalan di depan rumah",
+  "street.streetFact": "Setiap taman di sepanjang jalan ini lebarnya {distance}: garis perlu {tokens} token untuk melewati satu taman.",
+  "street.park": "Taman kota",
+  "street.parkFact": "Dari gerbang ke gerbang, lebar taman kota ini {distance}: garis perlu {tokens} token untuk menyeberanginya.",
+  "street.road": "Ke jalan raya",
+  "street.roadFact": "Setelah {distance}, garis mencapai jalan berikutnya dan menyusuri bagian tengahnya: {tokens} token sejauh ini.",
+  "street.walk": "{duration} jalan kaki",
+  "street.walkFact": "Dengan langkah santai, tempat ini {duration} dari meja Anda: {distance}, atau garis sepanjang {tokens} token.",
+  "street.sourceTypical": "lingkungan contoh, bukan peta lingkungan Anda",
+  "street.sourceWalk": "kecepatan jalan kaki yang santai"
+}

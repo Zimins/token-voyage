@@ -1,0 +1,36 @@
+{
+  "signals.meta.title": "Token-Signale von anderen",
+  "signals.meta.text": "Wie weit reichten die KI-Tokens anderer Menschen im Jahr 2026? Reise zwischen Schreibtisch und Weltall hin und her und finde ihre Signale.",
+  "signals.title": "Signale von anderen",
+  "signals.loading": "Suche nach Signalen …",
+  "signals.count": {
+    "one": "{n} Signal gefunden.",
+    "other": "{n} Signale gefunden."
+  },
+  "signals.empty": "Noch keine öffentlichen Signale. Sie erscheinen hier, wenn jemand im eigenen Bericht einen Link erstellt und sich unter „Signale von anderen“ zeigen lässt.",
+  "signals.error": "Die Signale konnten nicht geladen werden.",
+  "signals.retry": "Noch einmal versuchen",
+  "signals.list": "Liste",
+  "signals.kind": "Signal von jemand anderem",
+  "signals.name": {
+    "one": "Etwa {tokens} Token",
+    "other": "Etwa {tokens} Tokens"
+  },
+  "signals.fact": "Bei 1 cm pro Token sind das {distance}.",
+  "signals.models": "Top-Modelle: {models}",
+  "signals.go": "Zu diesem Signal",
+  "signals.note": "Hier erscheinen nur Menschen, die das selbst gewählt haben. Namen gibt es nicht, die Token-Zahlen sind gerundet, und die Richtung hat keine Bedeutung.",
+  "signals.home": "Zu den Signalen",
+  "signals.homeTitle": "Dorthin, wo die meisten Signale sind",
+  "signals.guide": "Jeder leuchtende Punkt ist das Signal eines Menschen. Scrolle, um zwischen Schreibtisch und Weltall zu reisen, und klicke auf einen Punkt, um mehr zu erfahren.",
+  "signals.guideTouch": "Jeder leuchtende Punkt ist das Signal eines Menschen. Wische nach oben oder unten, um zwischen Schreibtisch und Weltall zu reisen, und tippe auf einen Punkt, um mehr zu erfahren.",
+  "signals.hint.swipe": "Mit einem Finger nach oben oder unten wischen, um zu reisen, zur Seite, um dich umzusehen",
+  "signals.hint.keys": "Tastatur: + und − zoomen, die Pfeiltasten drehen die Ansicht, 0 führt zurück zu den meisten Signalen",
+  "signals.view.here": {
+    "one": "{n} Signal in dieser Ansicht",
+    "other": "{n} Signale in dieser Ansicht"
+  },
+  "signals.view.beyond": "Die Signale sind weiter draußen",
+  "signals.view.within": "Alle Signale liegen viel weiter innen",
+  "signals.view.none": "Hier gibt es keine Signale"
+}

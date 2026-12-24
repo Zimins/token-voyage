@@ -1,0 +1,41 @@
+/* 패널 틀과 패널 안에서 함께 쓰는 부품. 엔진 담당 파일이다(동결).
+   틀: .tv-panels(자리) · .panel(.panel--side 옆 서랍 · .panel--wide 넓은 서랍 / .panel--full 모드 화면) · .panel__head · __title · __close · __body · __text · __note · __error
+   부품: .stats · .stat(__value · __label · --wide) · .table(.num) · .swatch · .field(--inline · __label · __control · __check) */
+.tv-panels { position: absolute; inset: 0; pointer-events: none; z-index: var(--z-panel); }
+.panel { position: absolute; pointer-events: auto; overflow: auto; overscroll-behavior: contain; outline: none; }
+.panel--side { top: calc(var(--bar-h) + 4px); inset-inline-end: 12px; width: min(380px, calc(100% - 24px)); max-height: calc(100% - var(--bar-h) - var(--tabbar-h) - 20px); z-index: 2; /* 모드 화면 위에 겹친다 */
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); box-shadow: 0 18px 50px rgba(0, 0, 0, 0.5); }
+.panel--wide { width: min(440px, calc(100% - 24px)); } /* 그림이 주인공인 서랍 */
+.panel--full { top: var(--bar-h); inset-inline: 0; bottom: var(--tabbar-h); z-index: 1; background: var(--bg); } /* 불투명: 뒤의 라벨이 비치면 읽기 어렵다 */
+.panel__head { position: sticky; top: 0; z-index: 1; /* 스크롤되는 내용의 겹친 요소보다 위 */ display: flex; align-items: center; gap: 8px; min-height: 56px; padding: 12px 12px 8px 18px; background: inherit; }
+[dir="rtl"] .panel__head { padding: 12px 18px 8px 12px; }
+.panel--full .panel__head, .panel--full .panel__body { max-width: 920px; margin-inline: auto; }
+.panel--full .panel__head { background: var(--bg); }
+.panel__title { margin: 0; flex: 1; font-size: 17px; font-weight: 700; }
+.panel__body { padding: 4px 18px 20px; }
+.panel__text { margin: 0 0 14px; color: var(--fg); max-width: 60ch; }
+.panel__note { margin: 14px 0 0; font-size: 13px; color: var(--muted); max-width: 60ch; }
+.panel__error { margin: 8px 0 0; padding: 12px 14px; border: 1px solid rgba(255, 180, 94, 0.5); border-radius: var(--radius); color: var(--amber); max-width: 60ch; }
+
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin: 0 0 20px; }
+.stat { display: flex; flex-direction: column; padding: 14px 16px; border: 1px solid var(--border); border-radius: var(--radius); background: rgba(255, 255, 255, 0.03); }
+.stat__value { margin: 0; font-size: clamp(17px, 4.6vw, 24px); font-weight: 700; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+.stat__label { font-size: 12px; color: var(--muted); }
+.stat--wide { max-width: 420px; margin-bottom: 8px; }
+
+/* 표 */
+.table { width: 100%; border-collapse: collapse; font-size: 14px; }
+.table caption { padding: 0 0 8px; font-weight: 700; font-size: 15px; }
+.table th, .table td { padding: 8px 10px; text-align: start; border-bottom: 1px solid var(--border); font-weight: 400; }
+.table thead th { font-size: 12px; color: var(--muted); font-weight: 600; }
+.table .num { text-align: end; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.table tbody th { overflow-wrap: anywhere; }
+.swatch { display: inline-block; width: 9px; height: 9px; margin-inline-end: 8px; border-radius: 2px; }
+
+/* 입력 한 줄: 이름표 + 컨트롤 */
+.field { display: grid; gap: 4px; margin: 0 0 12px; }
+.field--inline { display: flex; align-items: center; gap: 10px; }
+.field__label { font-size: 13px; color: var(--muted); }
+.field--inline .field__label { color: var(--fg); }
+.field__control { height: 38px; padding: 0 10px; border: 1px solid var(--border); border-radius: 10px; background: var(--surface-solid); color: var(--fg); }
+.field__check { width: 18px; height: 18px; accent-color: var(--line-glow); }

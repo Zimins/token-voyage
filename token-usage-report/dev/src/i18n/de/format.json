@@ -1,0 +1,38 @@
+{
+  "format.ly": {
+    "one": "{n} Lichtjahr",
+    "other": "{n} Lichtjahre"
+  },
+  "format.lyShort": {
+    "one": "{n} Lj",
+    "other": "{n} Lj"
+  },
+  "format.ld": {
+    "one": "{n} Lichttag",
+    "other": "{n} Lichttage"
+  },
+  "format.ldShort": {
+    "one": "{n} Lt",
+    "other": "{n} Lt"
+  },
+  "format.big.15": {
+    "one": "{n} Billiarde",
+    "other": "{n} Billiarden"
+  },
+  "format.big.18": {
+    "one": "{n} Trillion",
+    "other": "{n} Trillionen"
+  },
+  "format.big.21": {
+    "one": "{n} Trilliarde",
+    "other": "{n} Trilliarden"
+  },
+  "format.big.24": {
+    "one": "{n} Quadrillion",
+    "other": "{n} Quadrillionen"
+  },
+  "format.big.27": {
+    "one": "{n} Quadrilliarde",
+    "other": "{n} Quadrilliarden"
+  }
+}

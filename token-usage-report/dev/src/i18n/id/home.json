@@ -1,0 +1,10 @@
+{
+  "home.home": "Rumah",
+  "home.homeFact": "Rumah satu lantai pada umumnya, lebarnya {width}. Laporan ini tidak tahu rumah Anda yang sebenarnya, jadi rumah ini menggantikannya.",
+  "home.wall": "Keluar rumah",
+  "home.wallFact": "Garis keluar dari rumah pada jarak {distance} dari layar: {tokens} token, sekitar {pages} halaman buku saku.",
+  "home.gate": "Gerbang taman",
+  "home.gateFact": "Di gerbang taman, panjang garis {distance}: {tokens} token, sekitar {pages} halaman buku saku.",
+  "home.sourceTypical": "rumah contoh, bukan alamat Anda",
+  "home.sourcePages": "patokan kasar untuk prosa bahasa Inggris"
+}
