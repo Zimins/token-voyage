@@ -79,7 +79,8 @@ const state = (page) => page.evaluate(() => {
   const drag = await state(page);
   check('끌기: 둘러본다(한계 안에서)', drag.yaw !== 0 && drag.pitch !== 0 && Math.abs(drag.yaw) <= 1.6 && drag.posePitch >= 0.06 && drag.posePitch <= 1.48, `yaw=${drag.yaw.toFixed(2)} pitch=${drag.posePitch.toFixed(2)}`);
   await page.click('.explore__home');
-  await page.waitForTimeout(3300); // 멀리서 돌아올 때는 최대 4초까지 난다 (여기서는 약 2.8초)
+  // 멀리서 돌아올 때는 최대 4초까지 난다 (여기서는 약 2.8초). GPU 가 없는 CI 는 프레임이 적어 더 걸리므로, 정한 시간이 아니라 도착을 기다린다.
+  await page.waitForFunction(() => { const { app } = window.__voyage; return Math.abs(app.engine.view.log - app.journey.viewLog) < 0.001; }, null, { timeout: 30000 }).catch(() => {});
   const home = await state(page);
   check('제자리 단추: 내 도달 거리로 돌아온다', near(home.log, home.viewLog, 0.01) && home.yaw === 0, `log=${home.log.toFixed(3)}`);
 
