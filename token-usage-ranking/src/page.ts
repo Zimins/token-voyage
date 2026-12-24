@@ -95,7 +95,7 @@ ${app ? html`<script type="application/json" id="data">${new Html(JSON.stringify
     "Content-Language": meta.lang,
     "Content-Security-Policy": POLICY,
     // Asked for every time: a deleted link must not open from a cache.
-    "Cache-Control": "private, no-cache",
+    "Cache-Control": "private, no-cache, no-transform", // no-transform: Cloudflare must not add its analytics script
     Vary: "Accept-Language",
     ...SAFE,
     ...(page.index ? {} : NOINDEX),

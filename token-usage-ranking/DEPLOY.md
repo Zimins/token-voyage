@@ -30,9 +30,11 @@ curl -sS "$BASE/v1/shares" -H "Authorization: Bearer $KEY" -d '{"name":null,"lis
 curl -sS "$BASE/s/<id>?l=ko" | grep -o '<meta property="og:[^>]*>'          # title, text and picture
 curl -sS -o /dev/null -w '%{http_code} %{content_type}\n' "$BASE/s/<id>/og.jpg?l=ko"   # 200 image/jpeg
 curl -sS -w '%{http_code}\n' -X DELETE "$BASE/v1/shares" -H "Authorization: Bearer $KEY"   # 204, and the page is gone
-curl -sSi "$BASE/" | grep -iE 'set-cookie|cloudflareinsights|cdn-cgi'       # nothing
+curl -sSi "$BASE/" -H 'Accept: text/html' -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36' | grep -iE 'set-cookie|cloudflareinsights|cdn-cgi'   # nothing
 ```
 
+- Cloudflare adds its Web Analytics script to pages when that is on for the domain, but only for real browsers. PRIVACY.md
+  says there are no visitor analytics, so every HTML answer has `Cache-Control: no-transform`, which stops it.
 - Never edit a migration that was applied: add a new file.
 - `generatedAt` in the answers must be the date of today or yesterday. If it is older, the daily
   job failed: see the Worker's cron events in the Cloudflare dashboard.

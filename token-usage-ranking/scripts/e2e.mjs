@@ -156,6 +156,12 @@ try {
     if (file.startsWith("/app/")) assert.equal(response.headers.get("Cache-Control"), "public, max-age=31536000, immutable", file);
     if (file.endsWith("app.js")) assert.match(await response.text(), /THIRD-PARTY NOTICES/);
   }
+  // Without no-transform Cloudflare may put its analytics script into the pages.
+  for (const page of ["/", "/en", "/privacy", "/en/privacy", "/demo/", "/demo/report", "/signals", path]) {
+    const response = await fetch(base + page);
+    assert.match(response.headers.get("Content-Type"), /^text\/html/, page);
+    assert.match(response.headers.get("Cache-Control"), /\bno-transform\b/, page);
+  }
   await checkPicture(image);
   await checkPicture((await sharedPage("/signals?l=ko")).meta["og:image"]);
 

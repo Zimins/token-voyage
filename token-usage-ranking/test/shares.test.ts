@@ -168,7 +168,7 @@ describe("pages", () => {
     const answer = await call(`GET /s/${id}?l=en`);
     expect(answer.status).toBe(200);
     expect(Object.fromEntries(answer.headers)).toMatchObject({
-      "content-type": "text/html; charset=utf-8", "x-content-type-options": "nosniff", "referrer-policy": "no-referrer", "x-robots-tag": "noindex", "cache-control": "private, no-cache",
+      "content-type": "text/html; charset=utf-8", "x-content-type-options": "nosniff", "referrer-policy": "no-referrer", "x-robots-tag": "noindex", "cache-control": "private, no-cache, no-transform",
     });
     expect(answer.headers.get("Content-Security-Policy")).toMatch(/^default-src 'none'; script-src 'self'; /);
     const text = await answer.text(), meta = metas(text);
