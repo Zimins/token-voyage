@@ -1,0 +1,23 @@
+/* 비밀 손님 (missions/visitors.js). 손님은 오버레이 캔버스에 그린다: 여기 있는 것은 초점이 닿는 단추 · 말풍선 · 탐색 모드 아래 줄의 작은 셈이다.
+   __catch = 손님 자리의 투명한 단추 (마우스와 손가락은 그대로 지나가 무대가 받는다: 휠이 막히지 않는다) · __card = 이름을 말하는 말풍선 · __count = 만난 손님의 수 */
+.visitors__catch { position: absolute; padding: 0; border: 0; border-radius: 18px; background: none; z-index: var(--z-controls); }
+.tv-ui > .visitors__catch, .tv-ui > .visitors__card { pointer-events: none; }
+.visitors__catch:focus-visible { outline: 2px solid var(--focus); outline-offset: 4px; }
+
+.visitors__card { position: absolute; width: max-content; max-width: min(280px, calc(100% - 24px)); padding: 9px 14px 11px; border-radius: 14px; background: var(--surface-solid); border: 1px solid rgba(191, 243, 255, 0.42); box-shadow: 0 10px 34px rgba(0, 0, 0, 0.6); z-index: var(--z-toast); }
+.visitors__card::after { content: ""; position: absolute; left: var(--visitors-tip, 50%); bottom: -7px; width: 12px; height: 12px; margin-left: -6px; background: inherit; border: solid rgba(191, 243, 255, 0.42); border-width: 0 1px 1px 0; transform: rotate(45deg); }
+.visitors__card.is-below::after { bottom: auto; top: -7px; border-width: 1px 0 0 1px; }
+.visitors__card-kicker, .visitors__card-name, .visitors__card-line { margin: 0; }
+.visitors__card-kicker { font-size: 11px; color: var(--line); }
+.visitors__card-name { font-size: 15px; font-weight: 700; line-height: 1.35; }
+.visitors__card-line { margin-top: 3px; font-size: 13px; line-height: 1.5; color: #c3ccd9; }
+
+.visitors__count { display: inline-flex; align-items: center; gap: 3px; height: 28px; margin-inline-start: 2px; padding-inline: 8px 7px; border-inline-start: 1px solid var(--border); font-size: 11.5px; font-variant-numeric: tabular-nums; color: var(--muted); white-space: nowrap; }
+.visitors__count .icon { width: 13px; height: 13px; flex: none; color: var(--line); }
+
+html[data-mode="story"] .tv-stage.visitors-over { cursor: pointer; }
+/* 좁은 화면의 조작부는 폭이 꽉 찬다: 셈은 바로 위, 레일의 손잡이를 가리지 않는 곳에 얹는다. 설명 카드가 열리면 그 뒤로 다 들어가고, 목록이나 안내가 떠 있으면 비킨다 */
+@media (max-width: 720px) {
+  html[data-sheet] .visitors__count { visibility: hidden; }
+  .visitors__count { position: absolute; inset-inline-end: calc(var(--rail-w) - 4px); bottom: calc(100% + 5px); height: 20px; margin: 0; padding: 0 7px 0 5px; border: 0; border-radius: 10px; background: rgba(5, 6, 10, 0.66); font-size: 11px; }
+}

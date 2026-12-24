@@ -30,7 +30,7 @@ function make(payload, lang) {
 }
 
 // 웹 페이지에 나오지 않는 화면
-const ELSEWHERE = /^(data|passport|rank|export|share|web)\./;
+const ELSEWHERE = /^((data|passport|rank|export|share|web)\.|missions\.(guests\.|riddle\.|m\.\w+\.text|toast\.all|reward\.|reset\.|crew\.(label|check|note|bad|none|join|joinHint|found|go)$))/; // missions: 여권 끝의 구획
 // 주인을 부르는 말이 있어도 되는 글
 const FINE = {
   'cosmos.here': '보는 사람도 우리은하 안에 있다', 'galaxy.here': '보는 사람도 태양계에 있다', 'stars.fact.orionNebula': '누구나 맨눈으로 본다', 'stars.fact.deneb': '누구나 맨눈으로 본다',

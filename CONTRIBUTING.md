@@ -28,6 +28,20 @@ The server runs locally without a Cloudflare account.
 - **A model name.** The server knows public model names from `token-usage-ranking/src/names.ts`; unknown ones become `other`.
 - **A landmark.** Distances are in `dev/src/data/ladder.js`. Every number needs a source in `dev/SOURCES.md`.
 
+## Join the crew
+
+Everyone whose pull request is merged gets a star with their name in the report, in a constellation near the Sun (explore mode, about 3,000 light-years out). It is optional. To take your place, add one line at the end of `token-usage-report/dev/src/data/crew.json`, in the same pull request or in a later one:
+
+```json
+{ "github": "your-name", "for": "a few words about what you did" }
+```
+
+- The place of a star comes from the order of the list, so please add at the end and leave the others where they are.
+- `github` is your user name without `@`. `for` is public, in Korean or English, at most 80 characters.
+- One line per person. `pnpm test` checks the list.
+
+The star appears with the next version of the report. Type your GitHub name at the very end of the passport and the report finds your star; the name stays in your browser.
+
 ## Rules
 
 - **Never commit real usage data, logs or paths of a computer.** Use the made-up data in `dev/fixtures/`.

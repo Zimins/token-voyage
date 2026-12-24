@@ -2,7 +2,7 @@
 //   app.missions = { state, caught(id), has(id), bump(kind), count(kind), finish(id), done(id), remember(key, value), reset() }
 //     state  { seen: [손님 id…], done: [임무 id…], counts: { kind: n }, notes: { crew: 'GitHub 이름', langs: ['ko'…] } }
 //     caught(id)  손님을 처음 찾았으면 true 를 돌려준다         bump(kind) 센 뒤의 값을 돌려준다        finish(id) 임무를 처음 끝냈으면 true
-//   바뀔 때마다 버스로 'missions' { type: 'caught' | 'count' | 'done' | 'note' | 'reset', id } 를 낸다.
+//   바뀔 때마다 버스로 'missions' { type: 'caught' | 'count' | 'done' | 'note' | 'reset' | 'sync', id } 를 낸다. sync = 다른 탭이 고친 것을 읽어 왔다.
 //   고정 화면(freeze)과 저장할 수 없는 브라우저에서는 기억만 하고 저장하지 않는다.
 import { safeStorage } from '../app.js';
 
@@ -19,13 +19,13 @@ export function readState(text) {
 
 export function createMissions(app, { storage = app.frozen ? null : safeStorage() } = {}) {
   const read = () => { try { return storage?.getItem(STORE_KEY) ?? null; } catch { return null; } };
-  let state = readState(read());
+  let state = readState(read()), ahead = false; // ahead: 저장하지 못한 것이 있다(공간이 찼다). 그동안은 기억하는 쪽이 맞으므로 저장된 것을 다시 읽지 않는다
   // 다른 탭에서 찾은 것을 지우지 않도록, 고치기 전에 저장된 것을 다시 읽는다
   const change = (fn, type, id) => {
-    if (storage) state = readState(read());
+    if (storage && !ahead) state = readState(read());
     const result = fn(state);
     if (result === false) return false;
-    try { storage?.setItem(STORE_KEY, JSON.stringify(state)); } catch { /* 저장하지 못해도 이번에는 기억한다 */ }
+    try { storage?.setItem(STORE_KEY, JSON.stringify(state)); ahead = false; } catch { ahead = true; }
     app.bus.emit('missions', { type, id });
     return result;
   };
@@ -40,6 +40,10 @@ export function createMissions(app, { storage = app.frozen ? null : safeStorage(
     bump: (kind) => change((s) => (s.counts[kind] = (s.counts[kind] ?? 0) + 1), 'count', kind),
     remember: (key, value) => change((s) => { s.notes[key] = value; return true; }, 'note', key),
     reset: () => change((s) => { Object.assign(s, readState(null)); return true; }, 'reset', null),
+    sync() { if (!storage || ahead) return; state = readState(read()); app.bus.emit('missions', { type: 'sync', id: null }); },
   };
 }
-export function init(app) { app.missions = createMissions(app); }
+export function init(app) {
+  app.missions = createMissions(app);
+  window.addEventListener('storage', (e) => { if (e.key === STORE_KEY || e.key === null) app.missions.sync(); });
+}

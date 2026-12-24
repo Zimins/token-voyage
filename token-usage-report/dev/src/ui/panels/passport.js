@@ -8,6 +8,7 @@ import { drawBadge } from '../../passport/badges.art.js';
 import { stageName, stampText, tokensText, historyIncomplete } from '../../passport/stamps.text.js';
 import { badgeText } from '../../passport/badges.text.js';
 import { renderShareCard } from '../share.js';
+import { missionSection } from './missions.js';
 
 const BLEED = 1.16; // 캔버스는 그림보다 조금 크다: 네온 번짐이 가장자리에서 잘리지 않게
 const IGNITE_MS = 1100, STAGGER_MS = 70;
@@ -202,7 +203,8 @@ export function init(app) {
         cardSection.append(picture);
       } else cardSection.append(el('p', { class: 'passport__card-blank', text: t('passport.card.pending') }));
 
-      body.append(el('div', { class: 'passport' }, cover, stampSection, badgeSection, cardSection));
+      const missions = missionSection(app); // 맨 끝의 비밀 임무는 스스로 그리고 스스로 고친다
+      body.append(el('div', { class: 'passport' }, cover, stampSection, badgeSection, cardSection, missions.node));
       paintAll();
 
       // ── 점화: 보이기 시작한 그림부터 차례로. 프레임마다 새로 만드는 것이 없도록 함수와 목록을 미리 둔다.
@@ -238,6 +240,7 @@ export function init(app) {
       const offResize = app.bus.on('resize', paintAll);
 
       return () => {
+        missions.close();
         offResize();
         observer?.disconnect();
         if (raf) cancelAnimationFrame(raf);

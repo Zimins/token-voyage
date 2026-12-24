@@ -1,0 +1,70 @@
+/* 여권 끝의 비밀 임무 (ui/panels/missions.js). 자기 클래스는 .missions · .missions__… 로 시작한다.
+   구획의 머리(제목 · 수 · 설명)는 passport.css 의 .passport__section… 를 그대로 쓰고, 임무의 칸은 배지와 같은 모습이다. */
+.missions__art { display: block; flex: none; aspect-ratio: 1; }
+.missions__art--mark { width: 104px; height: 104px; margin: -6px -2px; }
+.missions__art--guest { width: 92px; height: 92px; }
+
+/* 일곱 손님 */
+.missions__guests { list-style: none; margin: 0; padding: 10px 4px; display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 0; border-block: 1px solid var(--border);
+  background: radial-gradient(70% 120% at 50% 100%, rgba(155, 140, 255, 0.1), rgba(155, 140, 255, 0) 70%); }
+.missions__guest { flex: 0 0 14.28%; display: flex; flex-direction: column; align-items: center; gap: 2px; min-width: 0; text-align: center; }
+.missions__guest-name { padding: 0 2px; font-size: 12px; font-weight: 650; line-height: 1.25; text-wrap: balance; }
+.missions__tally { margin: 8px 0 0; font-size: 13px; color: var(--muted); text-align: center; font-variant-numeric: tabular-nums; }
+.missions__order { margin: 2px 0 0; font-size: 12.5px; color: var(--muted); text-align: center; text-wrap: balance; }
+
+/* 접어 둔 수수께끼 */
+.missions__riddles { margin: 6px 0 0; }
+.missions__summary { width: max-content; max-width: 100%; margin: 0 auto; padding: 8px 14px; border-radius: 10px; font-size: 13.5px; font-weight: 600; color: var(--muted); cursor: pointer; }
+.missions__summary:hover, .missions__riddles[open] > .missions__summary { color: var(--fg); }
+
+/* 임무: 배지와 같은 칸 */
+.missions__cards { list-style: none; margin: 14px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 380px), 1fr)); gap: 10px; }
+.missions__card { display: flex; align-items: center; gap: 10px; min-width: 0; padding: 8px 18px 8px 6px; border: 1px solid var(--border); border-radius: 16px; background: rgba(255, 255, 255, 0.025); }
+[dir="rtl"] .missions__card { padding: 8px 6px 8px 18px; }
+.missions__card--crew:nth-child(odd), .missions__card--voyager { grid-column: 1 / -1; } /* 승무원은 옆자리가 비어 있으면 그 자리에 선다 */
+.missions__card--gold { border-color: rgba(255, 211, 106, 0.55); background: linear-gradient(135deg, rgba(255, 211, 106, 0.11), rgba(255, 255, 255, 0.02) 62%); box-shadow: inset 0 0 26px rgba(255, 211, 106, 0.07); }
+.missions__text { flex: 1; min-width: 0; }
+.missions__name { margin: 0; font-size: 15px; font-weight: 700; }
+.missions__card--gold .missions__name { font-size: 18px; color: var(--gold); }
+.missions__riddle { margin: 0; max-width: 60ch; font-size: 14px; line-height: 1.5; color: var(--muted); text-wrap: pretty; }
+.missions__what { margin: 2px 0 0; max-width: 64ch; font-size: 13.5px; line-height: 1.5; text-wrap: pretty; }
+.missions__have { margin: 4px 0 0; font-size: 12.5px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.missions__meta { margin: 5px 0 0; display: flex; flex-wrap: wrap; align-items: center; gap: 2px 14px; font-size: 12px; line-height: 1.45; color: var(--muted); font-variant-numeric: tabular-nums; }
+.missions__tier { color: var(--fg); font-weight: 600; }
+
+/* 승무원 이름 */
+.missions__crew { margin: 10px 0 0; }
+.missions__form { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; margin: 0; }
+.missions__label { flex: 1 0 100%; }
+.missions__input { flex: 1 1 150px; min-width: 0; max-width: 260px; }
+.missions__button { min-height: 38px; padding: 7px 14px; font-size: 13.5px; font-weight: 600; }
+.missions__said { margin: 7px 0 0; max-width: 62ch; font-size: 13px; line-height: 1.45; color: var(--amber); }
+.missions__note { margin: 6px 0 0; max-width: 66ch; font-size: 12px; line-height: 1.45; color: var(--muted); }
+.missions__found { margin: 0 0 8px; font-size: 14px; font-weight: 600; color: var(--line); }
+.missions__found:focus, .missions__title:focus { outline: none; } /* 낭독기가 읽을 자리일 뿐, 누르는 것이 아니다 */
+.missions__link { display: inline-flex; align-items: center; gap: 5px; padding: 4px 0; color: var(--line); text-underline-offset: 3px; }
+.missions__link .icon { width: 13px; height: 13px; flex: none; }
+
+/* 모두 마친 보상 */
+.missions__shimmer { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 2px 16px; max-width: 460px; margin: 12px 0 0; padding: 10px 0 0; border-top: 1px solid rgba(255, 211, 106, 0.25); }
+.missions__switch-label { font-size: 14px; font-weight: 600; cursor: pointer; }
+.missions__shimmer > .missions__note { grid-column: 1 / -1; margin: 0; }
+
+/* 모두 잊기 */
+.missions__reset { margin: 16px 0 0; }
+.missions__quiet { padding: 6px 0; border: 0; background: none; color: var(--muted); font-size: 13px; text-decoration: underline; text-underline-offset: 3px; }
+.missions__quiet:hover { color: var(--fg); }
+.missions__ask { margin: 0; max-width: 62ch; font-size: 14px; line-height: 1.5; color: var(--amber); }
+.missions__actions { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0 0; }
+
+/* 번역이 빠져 영어로 나온 글이 오른쪽→왼쪽 화면에서 뒤집히지 않게 */
+.missions__guest-name, .missions__name, .missions__meta > span, .missions__link > span, .missions__switch-label { unicode-bidi: plaintext; }
+
+@media (max-width: 720px) {
+  .missions__art--mark { width: 92px; height: 92px; }
+  .missions__art--guest { width: 80px; height: 80px; }
+  .missions__guest { flex-basis: 25%; }
+  .missions__guest-name { padding: 0; font-size: 11px; letter-spacing: -0.02em; } /* 네 칸이라 좁다: 긴 낱말(collectionneur)이 가운데서 끊기지 않게 */
+  .missions__card { padding: 10px 14px 10px 4px; gap: 6px; }
+  .missions__card--crew, .missions__card--gold { align-items: flex-start; }
+}

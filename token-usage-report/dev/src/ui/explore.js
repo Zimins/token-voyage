@@ -199,6 +199,7 @@ export function init(app) {
   };
   const syncGo = () => { factGo.hidden = goLog == null || Math.abs(goLog - engine.view.log) < HERE; };
   function pin(label, layerId, { focus = false, speak = true, opener = null } = {}) {
+    if (label.choose) { label.choose(); setHover(null); opener?.focus({ preventScroll: true }); return; } // 설명 카드가 없는 것: 스스로 답한다 (비밀 손님)
     const data = labelFact(label, t);
     const title = data?.title ?? label.text, body = data?.body ?? ownBody(label);
     pinned = { label, layerId, opener };

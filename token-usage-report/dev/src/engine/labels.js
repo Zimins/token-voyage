@@ -49,7 +49,7 @@ export function createLabels({ app }) {
   const order = [];
   const rects = new Float32Array((MAX_PLACED + MAX_BLOCKERS) * 4);
   const blockers = []; // { id, fn, x, y, w, h, active, broken }
-  const pickers = [];  // { id, fn }
+  const pickers = [];  // { id, fn, row }
   const v = new Vector3();
   let count = 0, placed = 0;
   let fontsDpr = 0, fontsSmall = null, fontsFor = '', fontsGen = 0; const fonts = {}, subFonts = {};
@@ -118,7 +118,8 @@ export function createLabels({ app }) {
     removeBlocker(id) { const i = blockers.findIndex((b) => b.id === id); if (i !== -1) blockers.splice(i, 1); },
     // 이름표 없이 서 있는 것(신호의 점, 숨겨 둔 것)도 누를 수 있게 한다. pick 이 글자를 맞히지 못했을 때 차례로 묻는다.
     //   fn(x, y, pad) → pick 과 같은 모양 { label, layerId, rect, point } | null  (CSS 픽셀). 돌려준 label 의 fact 가 설명 카드가 된다. 같은 id 는 교체된다.
-    addPicker(id, fn) { labels.removePicker(id); pickers.push({ id, fn }); },
+    //   row() → 같은 모양 | null 을 주면 list() 에도 나온다 (맨 앞의 한 줄). 라벨보다 위에 그려진 것이므로 먼저 묻는다.
+    addPicker(id, fn, row = null) { labels.removePicker(id); pickers[row ? 'unshift' : 'push']({ id, fn, row }); },
     removePicker(id) { const i = pickers.findIndex((p) => p.id === id); if (i !== -1) pickers.splice(i, 1); },
     revive() { for (const b of blockers) b.broken = false; },
     // 레이어들에서 라벨을 모아 투영하고 자리를 잡는다.
@@ -236,7 +237,7 @@ export function createLabels({ app }) {
       return near ? describe(near) : null;
     },
     // 지금 보이는 라벨 전부 (우선순위 순). 키보드로 라벨을 옮겨 다니는 UI 가 쓴다. 부를 때마다 새 배열을 만든다: 프레임마다 부르지 말 것.
-    list() { const out = []; for (let i = 0; i < count; i++) if (order[i].shown) out.push(describe(order[i])); return out; },
+    list() { const out = []; for (const p of pickers) { const hit = p.row?.(); if (hit) out.push(hit); } for (let i = 0; i < count; i++) if (order[i].shown) out.push(describe(order[i])); return out; },
     draw(ctx, frame, overlay) {
       const dpr = overlay.dpr, small = frame.size.w < 520;
       ctx.textBaseline = 'middle'; ctx.textAlign = 'left'; ctx.lineJoin = 'round';

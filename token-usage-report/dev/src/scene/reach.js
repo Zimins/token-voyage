@@ -43,7 +43,7 @@ void main() {
 }`;
 const LINE_FRAG = /* glsl */`
 precision highp float;
-uniform float uCell, uFlow, uEnd, uBand, uOpacity;
+uniform float uCell, uFlow, uEnd, uBand, uOpacity, uRainbow;
 uniform vec3 uColor, uGlow;
 varying vec2 vUv;
 float hash(ivec2 p) {
@@ -75,7 +75,8 @@ void main() {
   float fade = smoothstep(0.0, uCell * 3.0, vUv.x) * (1.0 - smoothstep(uEnd - uCell * 2.0, uEnd, vUv.x));
   float a = (core + glow) * fade * uOpacity;
   if (a < 0.003) discard;
-  gl_FragColor = vec4(mix(uGlow, uColor, core / (core + glow + 1e-4)), a);
+  vec3 hue = 0.5 + 0.5 * cos(6.2831853 * (vec3(0.0, 0.67, 0.33) - cx / 52.0)); // 비밀 임무를 모두 마친 보상: 글자와 함께 흐르는 무지개
+  gl_FragColor = vec4(mix(mix(uGlow, hue, uRainbow), mix(uColor, 0.3 + 0.7 * hue, uRainbow), core / (core + glow + 1e-4)), a);
 }`;
 
 const RING_VERT = /* glsl */`
@@ -147,7 +148,7 @@ export function createLayer(app) {
   }
   const lineMat = fade(new ShaderMaterial({
     vertexShader: LINE_VERT, fragmentShader: LINE_FRAG, transparent: true, depthWrite: false, blending: AdditiveBlending,
-    uniforms: { uLen: { value: 1 }, uHalf: { value: 0.01 }, uRef: { value: 3 }, uCell: { value: 0.01 }, uFlow: { value: 0 }, uEnd: { value: 1 }, uBand: { value: BAND }, uOpacity: { value: 1 }, uColor: { value: hexToRgb(THEME.line) }, uGlow: { value: hexToRgb(THEME.lineGlow) } },
+    uniforms: { uLen: { value: 1 }, uHalf: { value: 0.01 }, uRef: { value: 3 }, uCell: { value: 0.01 }, uFlow: { value: 0 }, uEnd: { value: 1 }, uBand: { value: BAND }, uOpacity: { value: 1 }, uRainbow: { value: 0 }, uColor: { value: hexToRgb(THEME.line) }, uGlow: { value: hexToRgb(THEME.lineGlow) } },
   }));
   const line = new Mesh(lineGeo, lineMat); line.frustumCulled = false; line.renderOrder = 1001;
 
@@ -339,6 +340,7 @@ export function createLayer(app) {
       u.uLen.value = len; u.uHalf.value = glyph * BAND; u.uRef.value = ref; u.uCell.value = cell;
       u.uEnd.value = r > LINE_MAX ? 1e9 : r;
       u.uFlow.value = app.reducedMotion ? 0 : (frame.time * FLOW) % 65536;
+      u.uRainbow.value = app.missions?.shimmer && !app.frozen && !app.engine.fixedSize && !app.ui.panelOpen() ? 1 : 0;
 
       // 세로 화면에서는 고리 옆에 긴 이름을 둘 폭이 없어 글자가 가운데(지구 · 내 줄)를 덮는다: 고리의 앞쪽 끝 아래에 단다.
       // 스토리에서는 내 고리 안쪽의 이름도 뺀다 (이미 지난 고리는 beyond 슬라이드의 목록에 있다).

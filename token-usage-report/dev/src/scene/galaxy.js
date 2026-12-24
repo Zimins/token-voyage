@@ -11,6 +11,7 @@ import { rangeFade, smoothstep } from '../util/ease.js';
 import { lineMaterial, segments } from './kit.js';
 import { createCloud } from './galaxy.cloud.js';
 import { ARMS, BAR, DISC_SOURCE, KPC, LANDMARKS, LOCAL_ARM, R0_SOURCE, SGR_A, STAR_COUNT } from './galaxy.data.js';
+import { createCrew } from './galaxy.crew.js';
 import { DISC_RADIUS, MILKY_WAY_GLOW, PITCH_TAN, armRadius, buildMilkyWay, buildNeighbourhood, galaxyFrame, localArmRadius, onSpiral, toLayer } from './galaxy.model.js';
 import { cloudPoints, glowDisc, spriteMaterial, updateSprites } from './galaxy.points.js';
 import { LOCAL_GROUP } from './cosmos.data.js';
@@ -107,7 +108,11 @@ export function createLayer(app) {
       l.sub = l.distanceSub ? fmt.distance(l.m, { digits: 2 }) : l.subKey ? t(l.subKey, { distance: fmt.distance(l.m ?? 0, { digits: 2 }) }) : undefined;
       l.fact.vars = { distance, mass: fmt.compactLong(l.mass ?? 0), low: fmt.compactLong(STAR_COUNT.low), high: fmt.compactLong(STAR_COUNT.high), year: fmt.year('1054') };
     }
+    crew.refresh();
   };
+  // 함께 만든 사람들의 별자리: 탐색 모드에서만 보인다. 라벨은 스스로 켜고 끈다
+  const crew = createCrew(app), all = [...labels, ...crew.labels];
+  object.add(crew.object);
   refresh();
   const off = app.bus.on('lang', refresh);
 
@@ -142,8 +147,10 @@ export function createLayer(app) {
       for (let i = 0; i < labels.length; i++) labels[i].opacity = rangeFade(labels[i].range, log);
       tagLine.material.userData.fadeBase = 0.6 * centreLabel.opacity;
       tagLine.visible = centreLabel.opacity > 0.01;
+      crew.update(frame);
     },
-    labels: () => labels,
+    labels: () => all,
+    crew: crew.find, // 이름 → 그 별의 라벨 (여권의 "내 별 보러 가기")
     dispose() { off(); },
   };
 }

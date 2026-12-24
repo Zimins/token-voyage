@@ -46,6 +46,13 @@ function clipped() {
 }
 const SCREENS = [['explore', 'mode=explore&log=6.9'], ['explore-mid', 'mode=explore&log=14'], ['explore-far', 'mode=explore&log=20'], ['passport', 'mode=passport'], ['data', 'mode=data'], ['rank-off', 'mode=rank'], ['rank-mock', 'mode=rank&rank=mock'], ['rank', 'mode=rank', consentHtml]];
 const DRAWERS = ['share', 'export', 'settings'];
+// 여권 끝의 비밀 임무는 찾은 만큼만 글이 나온다: 처음(수수께끼) → 하나씩 시작함(잘못 적은 이름) → 모두 마침 → 잊을지 물음. 고정 화면이라 아무것도 저장되지 않는다.
+const MISSION_STEPS = {
+  riddles: () => { document.querySelector('.missions__riddles').open = true; },
+  begun: () => { const { missions } = globalThis.__voyage.app; missions.caught('lamp'); missions.bump('signal'); missions.remember('langs', ['ko', 'en']); setTimeout(() => { document.querySelector('.missions__input').value = '-'; document.querySelector('.missions__form').requestSubmit(); }, 60); },
+  done: () => { const { missions } = globalThis.__voyage.app; for (const id of ['hedge', 'roof', 'farside', 'belt', 'proxima', 'between']) missions.caught(id); for (const id of ['signal:10', 'dot', 'trip', 'polyglot', 'voyager']) missions.finish(id); missions.remember('crew', 'Zimins'); },
+  forget: () => { document.querySelector('.missions__quiet').click(); },
+};
 // 그 언어를 쓰는 곳의 브라우저처럼 연다: 거리 단위(km · mi)와 날짜 꼴이 그 지역을 따른다. --locale en-US 로 모두 마일로 볼 수도 있다.
 const REGION = { en: 'en-US', ko: 'ko-KR', ja: 'ja-JP', 'zh-Hans': 'zh-CN', 'zh-Hant': 'zh-TW', es: 'es-ES', fr: 'fr-FR', de: 'de-DE', 'pt-BR': 'pt-BR', ru: 'ru-RU', vi: 'vi-VN', id: 'id-ID', hi: 'hi-IN', ar: 'ar-EG' };
 const forced = opt('--locale', null);
@@ -67,6 +74,8 @@ async function run({ size, lang }) {
   const ids = await page.evaluate(() => globalThis.__voyage.app.director.timeline.slides.map((s) => s.id));
   for (const id of ids) { await page.evaluate((h) => { location.hash = h; }, `lang=${lang}&freeze=1&slide=${id}`); await page.waitForTimeout(180); await look(`story-${id}`); }
   for (const [name, hash, file] of SCREENS) { await open(hash, file); await page.waitForTimeout(250); await look(name); }
+  await open('mode=passport');
+  for (const [name, act] of Object.entries(MISSION_STEPS)) { await page.evaluate(act); await page.waitForTimeout(180); await page.evaluate((block) => document.querySelector('.missions').scrollIntoView({ block }), name === 'done' ? 'start' : 'end'); await page.waitForTimeout(80); await look(`missions-${name}`); }
   await open('st=0');
   for (const id of DRAWERS) {
     await page.evaluate((x) => globalThis.__voyage.app.ui.openPanel(x), id); await page.waitForTimeout(500); await look(id);
