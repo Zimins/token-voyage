@@ -6,14 +6,14 @@
   "web.ogTextStart": "每个 Token 按1厘米计算，就是{distance}。跟着这条线，从书桌一路走向太空。",
   "web.imageAlt": "{amount}，{distance}。显示发光的线到达多远的图片",
   "web.make": "制作自己的旅程",
-  "web.signals": "其他信号",
+  "web.signals": "其他人的信号",
   "web.source": "源代码（GitHub）",
   "web.copied": "已复制此页面的链接。",
   "web.copyFail": "无法复制链接。请从浏览器的地址栏复制地址。",
   "web.gone.title": "这个链接打不开",
-  "web.gone.text": "创建者已将它删除，或者地址有误。",
+  "web.gone.text": "它已被删除，或者地址有误。",
   "web.own.story.intro.title": "把所有 Token 印成一行字。",
-  "web.own.story.intro.note": "一个 Token 印出来约1厘米。这条线从键盘开始。",
+  "web.own.story.intro.note": "Token 是 AI 读写的文字小片段。一个印出来约1厘米。这条线从键盘开始。",
   "web.own.story.total.context": "{period}，总量是",
   "web.own.story.total.contextAtLeast": "{period}，总量至少是",
   "web.own.story.zoom.context": "首尾相接印出来，这条线总长",
@@ -78,5 +78,6 @@
   "web.own.solar.fact.planetStage": "它与太阳的平均距离是{mean}（{au} AU）。NASA 列出的它与地球的最小距离是{min}。它在这条线上的里程碑圆环位于{stage}处，也就是它离地球最近时的平均距离。在图中所画的这一天（{date}），它距地球{now}。",
   "web.own.cosmos.fact.milkyWay": "从这里看，直径约{distance}的整个银河系缩成了一小团光斑。这次旅程中的一切都发生在它里面。",
   "web.own.cosmos.fact.here": "这条线、印出过的每一个 Token，还有整个银河系，都在这一个点里。无论朝哪个方向，可见范围的边缘都距此约{distance}。",
-  "web.own.galaxy.fact.here": "太阳、地球，还有整条 Token 线，都在这一个点上。它距银河系中心{distance}，在银盘里从中心到边缘一半稍多的位置。"
+  "web.own.galaxy.fact.here": "太阳、地球，还有整条 Token 线，都在这一个点上。它距银河系中心{distance}，在银盘里从中心到边缘一半稍多的位置。",
+  "web.privacy": "隐私说明"
 }

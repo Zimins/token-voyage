@@ -23,5 +23,18 @@
   "signals.view.here": "这个画面里有{n}个信号",
   "signals.view.beyond": "信号在更远的地方",
   "signals.view.within": "信号都在更靠里的地方",
-  "signals.view.none": "这附近没有信号"
+  "signals.view.none": "这附近没有信号",
+  "signals.own.desk.computerFact": "这里是起点。所有距离都从这里量起，每个 Token 按{length}计算。",
+  "signals.own.earth.home": "起点",
+  "signals.own.earth.home.fact": "起点是这台设备所设时区的主要城市。这个页面不知道信号来自哪里。时区信息绝不会离开此页面。",
+  "signals.own.earth.home.factGuessed": "起点是此页面所用语言的默认城市。这个页面不知道信号来自哪里。",
+  "signals.own.earth.earth.fact": "地球的直径是{diameter}。距离从地球顶端笔直向外量，所以圆形的地面会在下方渐渐远去。",
+  "signals.own.region.city": "起点所在的城市",
+  "signals.own.moon.webb.fact": "詹姆斯·韦布空间望远镜绕着小圆环标出的日地 L2 点运行。L2 在地球背向太阳的正后方，距地球{distance}。望远镜绕行的环大约和月球轨道一样宽。",
+  "signals.own.solar.sub.earth": "起点",
+  "signals.own.solar.fact.earth": "地球在距太阳{distance}的轨道上运行。这里的每颗行星都画在{date}（春分日）所在的位置。",
+  "signals.own.solar.fact.planetMilestone": "它与太阳的平均距离是{mean}（{au} AU），浅色带表示它离太阳最近到最远的范围。NASA 列出的它与地球的最小距离是{min}：它的里程碑圆环就画在那里，几乎碰到浅色带朝向地球的一侧。在图中所画的这一天（{date}），它距地球{now}。",
+  "signals.own.solar.fact.planetStage": "它与太阳的平均距离是{mean}（{au} AU）。NASA 列出的它与地球的最小距离是{min}。它的里程碑圆环位于{stage}处，也就是它离地球最近时的平均距离。在图中所画的这一天（{date}），它距地球{now}。",
+  "signals.own.cosmos.fact.here": "所有信号、印出过的每一个 Token，还有整个银河系，都在这一个点里。无论朝哪个方向，可见范围的边缘都距此约{distance}。",
+  "signals.own.galaxy.fact.here": "太阳、地球，还有这里的所有信号，都在这一个点上。它距银河系中心{distance}，在银盘里从中心到边缘一半稍多的位置。"
 }

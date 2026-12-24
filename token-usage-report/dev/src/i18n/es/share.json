@@ -71,9 +71,9 @@
   "share.axis.galaxy": "Galaxia",
   "share.axis.universe": "Universo",
   "share.far.desk": {
-    "one": "Suficiente para cruzar tu escritorio",
-    "many": "Suficiente para cruzar tu escritorio {n} de veces",
-    "other": "Suficiente para cruzar tu escritorio {n} veces"
+    "one": "Suficiente para cruzar un escritorio",
+    "many": "Suficiente para cruzar un escritorio {n} de veces",
+    "other": "Suficiente para cruzar un escritorio {n} veces"
   },
   "share.far.room": {
     "one": "Suficiente para cruzar la habitación",
@@ -81,14 +81,14 @@
     "other": "Suficiente para cruzar la habitación {n} veces"
   },
   "share.far.home": {
-    "one": "Suficiente para cruzar tu casa",
-    "many": "Suficiente para cruzar tu casa {n} de veces",
-    "other": "Suficiente para cruzar tu casa {n} veces"
+    "one": "Suficiente para cruzar una casa",
+    "many": "Suficiente para cruzar una casa {n} de veces",
+    "other": "Suficiente para cruzar una casa {n} veces"
   },
   "share.far.street": {
-    "one": "Suficiente para recorrer tu calle de punta a punta",
-    "many": "Suficiente para recorrer tu calle de punta a punta {n} de veces",
-    "other": "Suficiente para recorrer tu calle de punta a punta {n} veces"
+    "one": "Suficiente para recorrer una calle de punta a punta",
+    "many": "Suficiente para recorrer una calle de punta a punta {n} de veces",
+    "other": "Suficiente para recorrer una calle de punta a punta {n} veces"
   },
   "share.far.neighbourhood": {
     "one": "Suficiente para cruzar el barrio",
@@ -230,7 +230,7 @@
   "share.link.listedHint": "Sin tu nombre ni tu enlace: solo un número redondeado de tokens y hasta tres de tus modelos más usados.",
   "share.link.make": "Crear y copiar enlace",
   "share.link.making": "Creando el enlace…",
-  "share.link.unsure": "El servidor no ha respondido, así que no se sabe si el enlace está publicado. Puedes crearlo de nuevo o borrarlo.",
+  "share.link.unsure": "Todavía no se sabe si el enlace se ha creado. Puedes crearlo de nuevo o borrarlo.",
   "share.link.address": "Enlace para compartir",
   "share.link.copy": "Copiar enlace",
   "share.link.send": "Enviar a otra aplicación",
@@ -254,5 +254,6 @@
   "share.link.error.rejected": "El servidor no ha aceptado estos datos. Prueba con otro nombre.",
   "share.link.error.server": "El servidor ha tenido un problema. Inténtalo de nuevo en un momento.",
   "share.link.error.storage": "Este navegador no ha podido guardar el registro, así que no se ha creado ningún enlace: después no podrías borrarlo. Prueba con Chrome o Edge.",
-  "share.image.title": "Guardar como imagen"
+  "share.image.title": "Guardar como imagen",
+  "share.link.error.blocked": "El operador ha cerrado este enlace, así que no se puede volver a abrir. Consultas: contact@lightsoft.dev"
 }

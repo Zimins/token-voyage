@@ -6,14 +6,14 @@
   "web.ogTextStart": "At 1 cm per token, that is {distance}. Follow the line from the desk into space.",
   "web.imageAlt": "{amount}, {distance}. A picture of how far the glowing line reaches",
   "web.make": "Make your own",
-  "web.signals": "Other signals",
+  "web.signals": "Signals from others",
   "web.source": "Source code (GitHub)",
   "web.copied": "Link to this page copied.",
   "web.copyFail": "The link could not be copied. Copy the address from your browser’s address bar.",
   "web.gone.title": "This link does not open",
-  "web.gone.text": "Its owner deleted it, or the address is wrong.",
+  "web.gone.text": "It was deleted, or the address is wrong.",
   "web.own.story.intro.title": "Print every token as one line of text.",
-  "web.own.story.intro.note": "One token is about 1 cm of print. The line starts at the keyboard.",
+  "web.own.story.intro.note": "Tokens are the small pieces of text an AI reads and writes. One is about 1 cm of print. The line starts at the keyboard.",
   "web.own.story.total.context": "{period}: the total is",
   "web.own.story.total.contextAtLeast": "{period}: the total is at least",
   "web.own.story.zoom.context": "Printed end to end, the line is",
@@ -81,5 +81,6 @@
   "web.own.solar.fact.planetStage": "Its mean distance from the Sun is {mean} ({au} AU). NASA lists {min} as its minimum distance from Earth. Its milestone ring on the line stands at {stage}, the mean distance when it passes closest. On {date}, the day drawn here, it was {now} from Earth.",
   "web.own.cosmos.fact.milkyWay": "From here the whole Milky Way, about {distance} across, shrinks to a single smudge of light. Everything in this voyage happened inside it.",
   "web.own.cosmos.fact.here": "This line, every token ever printed and the whole Milky Way fit inside this one point. The edge of what can be seen is about {distance} away in every direction.",
-  "web.own.galaxy.fact.here": "The Sun, the Earth and the whole line of tokens are in this one spot, {distance} from the centre of the Milky Way: a little more than halfway out in the disc."
+  "web.own.galaxy.fact.here": "The Sun, the Earth and the whole line of tokens are in this one spot, {distance} from the centre of the Milky Way: a little more than halfway out in the disc.",
+  "web.privacy": "Privacy"
 }

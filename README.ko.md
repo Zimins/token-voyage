@@ -22,7 +22,7 @@ Claude Code나 Codex에 이렇게 말하세요.
 curl -fsSL https://2026tokenworld.lightsoft.dev/token-usage-report.zip -o /tmp/token-usage-report.zip && mkdir -p ~/.claude/skills && unzip -oq /tmp/token-usage-report.zip -d ~/.claude/skills
 ```
 
-새 세션에서 "2026년에 토큰 얼마나 썼어?"라고 물어보면 됩니다. Codex에서는 `~/.codex/skills`에 넣으세요. 자세한 사용법은 [스킬 README](token-usage-report/README.md)에 있습니다.
+새 세션에서 "2026년에 토큰 얼마나 썼어?"라고 물어보면 됩니다. Codex에서는 `~/.codex/skills`에 넣으세요. 자세한 사용법은 [스킬 README](token-usage-report/README.ko.md)에 있습니다.
 
 ## 개인정보
 

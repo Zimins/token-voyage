@@ -18,29 +18,29 @@ for (const lang of LANGS) {
     const t = makeT(lang);
     for (const name of [null, 'Mina', '가나다라마바사아자차카타파하거너더러머버']) {
       const meta = shareMeta({ name, models, lang: lang.code, origin: SITE_URL, id: ID });
-      const href = mailLink({ title: meta.ogTitle, text: meta.description, url: meta.url, t });
+      const href = mailLink({ title: meta.ogTitle, text: meta.description, url: meta.url, lang: lang.code, t });
       assert.ok(href.length <= MAIL_MAX, `${lang.code}: ${href.length}`);
       const { subject, body } = read(href);
       if (name) assert.ok(subject.includes(name));
       assert.ok(!/[\r\n\u2066-\u2069]/.test(subject));
       const lines = body.split('\r\n');
       assert.ok(lines.includes(`${SITE_URL}/s/${ID}?l=${lang.code}`), '공유 링크가 한 줄에 홀로 있다');
-      assert.ok(lines.at(-2).includes(SITE_URL) && lines.at(-1).includes(REPO_URL));
+      assert.ok(lines.at(-2).endsWith(`${SITE_URL}${lang.code === 'ko' ? '/#install' : '/en#install'}`) && lines.at(-1).includes(REPO_URL));
       assert.ok(!body.includes('{'));
     }
     const s = signalsMeta({ lang: lang.code, origin: SITE_URL });
-    assert.ok(read(mailLink({ title: s.title, text: s.description, url: s.url, t })).body.includes(`${SITE_URL}/signals?l=${lang.code}`));
+    assert.ok(read(mailLink({ title: s.title, text: s.description, url: s.url, lang: lang.code, t })).body.includes(`${SITE_URL}/signals?l=${lang.code}`));
   });
 }
 test('메일: 이름으로 받는 사람이나 머리글을 더할 수 없다', () => {
   const t = makeT(LANGS.find((l) => l.code === 'en'));
-  const { subject, body } = read(mailLink({ title: 'a\r\nBcc: x@example.com&cc=y@example.com?to=z', text: 'b\u2028c', url: 'https://example.com/s/1', t }));
+  const { subject, body } = read(mailLink({ title: 'a\r\nBcc: x@example.com&cc=y@example.com?to=z', text: 'b\u2028c', url: 'https://example.com/s/1', lang: 'en', t }));
   assert.equal(subject, 'a Bcc: x@example.com&cc=y@example.com?to=z');
   assert.ok(body.startsWith('b c\r\n'));
 });
 test('메일: 너무 길면 설명을 빼고 링크는 남긴다', () => {
   const t = makeT(LANGS.find((l) => l.code === 'ko'));
-  const href = mailLink({ title: '제목', text: '가'.repeat(400), url: 'https://example.com/s/1', t });
+  const href = mailLink({ title: '제목', text: '가'.repeat(400), url: 'https://example.com/s/1', lang: 'ko', t });
   assert.ok(href.length <= MAIL_MAX);
   assert.ok(read(href).body.startsWith('https://example.com/s/1\r\n'));
 });

@@ -100,7 +100,7 @@ try {
   assert.equal((await call("DELETE", "/v1/submissions", { bearer: ids[0] })).status, 204);
   assert.equal((await call("GET", "/v1/stats", { bearer: ids[0] })).status, 403);
   const tables = query("SELECT name FROM sqlite_master WHERE type = 'table' AND name NOT GLOB '_cf_*' AND name NOT GLOB 'sqlite_*' ORDER BY name");
-  assert.deepEqual(tables.map((t) => t.name), ["d1_migrations", "shares", "summary", "usage"]);
+  assert.deepEqual(tables.map((t) => t.name), ["blocked", "d1_migrations", "shares", "summary", "usage"]);
   const rows = query("SELECT * FROM usage");
   assert.equal(rows.length, 10);
   assert.deepEqual(Object.keys(rows[0]), ["id", "model", "tokens", "day"]);

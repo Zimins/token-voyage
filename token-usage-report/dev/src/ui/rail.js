@@ -77,6 +77,7 @@ export function init(app) {
   let youIndex = RAIL_STEPS, hasReach = false;
   let thumbIndex = -1, fillIndex = -1, nowIndex = -1;
   let mode = app.settings.get('mode');
+  let beside = false;               // 지금 슬라이드에 비교 목록이 있는가
   let tipMode = null;               // null · 'hover'(눈금 위의 마우스) · 'thumb'(끄는 중·키보드) · 'pass'(스토리에서 지나친 눈금)
   let igniting = null, ignitingNode = null;
   let drag = null, hoverMark = null;
@@ -104,7 +105,7 @@ export function init(app) {
   function showTip(kind, index) {
     tipMode = kind;
     tipStyle.top = PCT[index];
-    rail.classList.toggle('is-low', kind === 'pass' && parseFloat(PCT[index]) > 60); // 좁은 화면의 아래쪽은 자막 자리다 (rail.css)
+    rail.classList.toggle('is-low', kind === 'pass' && (beside || parseFloat(PCT[index]) > 60)); // 좁은 화면의 아래쪽은 자막 자리이고, 비교 목록은 화면 옆까지 온다 (rail.css)
     rail.classList.add('is-tip');
   }
   function hideTip() {
@@ -214,6 +215,7 @@ export function init(app) {
   // 요약 슬라이드: 카드가 무대를 쓰므로 이름표를 띄우지 않고, 세로 화면에서는 레일도 비켜 준다 (rail.css)
   function onSlide({ slide }) {
     quiet = slide.labels === false;
+    beside = slide.exhibit?.type === 'rings';
     rail.classList.toggle('is-quiet', quiet && mode === 'story');
     if (quiet && tipMode === 'pass') hideTip();
   }

@@ -1,6 +1,7 @@
 // 웹 페이지(/s/<id> · /signals)의 머리말에 들어갈 말과 화면에 넘길 자료 (SHARE.md §4). DOM 이 없는 순수 함수다: 서버(token-usage-ranking)가 묶어서 쓴다.
 // 숫자 · 거리 · 문장은 앱과 같은 모듈에서 나온다. 그래서 채팅방에 뜨는 글과 화면의 글이 같다.
 // 받는 사람의 나라를 모르므로 거리는 언제나 km 로, 단계는 도시 이름이 없는 사다리(journey.neutral)로 센다.
+import { REPO_URL } from '../data/links.js';
 import { LIGHT_DAY, makeFormat } from '../format.js';
 import { LANGS, makeT, pickLang } from '../i18n.js';
 import { makeJourney } from '../journey.js';
@@ -21,6 +22,10 @@ export function pickMetaLang(l, acceptLanguage) {
   return pickLang(l, tags.filter((x) => x.tag && x.q > 0).sort((a, b) => b.q - a.q).map((x) => x.tag), () => true).code;
 }
 
+// 안내 페이지는 한국어와 영어뿐이다
+export const makePath = (code) => (code === 'ko' ? '/#install' : '/en#install');
+export const privacyPath = (code) => (code === 'ko' ? '/privacy' : '/en/privacy');
+
 function textsOf(code) {
   const lang = pickLang(code), t = makeT(lang);
   return {
@@ -29,8 +34,10 @@ function textsOf(code) {
       lang: lang.code, dir: lang.dir,
       locale: lang.code === 'ar' ? 'ar_AR' : lang.intl.replace(/-Han[st]/, '').replace('-', '_'), // Open Graph 의 꼴: ko_KR · zh_TW
       siteName: t('shell.title'),
-      makeText: t('web.make'), makeUrl: lang.code === 'ko' ? '/#install' : '/en#install',
+      makeText: t('web.make'), makeUrl: makePath(lang.code),
       signalsText: t('web.signals'), signalsUrl: '/signals',
+      privacyText: t('web.privacy'), privacyUrl: privacyPath(lang.code),
+      sourceText: t('web.source'), sourceUrl: REPO_URL,
     },
   };
 }

@@ -65,13 +65,13 @@
   "share.axis.galaxy": "銀河系",
   "share.axis.universe": "宇宙",
   "share.far.desk": {
-    "other": "足以橫跨你的書桌 {n} 次"
+    "other": "足以橫跨一張書桌 {n} 次"
   },
   "share.far.room": {
     "other": "足以橫越房間 {n} 次"
   },
   "share.far.home": {
-    "other": "足以橫越你的家 {n} 次"
+    "other": "足以橫越一棟房子 {n} 次"
   },
   "share.far.street": {
     "other": "足以從街頭走到街尾 {n} 次"
@@ -163,7 +163,7 @@
   "share.link.listedHint": "不顯示你的名字和連結：只顯示大概的 Token 數，以及最多三個用得最多的模型。",
   "share.link.make": "建立並複製連結",
   "share.link.making": "正在建立連結…",
-  "share.link.unsure": "伺服器沒有回應，所以無法確定連結是否已經公開。你可以重新建立，也可以刪除。",
+  "share.link.unsure": "目前還不確定連結是否已經建立。你可以重新建立，也可以刪除。",
   "share.link.address": "分享連結",
   "share.link.copy": "複製連結",
   "share.link.send": "傳送到其他應用程式",
@@ -187,5 +187,6 @@
   "share.link.error.rejected": "伺服器沒有接受這些內容。請換一個名字再試。",
   "share.link.error.server": "伺服器出了問題。請稍後再試。",
   "share.link.error.storage": "這個瀏覽器無法儲存紀錄，所以沒有建立連結，否則你以後就無法刪除它。請改用 Chrome 或 Edge。",
-  "share.image.title": "儲存為圖片"
+  "share.image.title": "儲存為圖片",
+  "share.link.error.blocked": "營運者已關閉這個連結，所以無法再打開。如有疑問，請聯絡 contact@lightsoft.dev"
 }

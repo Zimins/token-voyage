@@ -85,7 +85,7 @@ export function createLayer(app) {
       L.text = t('signals.name', { count: fmt.count(s.tokens), tokens: fmt.compact(s.tokens) }); L.sub = distance;
       const f = L.fact;
       f.vars.distance = fmt.distance(s.m, { digits: 2, long: true }); f.kicker = t('signals.kind'); f.foot = t('signals.note');
-      f.lines = s.models.length ? [t('signals.models', { models: fmt.list(s.models.map(publicModelName)) })] : [];
+      f.lines = s.models.length ? [t('signals.models', { models: fmt.list(s.models.map((n) => (n === 'other' ? t('rank.other.model') : publicModelName(n)))) })] : [];
     }
   }
   function rebuild() {

@@ -65,16 +65,16 @@
   "share.axis.galaxy": "Galaksi",
   "share.axis.universe": "Semesta",
   "share.far.desk": {
-    "other": "Cukup panjang untuk melintasi meja Anda {n} kali"
+    "other": "Cukup panjang untuk melintasi sebuah meja {n} kali"
   },
   "share.far.room": {
     "other": "Cukup panjang untuk melintasi kamar {n} kali"
   },
   "share.far.home": {
-    "other": "Cukup panjang untuk melintasi rumah Anda {n} kali"
+    "other": "Cukup panjang untuk melintasi sebuah rumah {n} kali"
   },
   "share.far.street": {
-    "other": "Cukup panjang untuk menyusuri jalan rumah Anda {n} kali"
+    "other": "Cukup panjang untuk menyusuri sebuah jalan {n} kali"
   },
   "share.far.neighbourhood": {
     "other": "Cukup panjang untuk melintasi sebuah lingkungan {n} kali"
@@ -163,7 +163,7 @@
   "share.link.listedHint": "Tanpa nama dan tautan Anda: hanya jumlah token yang dibulatkan dan paling banyak tiga model teratas Anda.",
   "share.link.make": "Buat dan salin tautan",
   "share.link.making": "Membuat tautan…",
-  "share.link.unsure": "Server tidak menjawab, jadi tidak pasti apakah tautannya sudah aktif. Anda bisa membuatnya lagi atau menghapusnya.",
+  "share.link.unsure": "Belum pasti apakah tautannya sudah dibuat. Anda bisa membuatnya lagi atau menghapusnya.",
   "share.link.address": "Tautan berbagi",
   "share.link.copy": "Salin tautan",
   "share.link.send": "Kirim ke aplikasi lain",
@@ -187,5 +187,6 @@
   "share.link.error.rejected": "Server tidak menerima data ini. Coba nama lain.",
   "share.link.error.server": "Server mengalami masalah. Coba lagi beberapa saat lagi.",
   "share.link.error.storage": "Browser ini tidak dapat menyimpan catatannya, jadi tidak ada tautan yang dibuat: Anda tidak akan bisa menghapusnya nanti. Coba Chrome atau Edge.",
-  "share.image.title": "Simpan sebagai gambar"
+  "share.image.title": "Simpan sebagai gambar",
+  "share.link.error.blocked": "Operator menutup tautan ini, jadi tautan ini tidak bisa dibuka lagi. Pertanyaan: contact@lightsoft.dev"
 }

@@ -1,4 +1,4 @@
-# token-usage-ranking
+# Token Voyage server (token-usage-ranking)
 
 The server of the **token-usage-report** skill: share links, signals and the optional ranking.
 
@@ -8,8 +8,16 @@ The share button of the report stores the 2026 totals per model (and a name, if 
 `/s/<id>`: the same 3D app as the report, with title and preview picture for chat apps. `/signals` shows the voyages of
 people who chose it, without names. Contract: `token-usage-report/dev/SHARE.md`. One table, `shares`
 (`migrations/0003_shares.sql`). The key that can change or delete a link stays in the owner's browser; the link does not
-contain it. To take down a link by hand (somebody else's name, abuse):
-`pnpm exec wrangler d1 execute token-usage-ranking --remote --command "DELETE FROM shares WHERE id = '<id>'"`.
+contain it.
+
+To take down a link by hand (somebody else's name, abuse), so that its owner cannot publish it again:
+
+```sh
+pnpm exec wrangler d1 execute token-usage-ranking --remote --command "INSERT OR IGNORE INTO blocked VALUES ('<id>'); DELETE FROM shares WHERE id = '<id>'"
+```
+
+`/v1/signals` returns at most 300 of the listed voyages, chosen by chance. To remove made-up ones from it:
+`UPDATE shares SET listed = 0 WHERE listed = 1 AND models = '<the repeated value>'`.
 
 ## The ranking
 
@@ -81,8 +89,9 @@ It starts from an assumption and moves to the data (`src/prior.ts`):
 Node 22 or later and pnpm. Everything here runs locally; no Cloudflare account is needed.
 
 ```sh
+(cd ../token-usage-report/dev && pnpm install && pnpm build)   # once: the site is made from the report
 pnpm install
-pnpm db:migrate:local && pnpm dev    # http://localhost:8787
+pnpm site && pnpm db:migrate:local && pnpm dev    # http://localhost:8787
 pnpm check                           # types, tests, and one walk through the real Worker
 ```
 

@@ -6,14 +6,14 @@
   "web.ogTextStart": "A 1 cm por token, isso dá {distance}. Siga a linha da mesa até o espaço.",
   "web.imageAlt": "{amount}, {distance}. Imagem de até onde a linha brilhante chega",
   "web.make": "Crie sua viagem",
-  "web.signals": "Outros sinais",
+  "web.signals": "Sinais de outras pessoas",
   "web.source": "Código-fonte (GitHub)",
   "web.copied": "Link desta página copiado.",
   "web.copyFail": "Não foi possível copiar o link. Copie o endereço da barra de endereços do navegador.",
   "web.gone.title": "Este link não abre",
-  "web.gone.text": "Quem criou o link o excluiu, ou o endereço está errado.",
+  "web.gone.text": "O link foi excluído, ou o endereço está errado.",
   "web.own.story.intro.title": "Todos os tokens, impressos em uma única linha.",
-  "web.own.story.intro.note": "Um token impresso ocupa cerca de 1 cm. A linha começa no teclado.",
+  "web.own.story.intro.note": "Tokens são os pequenos pedaços de texto que uma IA lê e escreve. Um token impresso ocupa cerca de 1 cm. A linha começa no teclado.",
   "web.own.story.total.context": "{period}: o total é de",
   "web.own.story.total.contextAtLeast": "{period}: o total é de pelo menos",
   "web.own.story.zoom.context": "Impressa de ponta a ponta, a linha mede",
@@ -82,5 +82,6 @@
   "web.own.solar.fact.planetStage": "A distância média até o Sol é de {mean} ({au} UA). A NASA indica {min} como distância mínima até a Terra. O anel do planeta na linha fica a {stage}, a distância média quando ele passa mais perto. Em {date}, o dia desenhado aqui, o planeta estava a {now} da Terra.",
   "web.own.cosmos.fact.milkyWay": "Daqui, a Via Láctea inteira, com cerca de {distance} de diâmetro, encolhe até virar uma única mancha de luz. Tudo o que está nesta viagem aconteceu dentro dela.",
   "web.own.cosmos.fact.here": "Esta linha, todos os tokens já impressos e a Via Láctea inteira cabem neste único ponto. A borda do que se pode ver fica a cerca de {distance} em todas as direções.",
-  "web.own.galaxy.fact.here": "O Sol, a Terra e toda a linha de tokens estão neste único ponto, a {distance} do centro da Via Láctea: pouco mais de meio caminho até a borda do disco."
+  "web.own.galaxy.fact.here": "O Sol, a Terra e toda a linha de tokens estão neste único ponto, a {distance} do centro da Via Láctea: pouco mais de meio caminho até a borda do disco.",
+  "web.privacy": "Privacidade"
 }

@@ -9,10 +9,12 @@ const UUID_V4 = /^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f
 const READ_TOKEN = /^[0-9a-f]{64}$/;
 
 const MAX_NAME = 20;
-/** No dot, slash, colon or @: a name can never be an address. */
+/** No dot, slash, colon or @: a name can never be a working address. */
 const NAME = /^[\p{L}\p{M}\p{N} _'’&·-]+$/u;
 /** Letters that nobody can see, such as the Hangul filler U+3164. */
 const INVISIBLE = /\p{Default_Ignorable_Code_Point}/u;
+/** Letters that look like a dot, a slash or a colon, and an accent that stands on a space. */
+const DISGUISE = /[\u02D0\u02D1\u2CC6\u3033-\u3035\uA4F8-\uA4FD]| \p{M}/u;
 
 export interface Submission {
   /** SHA-256 of the install id. The install id itself goes no further than this file. */
@@ -118,7 +120,7 @@ function readName(value: unknown): string | null {
   if (typeof value !== "string") throw invalid("name must be a string or null.");
   const name = value.normalize("NFC").trim().replace(/\p{Zs}+/gu, " ");
   if (name === "") return null;
-  if ([...name].length > MAX_NAME || !NAME.test(name) || INVISIBLE.test(name) || !/[\p{L}\p{N}]/u.test(name)) {
+  if ([...name].length > MAX_NAME || !NAME.test(name) || INVISIBLE.test(name) || DISGUISE.test(name) || !/[\p{L}\p{N}]/u.test(name)) {
     throw invalid(`name must have 1 to ${MAX_NAME} letters, digits, spaces and - _ ' & ·, with at least one letter or digit.`);
   }
   return name;

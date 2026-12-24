@@ -18,7 +18,7 @@ import { clamp, smoothstep } from '../util/ease.js';
 import { el } from '../util/dom.js';
 import { buildStamps, drawStamp } from '../passport/stamps.js';
 import { CARD_SIZES, shareCard } from '../ui/share.js';
-import { makeUrl } from '../web/page.js';
+import { makePath } from '../web/meta.js';
 import { digitCells, digitGlyphs, rollAt, wheelDigit } from './countup.js';
 
 // 글자 크기는 hero 크기(u)에 대한 비율이다. min · max 는 CSS 픽셀.
@@ -801,7 +801,7 @@ export function init(app) {
     const explore = button('explore', false, () => { app.settings.set('mode', 'explore'); app.engine.setView(app.journey.viewLog, { animate: true }); });
     const replay = button('replay', false, () => { app.director.seek(0); app.director.play(); });
     const row = el('div', { class: 'story__actions', role: 'group', hidden: true }, first, explore, replay);
-    const texts = () => { row.setAttribute('aria-label', t('story.actions.label')); first.textContent = t(app.web ? 'web.make' : app.share?.available ? 'story.actions.link' : 'story.actions.share'); if (app.web) first.href = makeUrl(app); explore.textContent = t('story.actions.explore'); replay.textContent = t('story.actions.replay'); };
+    const texts = () => { row.setAttribute('aria-label', t('story.actions.label')); first.textContent = t(app.web ? 'web.make' : app.share?.available ? 'story.actions.link' : 'story.actions.share'); if (app.web) first.href = makePath(app.lang.code); explore.textContent = t('story.actions.explore'); replay.textContent = t('story.actions.replay'); };
     texts();
     app.dom.ui.append(row);
     captions.attachActions(row);

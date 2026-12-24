@@ -71,9 +71,9 @@
   "share.axis.galaxy": "Galáxia",
   "share.axis.universe": "Universo",
   "share.far.desk": {
-    "one": "Suficiente para atravessar sua mesa {n} vez",
-    "many": "Suficiente para atravessar sua mesa {n} de vezes",
-    "other": "Suficiente para atravessar sua mesa {n} vezes"
+    "one": "Suficiente para atravessar uma mesa {n} vez",
+    "many": "Suficiente para atravessar uma mesa {n} de vezes",
+    "other": "Suficiente para atravessar uma mesa {n} vezes"
   },
   "share.far.room": {
     "one": "Suficiente para atravessar o quarto {n} vez",
@@ -81,14 +81,14 @@
     "other": "Suficiente para atravessar o quarto {n} vezes"
   },
   "share.far.home": {
-    "one": "Suficiente para atravessar sua casa {n} vez",
-    "many": "Suficiente para atravessar sua casa {n} de vezes",
-    "other": "Suficiente para atravessar sua casa {n} vezes"
+    "one": "Suficiente para atravessar uma casa {n} vez",
+    "many": "Suficiente para atravessar uma casa {n} de vezes",
+    "other": "Suficiente para atravessar uma casa {n} vezes"
   },
   "share.far.street": {
-    "one": "Suficiente para percorrer sua rua de ponta a ponta {n} vez",
-    "many": "Suficiente para percorrer sua rua de ponta a ponta {n} de vezes",
-    "other": "Suficiente para percorrer sua rua de ponta a ponta {n} vezes"
+    "one": "Suficiente para percorrer uma rua de ponta a ponta {n} vez",
+    "many": "Suficiente para percorrer uma rua de ponta a ponta {n} de vezes",
+    "other": "Suficiente para percorrer uma rua de ponta a ponta {n} vezes"
   },
   "share.far.neighbourhood": {
     "one": "Suficiente para atravessar o bairro {n} vez",
@@ -230,7 +230,7 @@
   "share.link.listedHint": "Sem seu nome e sem seu link: só um número arredondado de tokens e até três dos seus modelos mais usados.",
   "share.link.make": "Criar e copiar link",
   "share.link.making": "Criando o link…",
-  "share.link.unsure": "O servidor não respondeu, então não dá para saber se o link está no ar. Você pode criar de novo ou excluir o link.",
+  "share.link.unsure": "Ainda não dá para saber se o link foi criado. Você pode criar de novo ou excluir o link.",
   "share.link.address": "Link para compartilhar",
   "share.link.copy": "Copiar link",
   "share.link.send": "Enviar para outro app",
@@ -254,5 +254,6 @@
   "share.link.error.rejected": "O servidor não aceitou estes dados. Tente outro nome.",
   "share.link.error.server": "O servidor teve um problema. Tente de novo daqui a pouco.",
   "share.link.error.storage": "Este navegador não conseguiu salvar o registro, por isso nenhum link foi criado: depois você não conseguiria excluir. Tente no Chrome ou no Edge.",
-  "share.image.title": "Salvar como imagem"
+  "share.image.title": "Salvar como imagem",
+  "share.link.error.blocked": "O operador fechou este link, então não dá para abrir de novo. Dúvidas: contact@lightsoft.dev"
 }

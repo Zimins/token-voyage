@@ -370,6 +370,10 @@ for (const [month, m] of Object.entries(months).sort()) {
     .join(', ');
   console.log(`${month}\t${num(m.tokens)}\t${m.cost.toFixed(2)}\t${detail}`);
 }
+const year = Object.values(months);
+const byAgent = {};
+for (const m of year) for (const [agent, n] of Object.entries(m.agents)) byAgent[agent] = (byAgent[agent] ?? 0) + n;
+if (year.length) console.log(`합계\t${num(sum(year, 'tokens'))}\t${sum(year, 'cost').toFixed(2)}\t${Object.entries(byAgent).sort((a, b) => b[1] - a[1]).map(([a, n]) => `${a} ${num(n)}`).join(', ')}`);
 console.log(`\n소스별 집계 (전체 ${seconds(sum(sources, 'ms'))})`);
 for (const line of lines) console.log(line);
 if (ccusageError) console.log('\n주의: ccusage를 실행하지 못해 Claude Code, Codex 등 기본 집계가 이번 실행에서 빠졌습니다. 저장해 둔 누적 기록만 반영했습니다.');

@@ -65,13 +65,13 @@
   "share.axis.galaxy": "银河系",
   "share.axis.universe": "宇宙",
   "share.far.desk": {
-    "other": "足以横跨你的书桌{n}次"
+    "other": "足以横跨一张书桌{n}次"
   },
   "share.far.room": {
     "other": "足以横穿房间{n}次"
   },
   "share.far.home": {
-    "other": "足以横穿你的家{n}次"
+    "other": "足以横穿一栋房子{n}次"
   },
   "share.far.street": {
     "other": "足以从街头走到街尾{n}次"
@@ -163,7 +163,7 @@
   "share.link.listedHint": "不显示你的名字和链接：只显示大概的 Token 数，以及最多三个用得最多的模型。",
   "share.link.make": "创建并复制链接",
   "share.link.making": "正在创建链接…",
-  "share.link.unsure": "服务器没有回应，所以无法确定链接是否已经公开。你可以重新创建，也可以删除。",
+  "share.link.unsure": "目前还不确定链接是否已经创建。你可以重新创建，也可以删除。",
   "share.link.address": "分享链接",
   "share.link.copy": "复制链接",
   "share.link.send": "发送到其他应用",
@@ -187,5 +187,6 @@
   "share.link.error.rejected": "服务器没有接受这些内容。请换一个名字再试。",
   "share.link.error.server": "服务器出了问题。请稍后再试。",
   "share.link.error.storage": "此浏览器无法保存记录，所以没有创建链接，否则你以后就无法删除它。请改用 Chrome 或 Edge。",
-  "share.image.title": "保存为图片"
+  "share.image.title": "保存为图片",
+  "share.link.error.blocked": "运营者已关闭这个链接，所以无法再打开。如有疑问，请联系 contact@lightsoft.dev"
 }

@@ -7,6 +7,7 @@
  * The pictures (site/img/) and the sample report show the made-up data in dev/fixtures/medium.json.
  */
 import { build } from "esbuild";
+import { marked } from "marked";
 import { execFileSync } from "node:child_process";
 import { createHash } from "node:crypto";
 import { cpSync, existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, statSync, writeFileSync } from "node:fs";
@@ -27,7 +28,7 @@ mkdirSync(join(out, "demo"), { recursive: true });
 const tmp = mkdtempSync(join(tmpdir(), "token-usage-site-"));
 const pack = join(tmp, "token-usage-report");
 mkdirSync(pack);
-for (const name of ["SKILL.md", "README.md", "README.ko.md", "assets", "scripts"]) cpSync(join(skill, name), join(pack, name), { recursive: true, preserveTimestamps: true, filter: (from) => !/[/\\](tests|\.DS_Store)$/.test(from) });
+for (const name of ["SKILL.md", "README.md", "README.ko.md", "LICENSE", "assets", "scripts"]) cpSync(join(skill, name), join(pack, name), { recursive: true, preserveTimestamps: true, filter: (from) => !/[/\\](tests|\.DS_Store)$/.test(from) });
 execFileSync("zip", ["-qrXD", join(out, "token-usage-report.zip"), "token-usage-report"], { cwd: tmp });
 for (const file of readdirSync(pack, { recursive: true, withFileTypes: true })) {
   if (file.isFile() && /\/Users\/|\/home\/[a-z]/.test(read(file.parentPath, file.name))) throw new Error(`A path of this computer is in ${file.name}`);
@@ -80,8 +81,37 @@ writeFileSync(join(out, "en.html"), fill(read(site, "en.html")));
 writeFileSync(join(out, "llms.txt"), fill(read(site, "llms.txt")));
 writeFileSync(join(out, "readme.md"), read(skill, "README.md"));
 writeFileSync(join(out, "readme.ko.md"), read(skill, "README.ko.md"));
-writeFileSync(join(out, "privacy.md"), read(root, "PRIVACY.md"));
-for (const name of ["style.css", "page.css", "copy.js", "demo.js", "favicon.svg", "_headers", "_redirects"]) cpSync(join(site, name), join(out, name));
+const privacy = read(root, "PRIVACY.md");
+writeFileSync(join(out, "privacy.md"), privacy);
+// The same text for people: /privacy in Korean, /en/privacy in English.
+const [, about, ko, en] = /^# [^\n]+\n([^]*?)\n## 한국어\n([^]*?)\n## English\n([^]*)$/.exec(privacy);
+mkdirSync(join(out, "en"), { recursive: true });
+for (const [file, lang, title, text, home, other] of [
+  ["privacy.html", "ko", "개인정보 안내", ko, ["/", "토큰 보이저"], ["/en/privacy", "en", "English"]],
+  ["en/privacy.html", "en", "Privacy", en, ["/en", "Token Voyage"], ["/privacy", "ko", "한국어"]],
+]) {
+  const body = marked.parse(`${about}\n${text.replace(/^###/gm, "##")}`, { gfm: true }).replaceAll("<table>", '<div class="table"><table>').replaceAll("</table>", "</table></div>");
+  writeFileSync(join(out, file), `<!doctype html>
+<html lang="${lang}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${title} · ${home[1]}</title>
+<meta name="theme-color" content="#05060a">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header><strong><a href="${home[0]}">${home[1]}</a></strong><nav><a href="${other[0]}" lang="${other[1]}" hreflang="${other[1]}">${other[2]}</a></nav></header>
+<main class="text">
+<h1>${title}</h1>
+${body}</main>
+</body>
+</html>
+`);
+}
+for (const name of ["style.css", "page.css", "copy.js", "demo.js", "favicon.svg", "favicon.ico", "apple-touch-icon.png", "_headers", "_redirects"]) cpSync(join(site, name), join(out, name));
 if (existsSync(join(site, "img"))) cpSync(join(site, "img"), join(out, "img"), { recursive: true });
 if (existsSync(join(root, "og"))) cpSync(join(root, "og"), join(out, "og"), { recursive: true }); // scenes for src/og.ts
 

@@ -1,4 +1,4 @@
-# token-usage-report
+# Token Voyage (token-usage-report)
 
 [한국어](README.ko.md)
 
@@ -50,7 +50,7 @@ node ~/.claude/skills/token-usage-report/scripts/report.mjs
 
 After a Codex install the folder is `~/.codex/skills`.
 
-The report is saved as `~/.token-usage-report/report.html` and follows the language of your browser. The text in the terminal is Korean. If the 3D report is slow or does not open, use `report-classic.html` (2D) in the same folder. To save a video, use Chrome or Edge.
+The report is saved as `~/.token-usage-report/report.html` and follows the language of your browser. The text in the terminal is Korean. If the 3D report is slow or does not open, use `report-classic.html` in the same folder (2D, in Korean only). To save a video, use Chrome or Edge.
 
 ## Where your data goes
 
@@ -61,7 +61,7 @@ Everything is counted on your computer. Making and opening the report sends no u
 - the names of the models you used in the last 30 days and the tokens per model (if you run it in 2027: 2 to 31 December 2026)
 - a new random ID (the server stores only its SHA-256)
 
-**Only if you create a share link**, the model names and tokens per model for 2026 and, if you type one, a name go to the server. Anyone who has the link can see them. Dates, agents and costs are not sent. You can delete the link in the same place at any time. "Send by email" opens your own mail program; no email address reaches the server.
+**Only if you create a share link**, the model names and tokens per model for 2026 and, if you type one, a name go to the server. Anyone who has the link can see them. Dates, agents and costs are not sent. You can delete the link in the same place at any time. A link that has not been changed for 400 days is deleted automatically. "Send by email" opens your own mail program; no email address reaches the server.
 
 The server asks for no email address or account and does not store IP addresses. It runs on Cloudflare, though, so the operator (Lightsoft) can see the IP addresses of connections in the Cloudflare dashboard for up to 32 days. You can leave the ranking and delete your data on the same screen in the same browser. To make a report without the ranking and share links, add `--no-ranking`.
 

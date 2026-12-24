@@ -8,7 +8,7 @@ import { copyLink } from '../share/copy.js';
 import { mailLink } from '../share/mail.js';
 import { shareModels } from '../share/payload.js';
 import { isolate } from '../share/words.js';
-import { shareMeta, signalsMeta } from './meta.js';
+import { makePath, shareMeta, signalsMeta } from './meta.js';
 
 // 화면과 문서의 제목. 공유된 여행은 주인이 적은 이름으로 부른다.
 export function pageTitle(app) {
@@ -17,12 +17,11 @@ export function pageTitle(app) {
   if (web?.kind === 'shared') return web.name ? t('web.title', { name: isolate(web.name, app.lang.dir) }) : t('web.titleAnon');
   return t('shell.title');
 }
-export const makeUrl = (app) => (app.lang.code === 'ko' ? '/#install' : '/en#install');
 // 위쪽 막대의 링크: 소스 코드(좁은 화면에서는 설정 서랍에 있다), 신호 페이지가 아닌 곳에서는 신호 페이지로, 그리고 내 여행 만들기
 export const pageLinks = (app) => (!app.web ? [] : [
   { key: 'source', text: app.t('web.source'), href: REPO_URL, away: true },
   ...(app.web.kind === 'signals' ? [] : [{ key: 'signals', text: app.t('web.signals'), href: '/signals' }]),
-  { key: 'make', text: app.t('web.make'), href: makeUrl(app), main: true },
+  { key: 'make', text: app.t('web.make'), href: makePath(app.lang.code), main: true },
 ]);
 
 // 이 페이지의 주소: 받은 사람의 채팅방에 뜰 미리보기가 지금 보고 있는 말이 되게 l 을 맞춘다
@@ -34,16 +33,21 @@ function pageUrl(app) {
 // 이 페이지를 이메일로 보내는 mailto: 주소. 글은 미리보기와 같은 것이다 (SHARE.md §8)
 export function pageMail(app) {
   const { web, t } = app, url = pageUrl(app), { origin, pathname } = new URL(url), lang = app.lang.code;
-  if (web.kind === 'signals') return mailLink({ title: signalsMeta({ lang, origin }).ogTitle, url, t });
+  if (web.kind === 'signals') return mailLink({ title: signalsMeta({ lang, origin }).ogTitle, url, lang, t });
   const meta = shareMeta({ name: web.name, models: shareModels(app.modelAll), lang, origin, id: pathname.split('/').pop() });
-  return mailLink({ title: meta.ogTitle, text: meta.description, url, t });
+  return mailLink({ title: meta.ogTitle, text: meta.description, url, lang, t });
 }
 
 export function init(app) {
   if (!app.web) return;
   const plain = document.getElementById('plain');
   if (app.engine?.ok) { const off = app.bus.on('frame', () => { off(); plain?.remove(); }); }
-  else if (plain) document.getElementById('app').hidden = true;
+  else if (plain) {
+    document.getElementById('app').hidden = true;
+    const why = document.createElement('p'); // 서버의 글에는 이 말이 없다: 3D 가 뜨기 전에도 그 글이 잠깐 보인다
+    why.className = 'text'; why.lang = app.lang.code; why.dir = app.lang.dir; why.textContent = app.t('shell.noWebgl');
+    plain.querySelector('.links')?.before(why);
+  }
 
   const say = (key) => { const text = app.t(key); app.ui.toast(text, 3600); app.ui.announce(text); };
   const copy = async () => say((await copyLink(pageUrl(app))) ? 'web.copied' : 'web.copyFail');

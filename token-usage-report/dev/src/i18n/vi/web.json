@@ -6,14 +6,14 @@
   "web.ogTextStart": "Với 1 cm cho mỗi token, độ dài là {distance}. Hãy đi theo dòng chữ từ bàn làm việc ra tới vũ trụ.",
   "web.imageAlt": "{amount}, {distance}. Hình ảnh cho thấy dòng chữ phát sáng vươn xa tới đâu",
   "web.make": "Tạo của riêng bạn",
-  "web.signals": "Tín hiệu khác",
+  "web.signals": "Tín hiệu từ người khác",
   "web.source": "Mã nguồn (GitHub)",
   "web.copied": "Đã sao chép liên kết của trang này.",
   "web.copyFail": "Không thể sao chép liên kết. Hãy sao chép địa chỉ trên thanh địa chỉ của trình duyệt.",
   "web.gone.title": "Liên kết này không mở được",
-  "web.gone.text": "Người tạo đã xóa liên kết, hoặc địa chỉ không đúng.",
+  "web.gone.text": "Liên kết đã bị xóa, hoặc địa chỉ không đúng.",
   "web.own.story.intro.title": "In mọi token thành một dòng chữ.",
-  "web.own.story.intro.note": "Một token in ra dài khoảng 1 cm. Dòng chữ bắt đầu từ bàn phím.",
+  "web.own.story.intro.note": "Token là những mẩu chữ nhỏ mà AI đọc và viết. Một token in ra dài khoảng 1 cm. Dòng chữ bắt đầu từ bàn phím.",
   "web.own.story.total.context": "{period}: tổng cộng là",
   "web.own.story.total.contextAtLeast": "{period}: tổng cộng ít nhất là",
   "web.own.story.zoom.context": "In nối tiếp nhau, dòng chữ dài",
@@ -78,5 +78,6 @@
   "web.own.solar.fact.planetStage": "Khoảng cách trung bình tới Mặt Trời là {mean} ({au} AU). NASA ghi khoảng cách nhỏ nhất tới Trái Đất là {min}. Vòng đánh dấu trên dòng chữ nằm ở {stage}, khoảng cách trung bình khi hành tinh này đi qua gần nhất. Vào ngày {date}, ngày được vẽ ở đây, hành tinh này cách Trái Đất {now}.",
   "web.own.cosmos.fact.milkyWay": "Nhìn từ đây, toàn bộ Dải Ngân Hà, rộng khoảng {distance}, thu lại thành một vệt sáng duy nhất. Mọi điều trong hành trình này đều diễn ra bên trong nó.",
   "web.own.cosmos.fact.here": "Dòng chữ này, mọi token từng được in ra và cả Dải Ngân Hà đều nằm gọn trong một điểm này. Rìa của những gì có thể thấy cách ta khoảng {distance} theo mọi hướng.",
-  "web.own.galaxy.fact.here": "Mặt Trời, Trái Đất và toàn bộ dòng token đều nằm ở một điểm này, cách trung tâm Dải Ngân Hà {distance}: hơn nửa đường ra mép đĩa một chút."
+  "web.own.galaxy.fact.here": "Mặt Trời, Trái Đất và toàn bộ dòng token đều nằm ở một điểm này, cách trung tâm Dải Ngân Hà {distance}: hơn nửa đường ra mép đĩa một chút.",
+  "web.privacy": "Quyền riêng tư"
 }

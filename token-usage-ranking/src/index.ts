@@ -16,7 +16,7 @@ const ABOUT = {
   service: "token-usage-ranking",
   page: "https://2026tokenworld.lightsoft.dev/",
   description:
-    "Ranking, optional and anonymous: a participant sends token totals per AI model for the last 30 days and sees an estimate of their place among the participants and which models are used. Share links, optional and public: the 2026 totals per model on a page, until their owner deletes them.",
+    "Ranking, optional and anonymous: a participant sends token totals per AI model for the last 30 days and sees an estimate of their place among the participants and which models are used. Share links, optional and public: the 2026 totals per model on a page, until they are deleted or have not been changed for 400 days.",
   logs: "The service keeps no request log. Cloudflare, which carries the traffic of this domain, keeps a sample of requests, which can include the IP address, in its security analytics for a limited time.",
 };
 
@@ -85,7 +85,7 @@ export async function handle(request: Request, env: AppEnv, nowMs: number): Prom
 export default {
   fetch: (request, env) => handle(request, env, Date.now()),
   scheduled: async (controller, env) => {
-    await expireShares(env.DB, controller.scheduledTime);
     await runDaily(env.DB, controller.scheduledTime);
+    await expireShares(env.DB, controller.scheduledTime);
   },
 } satisfies ExportedHandler<Env>;

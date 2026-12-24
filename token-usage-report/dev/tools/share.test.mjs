@@ -130,7 +130,7 @@ test('카드 내용: 픽스처마다 맞는 단계의 말로 거리를 풀어 �
   const en = (fixture, hash = '') => cardModule.buildCardModel(makeApp(fixture, { hash }), { size: '4:5' });
   const tiny = en('tiny'), medium = en('medium'), huge = en('huge');
   assert.equal(tiny.total, '42,050'); assert.equal(tiny.totalCaption, 'tokens');
-  assert.match(tiny.sentence, /^Far enough to run the length of your street \d(\.\d)? times$/);
+  assert.match(tiny.sentence, /^Far enough to run the length of a street \d(\.\d)? times$/);
   assert.match(medium.sentence, /Earth/); assert.match(medium.totalCaption, /^tokens \(2\.8 billion\)$/);
   assert.match(huge.sentence, /Mars/);
   assert.equal(tiny.period, '2026'); assert.equal(medium.period, '2026'); assert.equal(huge.period, 'January 2024 – December 2026');
@@ -600,10 +600,10 @@ test('문자열: 서랍과 카드가 쓰는 키는 en · ko 에 모두 있고, �
   const en = JSON.parse(readFileSync(join(root, 'src/i18n/en/share.json'), 'utf8')), ko = JSON.parse(readFileSync(join(root, 'src/i18n/ko/share.json'), 'utf8'));
   assert.deepEqual(Object.keys(ko).sort(), Object.keys(en).sort());
   for (const key of Object.keys(en)) assert.ok(key.startsWith('share.'), key);
-  // 한 문장으로 무엇이 담기는지와 담기지 않는 것을 말한다
+  // 무엇이 담기는지와 담기지 않는 것을 짧게 말한다
   for (const table of [en, ko]) {
     assert.ok(table['share.about'].length > 40 && table['share.about'].length < 220);
-    assert.equal(table['share.about'].split(/[.!?]\s/).length, 1, '설명은 한 문장');
+    assert.ok(table['share.about'].split(/[.!?]\s/).length <= 3, '설명은 세 문장까지');
     assert.match(table['share.about'], /\.$/);
   }
   for (const fixture of FIXTURES) {

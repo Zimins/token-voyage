@@ -35,7 +35,7 @@ function tags(text: string, name: string): Array<Record<string, string>> {
 const metas = (text: string) => Object.fromEntries(tags(text, "meta").map((m) => [m.property ?? m.name ?? "", m.content]));
 const payload = (text: string) => JSON.parse(/<script type="application\/json" id="data">([^<]*)<\/script>/.exec(text)![1]!);
 
-beforeEach(() => env.DB.prepare("DELETE FROM shares").run());
+beforeEach(() => env.DB.batch(["shares", "blocked"].map((table) => env.DB.prepare(`DELETE FROM ${table}`))));
 
 describe("POST and DELETE /v1/shares", () => {
   it("stores the five columns under a part of the key's hash", async () => {
@@ -89,6 +89,7 @@ describe("POST and DELETE /v1/shares", () => {
     const bad = [
       "a.b", "example.com", "https://x", "x/y", "a:b", "a@b", "#tag", "<b>", "a\"b", "a`b", "$5", "50%", "(x)", "🙂", "x".repeat(21), "가".repeat(21),
       "a\nb", "a\tb", "a\u0000b", "a\u202eb", "\u2066a\u2069", "a\u200bb", "a\u200fb", "a\u00adb", "a\u2028b", "\u3164", "a\u3164b", "\u034f\u0301", "-", "_ _", "·", "\u0301",
+      "evil\uA4F8com", "https\uA4FD\u3033\u3033evil", "a\u02D0b", "a\u02D1b", "a\u2CC6b", "a\u3035b", "a \u0338b",
     ];
     for (const name of bad) {
       const answer = await share(1, { name });
@@ -106,6 +107,16 @@ describe("POST and DELETE /v1/shares", () => {
     expect((await call(`GET /s/${id}`)).status).toBe(404);
     expect((await call(`GET /s/${id}/og.jpg`)).status).toBe(404);
     expect(await signals()).toEqual([]);
+  });
+
+  it("does not let a link come back that the operator took down", async () => {
+    const id = await make(1);
+    await env.DB.batch([env.DB.prepare("INSERT INTO blocked VALUES (?1)").bind(id), env.DB.prepare("DELETE FROM shares WHERE id = ?1").bind(id)]);
+    const answer = await share(1);
+    expect([answer.status, ((await answer.json()) as any).error.code]).toEqual([403, "link_blocked"]);
+    expect((await call(`GET /s/${id}`)).status).toBe(404);
+    expect((await call("DELETE /v1/shares", { bearer: key(1) })).status).toBe(204);
+    expect((await share(2)).status).toBe(200);
   });
 
   it("limits a network", async () => {
@@ -128,12 +139,14 @@ describe("GET /v1/signals", () => {
     for (const hidden of [id, "Mina", "Jun", String(Math.floor(T0 / DAY)), "432345", "576"]) expect(text).not.toContain(hidden);
   });
 
-  it("keeps to the 300 that changed last", async () => {
+  it("shows at most 300, chosen by chance", async () => {
     const insert = env.DB.prepare("INSERT INTO shares (id, name, models, listed, day) VALUES (?1, NULL, ?2, 1, ?3)");
-    await env.DB.batch(Array.from({ length: 305 }, (_, i) => insert.bind(`id${i}`, `[["gpt-6",${1000 + i}]]`, i)));
-    const all = await signals();
-    expect(all).toHaveLength(300);
-    expect([all[0]!.tokens, all.at(-1)!.tokens]).toEqual([1300, 1000]);
+    await env.DB.batch(Array.from({ length: 330 }, (_, i) => insert.bind(`id${i}`, `[["gpt-6",${(i + 1) * 1000}]]`, i)));
+    const sum = (list: Array<{ tokens: number }>) => list.reduce((n, s) => n + s.tokens, 0);
+    const answers = [];
+    for (let i = 0; i < 6; i++) answers.push(await signals());
+    for (const all of answers) expect(all).toHaveLength(300);
+    expect(new Set(answers.map(sum)).size).toBeGreaterThan(1);
   });
 });
 
@@ -169,6 +182,8 @@ describe("pages", () => {
     expect(meta["twitter:image"]).toBe(meta["og:image"]);
     expect(meta["og:image:alt"]).toBe(meta["twitter:image:alt"]);
     for (const part of ["2,768,123,456 tokens", "27,700 km", OPUS, "76%", "/en#install", APP.css, APP.js, ...["app", "stage", "gl", "overlay", "ui", "live", "plain"].map((x) => `id="${x}"`)]) expect(text).toContain(part);
+    expect(tags(text, "main")).toEqual([{ id: "plain", lang: "en", dir: "ltr" }]);
+    expect(tags(text, "a").map((a) => a.href)).toEqual(["/en#install", "/signals", "/en/privacy", "https://github.com/Zimins/token-voyage"]);
     expect(payload(text)).toEqual({
       year: "2026", web: { kind: "shared", name: "Mina", url: `${HOST}/s/${id}?l=en` }, generatedAt: null, today: null, ranking: { url: "" },
       days: { "2026-01-01": { shared: [[OPUS, 2_100_000_000], ["gpt-6", 600_000_000], ["other", 68_123_456]].map(([m, x]) => ({ m, i: 0, o: 0, w: 0, r: 0, x, c: 0 })) } },
@@ -203,6 +218,8 @@ describe("pages", () => {
     expect(answer.headers.get("X-Robots-Tag")).toBeNull();
     const text = await answer.text(), meta = metas(text);
     expect(meta.robots).toBeUndefined();
+    const canonical = async (path: string) => tags(await page(path), "link").find((l) => l.rel === "canonical")?.href;
+    expect(await Promise.all(["/signals?l=ko", "/signals/?l=ko&x=1", "/signals", "/signals?l=xx"].map(canonical))).toEqual([`${HOST}/signals?l=ko`, `${HOST}/signals?l=ko`, `${HOST}/signals`, `${HOST}/signals`]);
     expect(meta).toMatchObject({ "og:url": `${HOST}/signals?l=ko`, "og:image": `${HOST}/img/og-ko.jpg` });
     expect(payload(text)).toEqual({ year: "2026", web: { kind: "signals" }, generatedAt: null, today: null, days: {}, ranking: { url: "" } });
   });
@@ -216,6 +233,7 @@ describe("pages", () => {
       const text = await answer.text();
       expect(metas(text)["og:image"]).toBe(`${HOST}/img/og-en.jpg`);
       expect(text).not.toMatch(/<script|\/app\//);
+      for (const href of ["/en/privacy", "https://github.com/Zimins/token-voyage"]) expect(tags(text, "a").map((a) => a.href)).toContain(href);
     }
     for (const route of ["GET /s", "GET /s/0123456789abcdef/x", "GET /nothing", "POST /signals"]) expect((await (await call(route)).json() as any).error.code, route).toBe("not_found");
   });

@@ -9,7 +9,7 @@
 //
 // 저장소의 기록: { key, id, name, listed, tokens, made }
 //   made = 서버가 이 내용을 받았다고 답했다. false 면 답을 받지 못했다: 링크가 열리는지 알 수 없으므로 다시 만들거나 지울 수 있게 둔다.
-// 상태가 바뀌면 버스로 'share' 를 낸다. error.code: 'offline'(닿지 않음) · 'rate'(429) · 'rejected'(받지 않음) · 'server' · 'storage'(기록할 수 없음)
+// 상태가 바뀌면 버스로 'share' 를 낸다. error.code: 'offline'(닿지 않음) · 'rate'(429) · 'rejected'(받지 않음) · 'blocked'(운영자가 닫은 링크) · 'server' · 'storage'(기록할 수 없음)
 import { safeStorage } from '../app.js';
 import { serviceUrl } from '../rank/client.js';
 import { shareModels, totalOf } from './payload.js';
@@ -77,6 +77,7 @@ export function createShareClient(app, env = {}) {
     if (status === 0) return 'offline';
     if (status === 429) return 'rate';
     if (status < 400 || status >= 500) return 'server';
+    if (data?.error?.code === 'link_blocked') return 'blocked';
     // 우리 쪽 버그이거나 주소가 틀렸다. 개발자가 볼 수 있게 서버가 말한 이유를 남긴다(열쇠는 적지 않는다).
     console.error('[share] the service refused the request', status, String(data?.error?.code ?? ''), String(data?.error?.message ?? '').slice(0, 200));
     return 'rejected';

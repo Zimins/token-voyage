@@ -6,13 +6,14 @@ import { cleanModel } from '../rank/payload.js';
 export const SHARE_LIMITS = { entries: 50, tokens: 1e15, name: 20 }; // 서버의 한도
 const NAME = /^[\p{L}\p{M}\p{N} _'’&·-]+$/u, SPOKEN = /[\p{L}\p{N}]/u;
 const INVISIBLE = /\p{Default_Ignorable_Code_Point}/u; // 눈에 보이지 않는 글자(한글 채움 문자 등)
+const DISGUISE = /[\u02D0\u02D1\u2CC6\u3033-\u3035\uA4F8-\uA4FD]| \p{M}/u; // 점 · 빗금 · 쌍점처럼 보이는 글자, 빈칸에 얹은 부호
 const bySize = (a, b) => b.tokens - a.tokens || (a.model < b.model ? -1 : a.model > b.model ? 1 : 0);
 
 // 사용자가 적은 이름 → { name, ok }. 비어 있으면 이름 없음(null)이고 그것도 괜찮다. 규칙은 서버와 같다.
 export function readName(raw) {
   const name = String(raw ?? '').normalize('NFC').replace(/\s+/gu, ' ').trim();
   if (name === '') return { name: null, ok: true };
-  return { name, ok: [...name].length <= SHARE_LIMITS.name && NAME.test(name) && !INVISIBLE.test(name) && SPOKEN.test(name) };
+  return { name, ok: [...name].length <= SHARE_LIMITS.name && NAME.test(name) && !INVISIBLE.test(name) && !DISGUISE.test(name) && SPOKEN.test(name) };
 }
 
 // 모델별 토큰. 이름은 여기서 손질하고(사람이 지은 이름은 'other'), 50줄이 넘으면 작은 것부터 'other' 로 모은다. 합계는 그대로다.

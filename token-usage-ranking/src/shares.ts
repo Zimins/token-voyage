@@ -1,5 +1,6 @@
 /** All SQL of the share links: one row per link. */
 import { roundSig } from "./coarse";
+import { ApiError } from "./http";
 
 /** Links that were not changed for this many days are deleted. */
 const RETENTION_DAYS = 400;
@@ -26,7 +27,7 @@ interface Signal {
 const parseModels = (json: string): ModelTokens[] =>
   (JSON.parse(json) as Array<[string, number]>).map(([model, tokens]) => ({ model, tokens }));
 
-/** Creates the link or replaces everything stored for it. */
+/** Creates the link or replaces everything stored for it, unless the operator took it down. */
 export async function storeShare(
   db: D1Database,
   id: string,
@@ -34,10 +35,14 @@ export async function storeShare(
   day: number,
 ): Promise<void> {
   const rows = [...models].sort((a, b) => b[1] - a[1]);
-  await db
-    .prepare("INSERT OR REPLACE INTO shares (id, name, models, listed, day) VALUES (?1, ?2, ?3, ?4, ?5)")
+  const { meta } = await db
+    .prepare(
+      `INSERT OR REPLACE INTO shares (id, name, models, listed, day)
+       SELECT ?1, ?2, ?3, ?4, ?5 WHERE NOT EXISTS (SELECT 1 FROM blocked WHERE id = ?1)`,
+    )
     .bind(id, name, JSON.stringify(rows), listed ? 1 : 0, day)
     .run();
+  if (meta.changes === 0) throw new ApiError(403, "link_blocked", "The operator took this link down.");
 }
 
 export async function removeShare(db: D1Database, id: string): Promise<void> {
@@ -52,10 +57,13 @@ export async function readShare(db: D1Database, id: string): Promise<Share | nul
   return row && { name: row.name, models: parseModels(row.models) };
 }
 
-/** The listed voyages without anything that leads to a link: no name, id or day, and rounded tokens. Largest first. */
+/**
+ * The listed voyages without anything that leads to a link: no name, id or day, and rounded tokens. Largest first.
+ * When there are many, chance decides: nobody can push the others out by adding voyages of their own.
+ */
 export async function readSignals(db: D1Database): Promise<Signal[]> {
   const { results } = await db
-    .prepare("SELECT models FROM shares WHERE listed = 1 ORDER BY day DESC, id LIMIT ?1")
+    .prepare("SELECT models FROM shares WHERE listed = 1 ORDER BY random() LIMIT ?1")
     .bind(MAX_SIGNALS)
     .all<{ models: string }>();
   return results

@@ -204,9 +204,11 @@ export function createApp({ payload, params = parseParams(''), env = {} }) {
 
   // app.t 와 app.fmt 는 언어가 바뀌어도 같은 객체다: init 에서 `const { t, fmt } = app` 로 잡아 두어도 새 언어를 따른다.
   //   t 는 현재 표로 넘기는 함수, fmt 는 현재 포매터를 프로토타입으로 둔 빈 객체. (fmt 의 메서드를 따로 떼어 잡아 두지는 말 것)
-  //   웹 페이지에서는 보는 사람이 주인이 아니다: 주인에게 말하는 글("내 줄의 끝")은 web.own.<키> 에 있는 글이 대신한다 (SHARE.md §5)
+  //   웹 페이지에서는 보는 사람이 주인이 아니다: 주인에게 말하는 글("내 줄의 끝")은 web.own.<키> 에 있는 글이 대신한다 (SHARE.md §5).
+  //   신호 페이지에는 줄이 없다: 줄을 말하는 글은 signals.own.<키> 가 먼저 대신한다
   let translate = null;
-  const textKey = web ? (key) => (translate.has(`web.own.${key}`) ? `web.own.${key}` : key) : (key) => key;
+  const swaps = !web ? [] : web.kind === 'signals' ? ['signals.own.', 'web.own.'] : ['web.own.'];
+  const textKey = (key) => { for (const p of swaps) if (translate.has(p + key)) return p + key; return key; };
   const t = (key, vars) => translate(textKey(key), vars);
   t.has = (key) => translate.has(key);
   t.own = (key) => translate.own(textKey(key));

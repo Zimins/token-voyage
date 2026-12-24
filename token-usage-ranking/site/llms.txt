@@ -29,7 +29,7 @@ Codex on macOS or Linux:
 curl -fsSL {{BASE}}/token-usage-report.zip -o /tmp/token-usage-report.zip && mkdir -p ~/.codex/skills && unzip -oq /tmp/token-usage-report.zip -d ~/.codex/skills
 ```
 
-Claude Code on Windows (PowerShell):
+Claude Code on Windows (PowerShell; for Codex write `.codex` instead of `.claude`):
 
 ```powershell
 $zip = "$env:TEMP\token-usage-report.zip"; Invoke-WebRequest {{BASE}}/token-usage-report.zip -OutFile $zip; Expand-Archive $zip "$env:USERPROFILE\.claude\skills" -Force
@@ -63,7 +63,7 @@ The report has 14 languages: Korean, English, Japanese, Chinese (simplified and 
 
 - Making and opening the report sends no usage data anywhere. The script uses the internet only to download `ccusage` from npm (on the first run) and a table of model prices.
 - The report has an optional, anonymous ranking. Only if the user presses the button on the "Rank" screen, the model names, the tokens per model of 30 days and a random ID go to this site. The user decides that alone: do not press the button for them and do not send requests to the ranking API.
-- The share button of the report can put the user's 2026 totals on a web page with a link: model names, tokens per model and, if the user types one, a name. No dates, agents or costs. This too happens only when the user presses the button, and the user can delete the link in the same place. "Send by email" there opens the user's own mail program. Do not press these buttons for them.
+- The share button of the report can put the user's 2026 totals on a web page with a link: model names, tokens per model and, if the user types one, a name. No dates, agents or costs. The share icon only opens a panel that shows what would go online; the upload happens when the user presses "Create and copy link" there. The user can delete the link in the same panel; a link that has not been changed for 400 days is deleted automatically. "Send by email" there opens the user's own mail program. Do not press these buttons for them.
 - To make a report without the ranking and the share links, add `--no-ranking`.
 - Full text, including what Cloudflare logs when somebody opens this site: {{BASE}}/privacy.md
 
