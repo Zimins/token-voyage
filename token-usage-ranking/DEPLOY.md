@@ -51,6 +51,8 @@ that folder. So a new version of the skill or of the page goes online with the s
 change of the look of the report take new pictures of the scenes for `site/img/` (`token-usage-report/dev/tools/shot.mjs`
 with `out/medium.html`), never from a real report. `site/img/og-ko.jpg` and `og-en.jpg` are not screenshots: they stand for
 pages that are nobody's, so they show no distance. Make them with `node scripts/og-general.mjs`.
+The trips that play on the first screen are clips in `site/hero/`: `node scripts/hero.mjs` renders them with the real app
+and invented totals. The page draws the counter itself, from the same `site/hero-path.js`: after a change there make the clips again.
 
 ## Setting it up in another account
 

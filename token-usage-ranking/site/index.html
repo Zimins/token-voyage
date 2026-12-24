@@ -24,18 +24,40 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="stylesheet" href="/style.css">
+<script src="/hero.js" defer></script>
 </head>
-<body>
+<body class="landing">
 <header><strong>토큰 보이저</strong><nav><a href="/signals">다른 사람들의 신호</a><a href="https://github.com/Zimins/token-voyage">GitHub</a><a href="/en" lang="en" hreflang="en">English</a></nav></header>
 <main>
-<h1>2026년에 쓴 AI 토큰을 한 줄로 인쇄하면 어디까지 닿을까요?</h1>
-<p class="lead">Claude Code, Codex, Gemini CLI 같은 AI 에이전트가 내 컴퓨터에 남긴 2026년 기록을 모아 3D 리포트로 보여 주는 스킬입니다. 토큰 하나를 1cm로 쳐서 책상에서 시작한 줄이 동네와 지구를 지나 우주 어디까지 가는지 따라갑니다.</p>
+<section class="hero" aria-label="예시 여행 재생">
+<div class="stage" data-hero="stage" aria-hidden="true"><picture>
+<source media="(prefers-reduced-motion: reduce) and (max-aspect-ratio: 4/5)" srcset="/hero/seoul-tall-end.webp">
+<source media="(prefers-reduced-motion: reduce)" srcset="/hero/seoul-wide-end.webp">
+<source media="(max-aspect-ratio: 4/5)" srcset="/hero/seoul-tall-start.webp">
+<img src="/hero/seoul-wide-start.webp" alt="" width="1600" height="900" fetchpriority="high">
+</picture></div>
+<div class="front">
+<div class="say">
+<h1>2026년에 쓴 AI&nbsp;토큰을 한&nbsp;줄로 인쇄하면 어디까지 닿을까요?</h1>
+<p class="lead">Claude Code, Codex, Gemini CLI가 내 컴퓨터에 남긴 2026년 기록을 모아 3D 리포트로 보여 주는 스킬입니다. 토큰 하나는 1cm입니다.</p>
 <div class="actions"><a class="btn btn--main" href="#install">설치하기</a><a class="btn" href="/demo/">예시 리포트 보기</a></div>
-<figure>
-<a href="/demo/"><img src="/img/earth-ko.webp" alt="지구를 둘러싼 고리. 내 줄의 끝이 27,700km에 닿아 있다" width="2400" height="1260"></a>
-<div class="pair"><a href="/demo/"><img src="/img/desk-ko.webp" alt="책상 위 노트북에서 빛나는 글자 줄이 뻗어 나간다. 토큰 27억 개" width="1600" height="840" loading="lazy"></a><a href="/demo/"><img src="/img/home-ko.webp" alt="밤의 집과 마당 위로 글자 줄이 지나간다" width="1600" height="840" loading="lazy"></a></div>
-<figcaption>지어낸 데이터로 만든 예시입니다. 그림을 누르면 직접 움직여 볼 수 있습니다.</figcaption>
-</figure>
+</div>
+<div class="trip">
+<div aria-hidden="true">
+<p class="who"><b>예시</b> <span data-hero="who">서울, 주말에 앱을 만드는 사람</span></p>
+<p class="count"><strong data-hero="tokens">84,216,530</strong> 토큰</p>
+<p class="reach"><strong data-hero="far">842km</strong> <span data-hero="place">서울에서 오사카까지 가는 거리</span></p>
+</div>
+<div class="tabs"><button type="button" class="toggle" data-hero="toggle" data-on="1" aria-label="재생 멈추기"></button>
+<button type="button" data-trip aria-pressed="true" aria-label="서울, 주말에 앱을 만드는 사람. 84,216,530 토큰, 842km. 서울에서 오사카까지 가는 거리"><span>서울</span></button>
+<button type="button" data-trip aria-pressed="false" aria-label="베를린, 스타트업 개발자. 2,768,270,190 토큰, 27,700km. 지구 지름의 두 배가 넘는 거리"><span>베를린</span></button>
+<button type="button" data-trip aria-pressed="false" aria-label="뉴욕, 에이전트를 밤새 돌리는 사람. 42,137,905,264 토큰, 421,000km. 달을 지나친 거리"><span>뉴욕</span></button>
+</div>
+<p class="note">사람과 숫자는 지어낸 것입니다.</p>
+</div>
+</div>
+<script type="application/json">{"pause":"재생 멈추기","play":"재생하기","places":[[0,"책상 위"],[1.5,"책상을 벗어나는 중"],[10,"집 밖으로 나가는 중"],[100,"골목을 지나는 중"],[500,"동네를 벗어나는 중"],[5000,"도시를 가로지르는 중"],[50000,"대도시권을 벗어나는 중"],[1000000,"나라 하나보다 길어짐"],[4000000,"대륙 하나보다 길어짐"],[12742000,"지구 지름보다 길어짐"],[40075017,"지구 한 바퀴보다 길어짐"],[142984000,"목성 지름보다 길어짐"],[384400000,"달을 지나는 중"]],"trips":{"seoul":{"who":"서울, 주말에 앱을 만드는 사람","end":"서울에서 오사카까지 가는 거리"},"berlin":{"who":"베를린, 스타트업 개발자","end":"지구 지름의 두 배가 넘는 거리"},"newyork":{"who":"뉴욕, 에이전트를 밤새 돌리는 사람","end":"달을 지나친 거리"}}}</script>
+</section>
 
 <section id="install">
 <h2>AI에게 이렇게 말하면 설치됩니다</h2>
@@ -55,6 +77,11 @@
 
 <section>
 <h2>리포트에 들어 있는 것</h2>
+<figure>
+<a href="/demo/"><img src="/img/earth-ko.webp" alt="지구를 둘러싼 고리. 내 줄의 끝이 27,700km에 닿아 있다" width="2400" height="1260" loading="lazy"></a>
+<div class="pair"><a href="/demo/"><img src="/img/desk-ko.webp" alt="책상 위 노트북에서 빛나는 글자 줄이 뻗어 나간다. 토큰 27억 개" width="1600" height="840" loading="lazy"></a><a href="/demo/"><img src="/img/home-ko.webp" alt="밤의 집과 마당 위로 글자 줄이 지나간다" width="1600" height="840" loading="lazy"></a></div>
+<figcaption>지어낸 데이터로 만든 예시입니다. 그림을 누르면 직접 움직여 볼 수 있습니다.</figcaption>
+</figure>
 <ul>
 <li><b>스토리와 탐색.</b> 책상에서 우주까지 가는 여행입니다. 직접 확대하고 축소하며 돌아다닐 수도 있습니다.</li>
 <li><b>여권.</b> 줄이 닿은 곳마다 스탬프가 찍힙니다.</li>

@@ -24,18 +24,40 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="stylesheet" href="/style.css">
+<script src="/hero.js" defer></script>
 </head>
-<body>
+<body class="landing">
 <header><strong>Token Voyage</strong><nav><a href="/signals">Signals from others</a><a href="https://github.com/Zimins/token-voyage">GitHub</a><a href="/" lang="ko" hreflang="ko">한국어</a></nav></header>
 <main>
+<section class="hero" aria-label="Example trips">
+<div class="stage" data-hero="stage" aria-hidden="true"><picture>
+<source media="(prefers-reduced-motion: reduce) and (max-aspect-ratio: 4/5)" srcset="/hero/seoul-tall-end.webp">
+<source media="(prefers-reduced-motion: reduce)" srcset="/hero/seoul-wide-end.webp">
+<source media="(max-aspect-ratio: 4/5)" srcset="/hero/seoul-tall-start.webp">
+<img src="/hero/seoul-wide-start.webp" alt="" width="1600" height="900" fetchpriority="high">
+</picture></div>
+<div class="front">
+<div class="say">
 <h1>If you printed your 2026 AI tokens in one line, how far would it reach?</h1>
-<p class="lead">This skill collects what AI agents such as Claude Code, Codex and Gemini CLI logged on your computer in 2026 and turns it into a 3D report. Each token is 1 cm. The line starts at your desk, and you follow it past your street and around the Earth to wherever it ends.</p>
+<p class="lead">A skill that turns what Claude Code, Codex and Gemini CLI logged on your computer in 2026 into a 3D report. Each token is 1 cm.</p>
 <div class="actions"><a class="btn btn--main" href="#install">Install</a><a class="btn" href="/demo/">See a sample report</a></div>
-<figure>
-<a href="/demo/"><img src="/img/earth-en.webp" alt="Rings around the Earth. The end of the line is 17,200 miles out" width="2400" height="1260"></a>
-<div class="pair"><a href="/demo/"><img src="/img/desk-en.webp" alt="A glowing line of characters leaves a laptop on a desk. 2.8 billion tokens" width="1600" height="840" loading="lazy"></a><a href="/demo/"><img src="/img/home-en.webp" alt="The line passes over a house and garden at night" width="1600" height="840" loading="lazy"></a></div>
-<figcaption>A sample made from invented data. Select the picture to explore it yourself.</figcaption>
-</figure>
+</div>
+<div class="trip">
+<div aria-hidden="true">
+<p class="who"><b>Example</b> <span data-hero="who">Seoul, builds apps at weekends</span></p>
+<p class="count"><strong data-hero="tokens">84,216,530</strong> tokens</p>
+<p class="reach"><strong data-hero="far">523 mi</strong> <span data-hero="place">About as far as from Seoul to Osaka</span></p>
+</div>
+<div class="tabs"><button type="button" class="toggle" data-hero="toggle" data-on="1" aria-label="Pause"></button>
+<button type="button" data-trip aria-pressed="true" aria-label="Seoul, builds apps at weekends. 84,216,530 tokens, 523 mi. About as far as from Seoul to Osaka"><span>Seoul</span></button>
+<button type="button" data-trip aria-pressed="false" aria-label="Berlin, developer at a startup. 2,768,270,190 tokens, 17,200 mi. More than twice the width of the Earth"><span>Berlin</span></button>
+<button type="button" data-trip aria-pressed="false" aria-label="New York, runs agents all night. 42,137,905,264 tokens, 262,000 mi. Past the Moon"><span>New York</span></button>
+</div>
+<p class="note">The people and the numbers are invented.</p>
+</div>
+</div>
+<script type="application/json">{"pause":"Pause","play":"Play","places":[[0,"On the desk"],[1.5,"Off the desk"],[10,"Out of the house"],[100,"Down the street"],[500,"Out of the neighbourhood"],[5000,"Across the city"],[50000,"Past the suburbs"],[1000000,"Longer than a country"],[4000000,"Longer than a continent"],[12742000,"Longer than the Earth is wide"],[40075017,"Longer than a trip around the Earth"],[142984000,"Longer than Jupiter is wide"],[384400000,"Passing the Moon"]],"trips":{"seoul":{"who":"Seoul, builds apps at weekends","end":"About as far as from Seoul to Osaka"},"berlin":{"who":"Berlin, developer at a startup","end":"More than twice the width of the Earth"},"newyork":{"who":"New York, runs agents all night","end":"Past the Moon"}}}</script>
+</section>
 
 <section id="install">
 <h2>Tell your AI to install it</h2>
@@ -55,6 +77,11 @@
 
 <section>
 <h2>What is in the report</h2>
+<figure>
+<a href="/demo/"><img src="/img/earth-en.webp" alt="Rings around the Earth. The end of the line is 17,200 miles out" width="2400" height="1260" loading="lazy"></a>
+<div class="pair"><a href="/demo/"><img src="/img/desk-en.webp" alt="A glowing line of characters leaves a laptop on a desk. 2.8 billion tokens" width="1600" height="840" loading="lazy"></a><a href="/demo/"><img src="/img/home-en.webp" alt="The line passes over a house and garden at night" width="1600" height="840" loading="lazy"></a></div>
+<figcaption>A sample made from invented data. Select the picture to explore it yourself.</figcaption>
+</figure>
 <ul>
 <li><b>Story and Explore.</b> A trip from your desk into space. You can also zoom and look around freely.</li>
 <li><b>Passport.</b> A stamp for every place your line reaches.</li>

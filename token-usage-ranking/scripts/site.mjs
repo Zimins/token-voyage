@@ -112,7 +112,8 @@ ${body}</main>
 `);
 }
 for (const name of ["style.css", "page.css", "copy.js", "demo.js", "favicon.svg", "favicon.ico", "apple-touch-icon.png", "_headers", "_redirects"]) cpSync(join(site, name), join(out, name));
-if (existsSync(join(site, "img"))) cpSync(join(site, "img"), join(out, "img"), { recursive: true });
+for (const name of ["img", "hero"]) cpSync(join(site, name), join(out, name), { recursive: true }); // site/hero/ is made by scripts/hero.mjs
+await build({ entryPoints: [join(site, "hero.js")], bundle: true, minify: true, format: "iife", target: "es2022", charset: "utf8", outfile: join(out, "hero.js"), logLevel: "warning" });
 if (existsSync(join(root, "og"))) cpSync(join(root, "og"), join(out, "og"), { recursive: true }); // scenes for src/og.ts
 
 for (const file of readdirSync(out, { recursive: true })) if (!file.startsWith("og") && statSync(join(out, file)).isFile()) console.log(`${String(statSync(join(out, file)).size).padStart(9)}  ${file}`);

@@ -3,12 +3,15 @@
 import assert from "node:assert/strict";
 import { spawn, spawnSync } from "node:child_process";
 import { createHash, randomUUID } from "node:crypto";
-import { mkdtempSync, rmSync } from "node:fs";
+import { mkdtempSync, readFileSync, rmSync } from "node:fs";
 import { createServer } from "node:net";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
+import { TRIPS } from "../site/hero-path.js";
 
 const cwd = join(import.meta.dirname, "..");
+const sample = JSON.parse(readFileSync(join(cwd, "../token-usage-report/dev/fixtures/medium.json"), "utf8"));
+const sampleTotal = Object.values(sample.days).flatMap((agents) => Object.values(agents).flat()).reduce((sum, row) => sum + row.i + row.o + row.w + row.r, 0);
 const wrangler = join(cwd, "node_modules/.bin/wrangler");
 const state = mkdtempSync(join(tmpdir(), "token-usage-ranking-"));
 const env = { ...process.env, CI: "true" };
@@ -126,6 +129,17 @@ try {
     assert.ok(!/[{]{2}(BASE|SHA256|SIZE)/.test(page.bytes), path);
     for (const [, link] of path === "/demo/report" ? [] : String(page.bytes).matchAll(/(?:href|src)="(\/[^"#]*)/g)) assert.equal((await get(link)).status, 200, `${path} links to ${link}`);
   }
+
+  // The first screen: the clips are there and may be played, and the figures in the page are those of the clips.
+  assert.equal(TRIPS[1].tokens, sampleTotal, "the second trip has the numbers of the sample report");
+  for (const { id } of TRIPS) for (const shape of ["wide", "tall"]) assert.equal((await get(`/hero/${id}-${shape}.mp4`)).type, "video/mp4", id);
+  for (const path of ["/", "/en"]) {
+    const page = await get(path), html = String(page.bytes);
+    assert.match(page.policy, /media-src blob:; connect-src 'self'; /, path);
+    for (const { id, tokens } of TRIPS) assert.ok(html.includes(`${tokens.toLocaleString("en-US")} `) && html.includes(`"${id}":{`), `${path} ${id}`);
+    for (const [, picture] of html.matchAll(/srcset="([^"]+)"/g)) assert.equal((await get(picture)).type, "image/webp", picture);
+  }
+
   for (const path of ["/privacy.md", "/readme.md", "/readme.ko.md"]) assert.equal((await get(path)).type, "text/plain; charset=utf-8");
   assert.equal((await get("/nothing")).status, 404);
   assert.equal((await call("GET", "/v1")).body.service, "token-usage-ranking");
