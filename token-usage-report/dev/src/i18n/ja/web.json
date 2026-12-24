@@ -6,14 +6,14 @@
   "web.ogTextStart": "1トークンを1 cmとすると{distance}です。机から宇宙まで、線をたどってみてください。",
   "web.imageAlt": "{amount}、{distance}。光る線がどこまで届いたかを示す画像",
   "web.make": "自分の旅を作る",
-  "web.signals": "ほかのシグナル",
+  "web.signals": "ほかの人のシグナル",
   "web.source": "ソースコード（GitHub）",
   "web.copied": "このページのリンクをコピーしました。",
   "web.copyFail": "リンクをコピーできませんでした。ブラウザのアドレスバーからアドレスをコピーしてください。",
   "web.gone.title": "このリンクは開けません",
-  "web.gone.text": "作った人が削除したか、アドレスが間違っています。",
+  "web.gone.text": "削除されたか、アドレスが間違っています。",
   "web.own.story.intro.title": "使ったトークンをすべて一本の線に印刷したら。",
-  "web.own.story.intro.note": "1トークンは、印刷すると約1 cm。線はキーボードから始まります。",
+  "web.own.story.intro.note": "トークンは、AIが読み書きする文章の小さなかけらです。1つを印刷すると約1 cm。線はキーボードから始まります。",
   "web.own.story.total.context": "{period}に使われたのは",
   "web.own.story.total.contextAtLeast": "{period}に使われたのは少なくとも",
   "web.own.story.zoom.context": "すべてつなげて印刷すると、線の長さは",
@@ -78,5 +78,6 @@
   "web.own.solar.fact.planetStage": "太陽からの平均距離は{mean}（{au} AU）です。NASAの資料では、地球との最小距離は{min}とされています。線にある目印のリングは、最も接近するときの平均距離である{stage}に置いてあります。ここに描いた{date}には、地球から{now}の位置にありました。",
   "web.own.cosmos.fact.milkyWay": "ここから見ると、直径約{distance}の天の川銀河全体が、小さな光のしみ一つに縮みます。この旅の出来事は、すべてその中で起きました。",
   "web.own.cosmos.fact.here": "この線も、これまでに印刷されたすべてのトークンも、天の川銀河全体も、この一点の中に収まります。見える範囲の果ては、どの方向にも約{distance}先です。",
-  "web.own.galaxy.fact.here": "太陽も、地球も、トークンの線全体も、この一点の中にあります。天の川銀河の中心から{distance}、円盤の半径の半分を少し超えたあたりです。"
+  "web.own.galaxy.fact.here": "太陽も、地球も、トークンの線全体も、この一点の中にあります。天の川銀河の中心から{distance}、円盤の半径の半分を少し超えたあたりです。",
+  "web.privacy": "プライバシー"
 }

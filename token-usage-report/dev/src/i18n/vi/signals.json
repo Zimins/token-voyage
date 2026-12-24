@@ -23,5 +23,18 @@
   "signals.view.here": "{n} tín hiệu trong khung nhìn này",
   "signals.view.beyond": "Các tín hiệu ở xa hơn nữa",
   "signals.view.within": "Mọi tín hiệu đều nằm sâu phía trong",
-  "signals.view.none": "Quanh đây không có tín hiệu nào"
+  "signals.view.none": "Quanh đây không có tín hiệu nào",
+  "signals.own.desk.computerFact": "Đây là điểm xuất phát. Mọi khoảng cách đều được đo từ đây, với {length} cho mỗi token.",
+  "signals.own.earth.home": "Điểm xuất phát",
+  "signals.own.earth.home.fact": "Điểm xuất phát là thành phố chính của múi giờ được đặt trên thiết bị này. Trang này không biết các tín hiệu đến từ đâu. Múi giờ không bao giờ rời khỏi trang này.",
+  "signals.own.earth.home.factGuessed": "Điểm xuất phát là thành phố mặc định cho ngôn ngữ của trang này. Trang này không biết các tín hiệu đến từ đâu.",
+  "signals.own.earth.earth.fact": "Trái Đất có đường kính {diameter}. Khoảng cách được đo thẳng ra ngoài từ đỉnh Trái Đất, nên mặt đất tròn lùi dần xuống bên dưới.",
+  "signals.own.region.city": "Thành phố xuất phát",
+  "signals.own.moon.webb.fact": "Kính viễn vọng không gian James Webb bay vòng quanh điểm L2 của hệ Mặt Trời–Trái Đất, được đánh dấu bằng vòng nhỏ. L2 cách Trái Đất {distance}, ở hướng ngược hẳn với Mặt Trời. Vòng bay ấy rộng xấp xỉ quỹ đạo Mặt Trăng.",
+  "signals.own.solar.sub.earth": "điểm xuất phát",
+  "signals.own.solar.fact.earth": "Trái Đất quay quanh Mặt Trời ở khoảng cách {distance}. Mọi hành tinh ở đây được vẽ tại vị trí của chúng vào ngày {date}, ngày phân tháng Ba.",
+  "signals.own.solar.fact.planetMilestone": "Khoảng cách trung bình tới Mặt Trời là {mean} ({au} AU), và dải tô mờ trải từ điểm gần nhất đến điểm xa nhất. NASA ghi khoảng cách nhỏ nhất tới Trái Đất là {min}: vòng đánh dấu được vẽ đúng ở đó, gần như chạm vào mép dải hướng về Trái Đất. Vào ngày {date}, ngày được vẽ ở đây, hành tinh này cách Trái Đất {now}.",
+  "signals.own.solar.fact.planetStage": "Khoảng cách trung bình tới Mặt Trời là {mean} ({au} AU). NASA ghi khoảng cách nhỏ nhất tới Trái Đất là {min}. Vòng đánh dấu nằm ở {stage}, khoảng cách trung bình khi hành tinh này đi qua gần nhất. Vào ngày {date}, ngày được vẽ ở đây, hành tinh này cách Trái Đất {now}.",
+  "signals.own.cosmos.fact.here": "Mọi tín hiệu, mọi token từng được in ra và cả Dải Ngân Hà đều nằm gọn trong một điểm này. Rìa của những gì có thể thấy cách ta khoảng {distance} theo mọi hướng.",
+  "signals.own.galaxy.fact.here": "Mặt Trời, Trái Đất và mọi tín hiệu ở đây đều nằm ở một điểm này, cách trung tâm Dải Ngân Hà {distance}: hơn nửa đường ra mép đĩa một chút."
 }

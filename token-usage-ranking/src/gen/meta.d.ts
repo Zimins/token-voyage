@@ -14,6 +14,10 @@ export interface Texts {
   makeUrl: string;
   signalsText: string;
   signalsUrl: string;
+  privacyText: string;
+  privacyUrl: string;
+  sourceText: string;
+  sourceUrl: string;
   /** Absolute address of the page. */
   url: string;
   title: string;

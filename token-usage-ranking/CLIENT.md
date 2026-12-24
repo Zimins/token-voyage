@@ -122,7 +122,7 @@ sharing. Do not use the install id of the ranking.
 ```
 
 - Exactly these fields. `models` as in `/v1/submissions`, with the totals of 2026; the sum must not be larger than 1e15.
-- `name`: `null`, or 1 to 20 letters, digits, spaces and `- _ ' & ·`. Anything that could be an address is refused.
+- `name`: `null`, or 1 to 20 letters, digits, spaces and `- _ ' & ·`. Anything that could work as an address is refused, also letters that look like a dot, a slash or a colon.
 - `listed`: `true` shows the voyage in `/v1/signals`, without its name and link.
 
 Answer: `200 {"id":"<16 characters>"}`. The page is `/s/<id>`; `?l=<language code>` sets the language of its title and
@@ -134,7 +134,7 @@ preview picture. The same key always has the same id, so the link stays when the
 
 ## GET /v1/signals
 
-Voyages of people who chose to be shown: rounded tokens and up to three model names, largest first, at most 300.
+Voyages of people who chose to be shown: rounded tokens and up to three model names, largest first, at most 300 (chosen by chance when there are more).
 
 ```json
 { "signals": [{ "tokens": 51000000000, "models": ["claude-opus-5-5", "gpt-6.3-astra"] }] }
@@ -151,6 +151,7 @@ Voyages of people who chose to be shown: rounded tokens and up to three model na
 | 400 | `invalid_json` | fix the client |
 | 403 | `invalid_token` | no valid id in `Authorization` |
 | 403 | `not_a_participant` | offer to take part (again) |
+| 403 | `link_blocked` | the operator took this link down; it can only be deleted |
 | 404 | `not_found` | wrong path or method |
 | 413 | `payload_too_large` | send fewer entries |
 | 422 | `validation_failed` | the message names the first field that is wrong |

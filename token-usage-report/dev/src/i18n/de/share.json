@@ -70,20 +70,20 @@
   "share.axis.galaxy": "Galaxie",
   "share.axis.universe": "Universum",
   "share.far.desk": {
-    "one": "Reicht einmal quer über deinen Schreibtisch",
-    "other": "Reicht {n}-mal quer über deinen Schreibtisch"
+    "one": "Reicht einmal quer über einen Schreibtisch",
+    "other": "Reicht {n}-mal quer über einen Schreibtisch"
   },
   "share.far.room": {
     "one": "Reicht einmal quer durch das Zimmer",
     "other": "Reicht {n}-mal quer durch das Zimmer"
   },
   "share.far.home": {
-    "one": "Reicht einmal quer durch dein Zuhause",
-    "other": "Reicht {n}-mal quer durch dein Zuhause"
+    "one": "Reicht einmal quer durch ein Haus",
+    "other": "Reicht {n}-mal quer durch ein Haus"
   },
   "share.far.street": {
-    "one": "Reicht einmal deine ganze Straße entlang",
-    "other": "Reicht {n}-mal deine ganze Straße entlang"
+    "one": "Reicht einmal eine ganze Straße entlang",
+    "other": "Reicht {n}-mal eine ganze Straße entlang"
   },
   "share.far.neighbourhood": {
     "one": "Reicht einmal quer durch das Viertel",
@@ -200,7 +200,7 @@
   "share.link.listedHint": "Ohne deinen Namen und ohne Link: nur eine gerundete Token-Zahl und bis zu drei deiner Top-Modelle.",
   "share.link.make": "Link erstellen und kopieren",
   "share.link.making": "Link wird erstellt …",
-  "share.link.unsure": "Der Server hat nicht geantwortet. Deshalb ist nicht sicher, ob der Link online ist. Du kannst ihn noch einmal erstellen oder löschen.",
+  "share.link.unsure": "Noch ist nicht sicher, ob der Link erstellt wurde. Du kannst ihn noch einmal erstellen oder löschen.",
   "share.link.address": "Link zum Teilen",
   "share.link.copy": "Link kopieren",
   "share.link.send": "An andere App senden",
@@ -224,5 +224,6 @@
   "share.link.error.rejected": "Der Server hat diese Angaben nicht angenommen. Versuche es mit einem anderen Namen.",
   "share.link.error.server": "Beim Server gab es ein Problem. Versuche es gleich noch einmal.",
   "share.link.error.storage": "Dieser Browser konnte die Angaben zum Link nicht speichern. Deshalb wurde kein Link erstellt: Du könntest ihn später nicht löschen. Versuche es mit Chrome oder Edge.",
-  "share.image.title": "Als Bild speichern"
+  "share.image.title": "Als Bild speichern",
+  "share.link.error.blocked": "Dieser Link wurde vom Betreiber geschlossen und lässt sich nicht wieder öffnen. Fragen: contact@lightsoft.dev"
 }

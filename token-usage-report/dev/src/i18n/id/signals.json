@@ -23,5 +23,18 @@
   "signals.view.here": "{n} sinyal di tampilan ini",
   "signals.view.beyond": "Sinyalnya ada lebih jauh lagi",
   "signals.view.within": "Semua sinyal jauh di dalam tampilan ini",
-  "signals.view.none": "Tidak ada sinyal di sekitar sini"
+  "signals.view.none": "Tidak ada sinyal di sekitar sini",
+  "signals.own.desk.computerFact": "Ini titik awalnya. Semua jarak diukur dari sini, dengan {length} per token.",
+  "signals.own.earth.home": "Titik awal",
+  "signals.own.earth.home.fact": "Titik awalnya adalah kota utama zona waktu yang diatur di perangkat ini. Halaman ini tidak tahu dari mana sinyal-sinyal itu berasal. Zona waktu itu tidak pernah keluar dari halaman ini.",
+  "signals.own.earth.home.factGuessed": "Titik awalnya adalah kota bawaan untuk bahasa halaman ini. Halaman ini tidak tahu dari mana sinyal-sinyal itu berasal.",
+  "signals.own.earth.earth.fact": "Diameter Bumi {diameter}. Jarak diukur lurus ke luar dari puncaknya, sehingga permukaan yang bulat makin menjauh di bawahnya.",
+  "signals.own.region.city": "Kota titik awal",
+  "signals.own.moon.webb.fact": "Teleskop Luar Angkasa James Webb mengitari titik L2 Matahari–Bumi, yang ditandai dengan cincin kecil. L2 berjarak {distance} dari Bumi, tepat menjauhi Matahari. Lebar lintasan teleskop ini kira-kira sama dengan orbit Bulan.",
+  "signals.own.solar.sub.earth": "titik awal",
+  "signals.own.solar.fact.earth": "Bumi mengorbit Matahari pada jarak {distance}. Setiap planet di sini digambar di posisinya pada {date}, saat ekuinoks Maret.",
+  "signals.own.solar.fact.planetMilestone": "Jarak rata-ratanya dari Matahari {mean} ({au} AU), dan jalur yang diarsir membentang dari jarak terdekat sampai terjauhnya. NASA mencantumkan {min} sebagai jarak minimumnya dari Bumi: cincin perhentiannya digambar di sana, hampir menyentuh tepi jalur yang menghadap Bumi. Pada {date}, hari yang digambar di sini, jaraknya {now} dari Bumi.",
+  "signals.own.solar.fact.planetStage": "Jarak rata-ratanya dari Matahari {mean} ({au} AU). NASA mencantumkan {min} sebagai jarak minimumnya dari Bumi. Cincin perhentiannya berada di {stage}, yaitu jarak rata-rata saat planet ini melintas paling dekat. Pada {date}, hari yang digambar di sini, jaraknya {now} dari Bumi.",
+  "signals.own.cosmos.fact.here": "Semua sinyal, semua token yang pernah dicetak, dan seluruh Bima Sakti muat di dalam satu titik ini. Tepi dari apa yang bisa dilihat berjarak sekitar {distance} ke segala arah.",
+  "signals.own.galaxy.fact.here": "Matahari, Bumi, dan semua sinyal di sini ada di satu titik ini, {distance} dari pusat Bima Sakti: sedikit lebih dari setengah jalan ke luar piringan."
 }

@@ -25,5 +25,18 @@
   },
   "signals.view.beyond": "신호는 더 먼 곳에 있습니다",
   "signals.view.within": "신호는 모두 저 안쪽에 있습니다",
-  "signals.view.none": "이 근처에는 신호가 없습니다"
+  "signals.view.none": "이 근처에는 신호가 없습니다",
+  "signals.own.desk.computerFact": "여기가 출발점입니다. 신호까지의 거리는 모두 여기서 잽니다. 토큰 하나가 {length}입니다.",
+  "signals.own.earth.home": "출발점",
+  "signals.own.earth.home.fact": "지금 이 페이지를 보는 컴퓨터의 시간대를 읽어 그 대표 도시를 출발점으로 삼았습니다. 신호를 보낸 사람들이 어디에 있는지는 알지 못합니다. 시간대는 이 페이지 밖으로 나가지 않습니다.",
+  "signals.own.earth.home.factGuessed": "이 페이지 언어의 기본 도시를 출발점으로 삼았습니다. 신호를 보낸 사람들이 어디에 있는지는 알지 못합니다.",
+  "signals.own.earth.earth.fact": "지구의 지름은 {diameter}입니다. 거리는 지구 꼭대기에서 곧게 뻗은 방향으로 재기 때문에, 둥근 땅은 아래로 점점 멀어집니다.",
+  "signals.own.region.city": "출발점이 있는 도시",
+  "signals.own.moon.webb.fact": "제임스 웹 우주망원경은 작은 고리로 표시한 태양–지구 L2 지점의 둘레를 돕니다. L2는 지구에서 태양 반대쪽으로 {distance} 떨어져 있습니다. 망원경이 도는 고리의 크기는 달의 궤도와 비슷합니다.",
+  "signals.own.solar.sub.earth": "출발점",
+  "signals.own.solar.fact.earth": "지구는 태양에서 {distance} 떨어져 돕니다. 여기 있는 행성은 모두 춘분날인 {date}의 자리에 그렸습니다.",
+  "signals.own.solar.fact.planetMilestone": "태양에서의 평균 거리는 {mean}({au} AU)이고, 옅게 칠한 띠는 태양에 가장 가까울 때와 가장 멀 때 사이입니다. NASA 자료표에 실린 지구와의 최소 거리는 {min}입니다. 이정표 고리를 바로 이 거리에 그렸고, 띠에서 지구를 향한 쪽 가장자리에 거의 닿습니다. 여기에 그린 날({date})에는 지구에서 {now} 떨어져 있었습니다.",
+  "signals.own.solar.fact.planetStage": "태양에서의 평균 거리는 {mean}({au} AU)입니다. NASA 자료표에 실린 지구와의 최소 거리는 {min}입니다. 이정표 고리는 가까이 지나갈 때의 평균 거리인 {stage}에 놓여 있습니다. 여기에 그린 날({date})에는 지구에서 {now} 떨어져 있었습니다.",
+  "signals.own.cosmos.fact.here": "모든 신호도, 지금까지 인쇄된 모든 토큰도, 우리은하 전체도 이 한 점 안에 들어갑니다. 볼 수 있는 우주의 끝은 어느 방향으로나 약 {distance} 떨어져 있습니다.",
+  "signals.own.galaxy.fact.here": "태양과 지구, 그리고 여기 있는 신호가 모두 이 한 점에 있습니다. 우리은하 중심에서 {distance} 떨어진 곳으로, 원반의 절반을 조금 넘게 나온 자리입니다."
 }

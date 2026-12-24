@@ -65,16 +65,16 @@
   "share.axis.galaxy": "Thiên hà",
   "share.axis.universe": "Vũ trụ",
   "share.far.desk": {
-    "other": "Đủ dài để băng qua bàn của bạn {n} lần"
+    "other": "Đủ dài để băng qua một chiếc bàn {n} lần"
   },
   "share.far.room": {
     "other": "Đủ dài để băng qua căn phòng {n} lần"
   },
   "share.far.home": {
-    "other": "Đủ dài để băng qua nhà của bạn {n} lần"
+    "other": "Đủ dài để băng qua một ngôi nhà {n} lần"
   },
   "share.far.street": {
-    "other": "Đủ dài để đi hết con phố của bạn {n} lần"
+    "other": "Đủ dài để đi hết một con phố {n} lần"
   },
   "share.far.neighbourhood": {
     "other": "Đủ dài để băng qua khu phố {n} lần"
@@ -163,7 +163,7 @@
   "share.link.listedHint": "Không kèm tên hay liên kết của bạn: chỉ có số token đã làm tròn và tối đa ba mô hình bạn dùng nhiều nhất.",
   "share.link.make": "Tạo và sao chép liên kết",
   "share.link.making": "Đang tạo liên kết…",
-  "share.link.unsure": "Máy chủ không trả lời, nên không rõ liên kết đã mở được hay chưa. Bạn có thể tạo lại hoặc xóa liên kết.",
+  "share.link.unsure": "Chưa rõ liên kết đã được tạo hay chưa. Bạn có thể tạo lại hoặc xóa liên kết.",
   "share.link.address": "Liên kết chia sẻ",
   "share.link.copy": "Sao chép liên kết",
   "share.link.send": "Gửi sang ứng dụng khác",
@@ -187,5 +187,6 @@
   "share.link.error.rejected": "Máy chủ không chấp nhận nội dung này. Hãy thử một tên khác.",
   "share.link.error.server": "Máy chủ gặp sự cố. Hãy thử lại sau giây lát.",
   "share.link.error.storage": "Trình duyệt này không lưu được thông tin, nên chưa có liên kết nào được tạo: nếu tạo, sau này bạn sẽ không xóa được. Hãy thử Chrome hoặc Edge.",
-  "share.image.title": "Lưu thành hình ảnh"
+  "share.image.title": "Lưu thành hình ảnh",
+  "share.link.error.blocked": "Người vận hành đã đóng liên kết này, nên không thể mở lại. Mọi thắc mắc: contact@lightsoft.dev"
 }

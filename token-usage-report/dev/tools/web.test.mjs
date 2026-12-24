@@ -59,6 +59,20 @@ test('app.t: 웹 페이지에서만 바뀐다', () => {
   assert.equal(page.t('story.total.context', { period: '2026년' }), '2026년 동안 쓴 양은');
   assert.equal(page.t('web.make'), report.t('web.make'));
 });
+test('신호 페이지에는 줄이 없다: signals.own.<키> 가 먼저 대신하고, 줄을 말하지 않는다', () => {
+  const signals = make(META.signalsPayload(), 'ko'), shared = make(sharedReport(), 'ko');
+  assert.deepEqual([signals.t('earth.home'), shared.t('earth.home')], ['출발점', '줄이 시작되는 곳']);
+  assert.equal(signals.t('shell.noWebgl'), shared.t('shell.noWebgl'), '따로 정하지 않은 글은 web.own 을 쓴다');
+  for (const [lang, line] of [['ko', /(^|[^한])줄/], ['en', /\bline\b/i]]) {
+    const table = textsOf(lang);
+    for (const [key, value] of Object.entries(table).filter(([k]) => k.startsWith('signals.own.'))) {
+      const base = key.slice('signals.own.'.length);
+      assert.ok(base in table, `${key}: 바꿀 글이 없다`);
+      assert.ok(slots(table[base]).includes(slots(value)), `${lang} ${key}: 칸이 다르다`);
+      for (const s of forms(value)) assert.doesNotMatch(s, line, `${lang} ${key}`);
+    }
+  }
+});
 
 test('공유된 여행의 자료는 서버가 만드는 것과 같은 모양이다', () => {
   const page = sharedReport(), models = page.days['2026-01-01'].shared.map((r) => ({ model: r.m, tokens: r.x }));

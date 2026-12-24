@@ -6,14 +6,14 @@
   "web.ogTextStart": "À raison de 1 cm par token, cela fait {distance}. Suivez la ligne du bureau jusqu’à l’espace.",
   "web.imageAlt": "{amount}, {distance}. Une image qui montre jusqu’où va la ligne lumineuse",
   "web.make": "Créer votre voyage",
-  "web.signals": "Autres signaux",
+  "web.signals": "Signaux des autres",
   "web.source": "Code source (GitHub)",
   "web.copied": "Le lien de cette page est copié.",
   "web.copyFail": "Le lien n’a pas pu être copié. Copiez l’adresse dans la barre d’adresse du navigateur.",
   "web.gone.title": "Ce lien ne s’ouvre pas",
-  "web.gone.text": "La personne qui l’a créé l’a supprimé, ou l’adresse est incorrecte.",
+  "web.gone.text": "Il a été supprimé, ou l’adresse est incorrecte.",
   "web.own.story.intro.title": "Imprimons tous les tokens sur une seule ligne de texte.",
-  "web.own.story.intro.note": "Un token imprimé fait environ 1 cm. La ligne commence au clavier.",
+  "web.own.story.intro.note": "Les tokens sont les petits morceaux de texte qu’une IA lit et écrit. Un token imprimé fait environ 1 cm. La ligne commence au clavier.",
   "web.own.story.total.context": "{period} : le total est de",
   "web.own.story.total.contextAtLeast": "{period} : le total est d’au moins",
   "web.own.story.zoom.context": "Imprimée bout à bout, la ligne mesure",
@@ -82,5 +82,6 @@
   "web.own.solar.fact.planetStage": "Sa distance moyenne au Soleil est de {mean} ({au} ua). La NASA indique {min} comme distance minimale à la Terre. L’anneau-repère de la planète sur la ligne se trouve à {stage}, la distance moyenne quand elle passe au plus près. Le {date}, le jour dessiné ici, elle était à {now} de la Terre.",
   "web.own.cosmos.fact.milkyWay": "D’ici, toute la Voie lactée, qui fait environ {distance} de diamètre, se réduit à une simple tache de lumière. Tout ce que montre ce voyage s’est passé à l’intérieur.",
   "web.own.cosmos.fact.here": "La ligne, tous les tokens jamais imprimés et la Voie lactée tout entière tiennent en ce seul point. La limite de ce que l’on peut voir est à environ {distance} dans toutes les directions.",
-  "web.own.galaxy.fact.here": "Le Soleil, la Terre et toute la ligne de tokens tiennent en ce seul point, à {distance} du centre de la Voie lactée : un peu plus qu’à mi-chemin du bord du disque."
+  "web.own.galaxy.fact.here": "Le Soleil, la Terre et toute la ligne de tokens tiennent en ce seul point, à {distance} du centre de la Voie lactée : un peu plus qu’à mi-chemin du bord du disque.",
+  "web.privacy": "Confidentialité"
 }

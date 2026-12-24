@@ -70,20 +70,20 @@
   "share.axis.galaxy": "Galaxy",
   "share.axis.universe": "Universe",
   "share.far.desk": {
-    "one": "Far enough to cross your desk",
-    "other": "Far enough to cross your desk {n} times"
+    "one": "Far enough to cross a desk",
+    "other": "Far enough to cross a desk {n} times"
   },
   "share.far.room": {
     "one": "Far enough to cross the room",
     "other": "Far enough to cross the room {n} times"
   },
   "share.far.home": {
-    "one": "Far enough to cross your home",
-    "other": "Far enough to cross your home {n} times"
+    "one": "Far enough to cross a home",
+    "other": "Far enough to cross a home {n} times"
   },
   "share.far.street": {
-    "one": "Far enough to run the length of your street",
-    "other": "Far enough to run the length of your street {n} times"
+    "one": "Far enough to run the length of a street",
+    "other": "Far enough to run the length of a street {n} times"
   },
   "share.far.neighbourhood": {
     "one": "Far enough to cross the neighbourhood",
@@ -200,7 +200,7 @@
   "share.link.listedHint": "Without your name or link: only a rounded token count and up to three of your top models.",
   "share.link.make": "Create and copy link",
   "share.link.making": "Creating the link…",
-  "share.link.unsure": "There was no answer from the server, so the link may or may not be online. You can create it again or delete it.",
+  "share.link.unsure": "It is not clear yet whether the link was created. You can create it again or delete it.",
   "share.link.address": "Share link",
   "share.link.copy": "Copy link",
   "share.link.send": "Send to another app",
@@ -224,5 +224,6 @@
   "share.link.error.rejected": "The server did not accept this. Try another name.",
   "share.link.error.server": "Something went wrong on the server. Try again in a moment.",
   "share.link.error.storage": "This browser could not save the record, so no link was created: you would not be able to delete it later. Try Chrome or Edge.",
-  "share.image.title": "Save as an image"
+  "share.image.title": "Save as an image",
+  "share.link.error.blocked": "The operator closed this link, so it cannot be opened again. Questions: contact@lightsoft.dev"
 }

@@ -4,7 +4,8 @@
 //   지금 실제로 어떤 상태인지(시스템이 움직임을 줄이라고 했는지, 자동 화질이 낮춰졌는지)는 컨트롤 밑의 설명에 적고, 바뀌면 그 문장만 고친다.
 import { el } from '../util/dom.js';
 import { LANGS } from '../i18n.js';
-import { REPO_URL } from '../data/links.js';
+import { REPO_URL, SITE_URL } from '../data/links.js';
+import { privacyPath } from '../web/meta.js';
 import { MOON } from '../data/world.js';
 
 export function init(app) {
@@ -79,9 +80,10 @@ export function init(app) {
     body.append(
       group(t('settings.group.region'), langRow, distanceRow),
       ...(app.periods.length > 1 ? [group(t('settings.group.data'), periodRow)] : []), // 한 해만 담은 리포트에서는 고를 기간이 없다
-      group(t('settings.group.display'), scene ? autoplayRow : null, motionRow, scene ? qualityRow : null),
+      group(t('settings.group.display'), scene && app.modes.includes('story') ? autoplayRow : null, motionRow, scene ? qualityRow : null),
       el('p', { class: 'panel__note settings__note', text: settings.persistent ? t('settings.saved') : t('settings.notSaved') }),
-      el('p', { class: 'panel__note settings__source' }, el('a', { class: 'settings__link', href: REPO_URL, target: '_blank', rel: 'noopener noreferrer', text: t('web.source') })),
+      el('p', { class: 'panel__note settings__source' }, el('a', { class: 'settings__link', href: REPO_URL, target: '_blank', rel: 'noopener noreferrer', text: t('web.source') }),
+        el('a', { class: 'settings__link', href: (app.web ? '' : SITE_URL) + privacyPath(app.lang.code), target: '_blank', rel: 'noopener noreferrer', text: t('web.privacy') })),
     );
     return () => { for (const off of offs) off(); };
   }

@@ -16,7 +16,7 @@ node build.mjs            # writes ../assets/template.html
 open out/medium.html      # a report with made-up data
 
 # the server
-cd ../../token-usage-ranking && pnpm install && pnpm check
+cd ../../token-usage-ranking && pnpm install && pnpm check    # after a build of the report
 ```
 
 The server runs locally without a Cloudflare account.

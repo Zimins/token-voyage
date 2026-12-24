@@ -33,5 +33,18 @@
   },
   "signals.view.beyond": "Os sinais estão mais longe",
   "signals.view.within": "Todos os sinais estão bem mais para dentro",
-  "signals.view.none": "Não há sinais por aqui"
+  "signals.view.none": "Não há sinais por aqui",
+  "signals.own.desk.computerFact": "Este é o ponto de partida. Todas as distâncias são medidas a partir daqui, a {length} por token.",
+  "signals.own.earth.home": "Ponto de partida",
+  "signals.own.earth.home.fact": "O ponto de partida é a principal cidade do fuso horário configurado neste dispositivo. Esta página não sabe de onde vêm os sinais. O fuso horário nunca sai desta página.",
+  "signals.own.earth.home.factGuessed": "O ponto de partida é uma cidade padrão para o idioma desta página. Esta página não sabe de onde vêm os sinais.",
+  "signals.own.earth.earth.fact": "A Terra tem {diameter} de diâmetro. As distâncias são medidas a partir do alto dela, sempre reto para fora, então o solo redondo vai ficando para baixo.",
+  "signals.own.region.city": "A cidade de partida",
+  "signals.own.moon.webb.fact": "O telescópio espacial James Webb gira em torno do ponto L2 do sistema Sol-Terra, marcado pelo anel pequeno. L2 fica a {distance} da Terra, na direção oposta ao Sol. Essa órbita é mais ou menos tão larga quanto a da Lua.",
+  "signals.own.solar.sub.earth": "o ponto de partida",
+  "signals.own.solar.fact.earth": "A Terra gira em torno do Sol a {distance}. Todos os planetas aqui estão desenhados onde estavam em {date}, o equinócio de março.",
+  "signals.own.solar.fact.planetMilestone": "A distância média até o Sol é de {mean} ({au} UA), e a faixa sombreada vai do ponto mais próximo ao mais distante. A NASA indica {min} como distância mínima até a Terra: é ali que o anel do planeta está desenhado, quase tocando a borda da faixa voltada para a Terra. Em {date}, o dia desenhado aqui, o planeta estava a {now} da Terra.",
+  "signals.own.solar.fact.planetStage": "A distância média até o Sol é de {mean} ({au} UA). A NASA indica {min} como distância mínima até a Terra. O anel do planeta fica a {stage}, a distância média quando ele passa mais perto. Em {date}, o dia desenhado aqui, o planeta estava a {now} da Terra.",
+  "signals.own.cosmos.fact.here": "Todos os sinais, todos os tokens já impressos e a Via Láctea inteira cabem neste único ponto. A borda do que se pode ver fica a cerca de {distance} em todas as direções.",
+  "signals.own.galaxy.fact.here": "O Sol, a Terra e todos os sinais daqui estão neste único ponto, a {distance} do centro da Via Láctea: pouco mais de meio caminho até a borda do disco."
 }

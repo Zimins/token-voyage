@@ -43,6 +43,8 @@ interface Page {
   image: string;
   /** What #plain says: the text that one sees until the app runs, and all there is without JavaScript or WebGL. */
   plain: Html;
+  /** Its own address for search engines. */
+  canonical?: string;
   /** What the app shows. Without it the page has no app. */
   payload?: unknown;
 }
@@ -57,7 +59,7 @@ function render(meta: Texts, page: Page): Response {
 <meta name="color-scheme" content="dark">
 <title>${meta.title}</title>
 <meta name="description" content="${page.description}">
-${page.index ? "" : html`<meta name="robots" content="noindex">\n`}<meta property="og:type" content="website">
+${page.index ? "" : html`<meta name="robots" content="noindex">\n`}${page.canonical ? html`<link rel="canonical" href="${page.canonical}">\n` : ""}<meta property="og:type" content="website">
 <meta property="og:site_name" content="${meta.siteName}">
 <meta property="og:title" content="${page.ogTitle}">
 <meta property="og:description" content="${page.description}">
@@ -75,12 +77,14 @@ ${page.index ? "" : html`<meta name="robots" content="noindex">\n`}<meta propert
 <meta name="twitter:image:alt" content="${meta.imageAlt}">
 <meta name="theme-color" content="#05060a">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 ${app ? html`<link rel="stylesheet" href="${APP.css}">\n` : ""}<link rel="stylesheet" href="/page.css">
 </head>
 <body>
 ${app ? new Html(APP.nodes) : ""}
-<main id="plain"><div>
+<main id="plain" lang="${meta.lang}" dir="${meta.dir}"><div>
 ${page.plain}
+<p class="links links--small"><a href="${meta.privacyUrl}">${meta.privacyText}</a><a href="${meta.sourceUrl}" rel="noopener noreferrer">${meta.sourceText}</a></p>
 </div></main>
 ${app ? html`<script type="application/json" id="data">${new Html(JSON.stringify(page.payload).replaceAll("<", "\\u003c"))}</script>
 <script src="${APP.js}"></script>\n` : ""}</body>
@@ -91,7 +95,7 @@ ${app ? html`<script type="application/json" id="data">${new Html(JSON.stringify
     "Content-Language": meta.lang,
     "Content-Security-Policy": POLICY,
     // Asked for every time: a deleted link must not open from a cache.
-    "Cache-Control": "private, no-cache",
+    "Cache-Control": "private, no-cache, no-transform", // no-transform: Cloudflare must not add its analytics script
     Vary: "Accept-Language",
     ...SAFE,
     ...(page.index ? {} : NOINDEX),
@@ -121,11 +125,12 @@ async function gonePage(lang: string, origin: string): Promise<Response> {
   });
 }
 
-function signalsPage(lang: string, origin: string): Response {
+function signalsPage(lang: string, origin: string, asked: boolean): Response {
   const meta = signalsMeta({ lang, origin });
   return render(meta, {
     status: 200,
     index: true,
+    canonical: asked ? meta.url : `${origin}/signals`,
     ogTitle: meta.ogTitle,
     description: meta.description,
     image: origin + generalPicture(meta.lang),
@@ -178,9 +183,10 @@ async function sharePicture(meta: ShareMeta, env: PageEnv, origin: string): Prom
 
 /** The answer to GET for a page of the Worker, or null when the address is not one. */
 export async function readPage(request: Request, env: PageEnv): Promise<Response | null> {
-  const { origin, pathname, searchParams } = new URL(request.url);
-  const lang = pickMetaLang(searchParams.get("l"), request.headers.get("Accept-Language"));
-  if (pathname === "/signals" || pathname === "/signals/") return signalsPage(lang, origin);
+  const { host, pathname, searchParams } = new URL(request.url);
+  const origin = `https://${host}`; // also for somebody who came over http
+  const asked = searchParams.get("l"), lang = pickMetaLang(asked, request.headers.get("Accept-Language"));
+  if (pathname === "/signals" || pathname === "/signals/") return signalsPage(lang, origin, asked === lang);
 
   const [, id, rest] = SHARE_PATH.exec(pathname) ?? [];
   if (id === undefined) return null;

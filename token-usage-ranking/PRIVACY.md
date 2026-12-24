@@ -1,12 +1,13 @@
 # 개인정보 안내 / Privacy
 
-버전 9 · 2026-12-24 / Version 9 · 2026-12-24<br>
+버전 10 · 2026-12-24 / Version 10 · 2026-12-24<br>
 운영자 / Operator: **Lightsoft** (https://lightsoft.dev), contact@lightsoft.dev<br>
 서비스 주소 / Service address: https://2026tokenworld.lightsoft.dev
 
 ## 한국어
 
-리포트를 만들고 여는 것만으로는 아무것도 보내지 않습니다. 리포트에서 버튼을 눌러 고르는 기능이 두 가지 있습니다.
+리포트를 만들고 여는 것만으로는 사용량을 어디로도 보내지 않습니다. 만들 때는 집계 도구 ccusage(npm)와 모델
+가격표를 내려받으므로, 그 서버들은 접속 사실을 압니다. 리포트에서 버튼을 눌러 고르는 기능이 두 가지 있습니다.
 **랭킹**(익명 순위)과 **공유 링크**(내 여행을 웹에서 보여 주기)입니다. 둘 다 이메일과 계정을 묻지 않습니다.
 
 ### 랭킹: 받는 것
@@ -46,14 +47,19 @@ IP 주소와 브라우저 정보도 함께 도착합니다(아래 "IP 주소" �
 | 날짜 | 마지막으로 바꾼 날(UTC). 오래된 링크를 자동으로 지우는 데만 쓰고 보여 주지 않습니다 |
 
 - 날짜별 사용량, 에이전트 이름, 비용, 대화 내용은 받지 않습니다.
+- 랭킹에도 참여했다면 운영자는 두 자료의 숫자를 견주어 같은 사람의 것이라고 짐작할 수 있습니다. 쓴 기록이 모두 최근
+  30일 안에 있을 때 특히 그렇습니다. 운영자는 그렇게 맞춰 보지 않습니다.
 - **다른 사람들의 신호**(`/signals`)에는 표시하기로 고른 사람만 나옵니다. 어림한 토큰 수와 많이 쓴 모델 세 개까지만
   보이고, 이름과 링크는 없습니다. 다만 어떤 사람의 링크를 이미 본 사람은 숫자를 견주어 그 신호가 누구 것인지 짐작할
   수 있습니다.
 - 검색 엔진에는 링크를 등록하지 말라고 알립니다. 링크를 붙여 넣은 메신저나 SNS는 제목과 미리보기 그림을 가져가서
   따로 보관할 수 있습니다. 링크를 지워도 그쪽에 남은 것은 지울 수 없습니다.
+- Cloudflare의 임시 저장소에는 미리보기 그림이 최대 하루, 신호 목록이 1분 남습니다. 그림에는 토큰 수와 거리만 있고
+  이름과 링크 ID는 없습니다.
 - **이메일로 보내기**는 보는 사람의 메일 프로그램을 열어 줄 뿐입니다. 메일 주소와 메일 내용은 이 서비스로 오지 않습니다.
 - 몇 명이 링크를 열었는지 세지 않습니다.
-- 다른 사람의 이름을 쓰거나 문제가 있는 링크는 위의 이메일로 알려 주세요. 운영자가 지울 수 있습니다.
+- 다른 사람의 이름을 쓰거나 문제가 있는 링크는 위의 이메일로 알려 주세요. 운영자가 지우면 같은 주소로 다시 올릴 수 없습니다.
+  이를 위해 지운 링크의 ID만 따로 남깁니다.
 
 ### IP 주소
 
@@ -71,8 +77,8 @@ IP 주소와 브라우저 정보도 함께 도착합니다(아래 "IP 주소" �
 
 - 참여한 사람은 자기 합계와 대략적인 순위, 참여자 수, 모델별 통계를 봅니다. 순위는 추정치이고,
   참여자가 많아질수록 정확해집니다.
-- 모델은 설치 5개 이상이 보낸 것만 나오고, 숫자는 반올림합니다. 한 설치가 거의 다 쓴 모델의 숫자는 그 설치의
-  숫자와 비슷할 수 있습니다. 설치를 여러 개 만든 사람은 이런 식으로 다른 참여자의 반올림한 숫자를 알아낼 수도
+- 모델은 참여자 5명 이상이 보낸 것만 나오고, 숫자는 반올림합니다. 한 사람이 거의 다 쓴 모델의 숫자는 그 사람의
+  숫자와 비슷할 수 있습니다. 여러 번 참여한 사람은 이런 식으로 다른 참여자의 반올림한 숫자를 알아낼 수도
   있습니다. 누구의 숫자인지는 나오지 않습니다.
 - 계정이 없어서 누구나 참여할 수 있습니다. 그러니 통계는 공개된 것이나 마찬가지입니다.
 - 운영자는 저장된 줄을 볼 수 있지만, 거기에는 누구인지 알려 주는 내용이 없습니다.
@@ -80,19 +86,21 @@ IP 주소와 브라우저 정보도 함께 도착합니다(아래 "IP 주소" �
 ### 지우기
 
 - **공유 링크:** 리포트의 공유 창에서 링크 지우기를 누르면(`DELETE /v1/shares`) 바로 지워지고 링크가 열리지 않습니다.
-- **랭킹:** 리포트 페이지에서 삭제를 누르면(`DELETE /v1/submissions`) 내 줄이 바로 모두 지워집니다. 합친 통계에서는
+- **랭킹:** 리포트의 랭킹 화면에서 "철회하고 내 데이터 지우기"를 누르면(`DELETE /v1/submissions`) 내 줄이 바로 모두 지워집니다. 합친 통계에서는
   하루에 한 번 하는 다음 계산 때 빠집니다.
 - 400일 넘게 다시 보내지 않으면 자동으로 지워집니다.
 - 지우거나 새로 보내서 바뀐 이전 내용은 데이터베이스의 복구 기록에 최대 30일 동안 남습니다. 끌 수 없는 기능이고,
   장애를 복구할 때만 씁니다.
-- ID나 공유용 키를 잃어버리면(브라우저 기록을 지운 경우 등) 내 자료임을 확인할 방법이 없어 직접 지울 수 없습니다. 400일 뒤 자동으로 지워집니다.
+- 랭킹 ID를 잃어버리면(브라우저 기록을 지운 경우 등) 내 자료임을 확인할 방법이 없어 지울 수 없습니다. 400일 뒤 자동으로
+  지워집니다. 공유용 키를 잃어버렸다면 링크 주소를 위의 이메일로 보내 주세요. 운영자가 지웁니다.
 - 랭킹 ID나 공유용 키를 아는 사람은 내 자료를 바꾸고 지울 수 있습니다. 남에게 알려 주지 마세요. 공유 링크에는 키가
   들어 있지 않으므로 링크는 보내도 됩니다.
 
 ## English
 
-Making and opening the report sends nothing. The report has two features that work only after you press a button: the
-**ranking** (an anonymous rank) and the **share link** (your voyage on a web page). Neither asks for an e-mail address
+Making and opening the report sends no usage data. To make it, the script downloads the counting tool ccusage (from
+npm) and a table of model prices, and those servers see the connection. The report has two features that work only after you press a button: the
+**ranking** (an anonymous rank) and the **share link** (your voyage on a web page). Neither asks for an email address
 or an account.
 
 ### Ranking: what it receives
@@ -133,14 +141,19 @@ When you create a link in the report, the following becomes **public** on a web 
 | Day | The day of the last change (UTC). Used only to delete old links automatically, never shown |
 
 - It does not receive usage per day, agent names, costs or conversations.
+- If you also take part in the ranking, the operator could guess from the numbers that both belong to one person, above all
+  when all your usage is from the last 30 days. The operator does not match them.
 - **Signals from others** (`/signals`) shows only people who chose it, with a rounded token count and up to three of their
   top models, without name or link. Somebody who has already seen a person's link may guess from the numbers which signal
   is theirs.
 - Search engines are asked not to list the links. Chat apps and social networks where a link is pasted fetch its title and
   preview picture and may keep them. Deleting the link does not delete those copies.
+- Cloudflare's cache keeps the preview picture for up to a day and the list of signals for a minute. The picture shows only
+  the amount of tokens and the distance, no name and no link ID.
 - **Send by email** only opens your own mail program. No email address and no message reaches this service.
 - Nobody counts how many people open a link.
-- If a link uses somebody else's name or is harmful, write to the address above. The operator can delete it.
+- If a link uses somebody else's name or is harmful, write to the address above. When the operator deletes it, it cannot be
+  published again under the same address. For this, the ID of the deleted link is kept.
 
 ### IP addresses
 
@@ -169,12 +182,13 @@ When you create a link in the report, the following becomes **public** on a web 
 
 - **Share link:** "Delete link" in the share panel of the report (`DELETE /v1/shares`) deletes it at once, and the link no
   longer opens.
-- **Ranking:** Delete in the report page (`DELETE /v1/submissions`) removes all your rows at once. The statistics over
+- **Ranking:** "Withdraw and delete my data" on the Rank screen of the report (`DELETE /v1/submissions`) removes all your rows at once. The statistics over
   everybody follow at the next daily computation.
 - Data that is not sent again for more than 400 days is deleted automatically.
 - The recovery history of the database keeps deleted or replaced rows for up to 30 days. It cannot be turned off
   and is used only to recover from a failure.
-- If you lose the ID or the key for sharing (for example by clearing the browser's data), there is no way to show which rows are yours, so you cannot delete them. They are deleted
-  automatically after 400 days.
+- If you lose the ID of the ranking (for example by clearing the browser's data), there is no way to show which rows are
+  yours, so they cannot be deleted. They are deleted automatically after 400 days. If you lost the key for sharing, send
+  the link to the address above and the operator deletes it.
 - Anyone who knows your ranking ID or your key for sharing can replace and delete your data. Do not give them away. The
   share link does not contain the key, so the link is safe to send.

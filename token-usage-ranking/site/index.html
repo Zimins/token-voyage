@@ -18,10 +18,11 @@
 <meta property="og:image" content="{{BASE}}/img/og-ko.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="지구를 둘러싼 고리. 내 줄의 끝이 27,700km에 닿아 있다">
+<meta property="og:image:alt" content="밤의 지구에서 뻗어 나온 빛나는 줄과 토큰 보이저라는 글자">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#05060a">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="stylesheet" href="/style.css">
 </head>
 <body>
@@ -45,7 +46,8 @@
 <div class="copy"><pre tabindex="0">curl -fsSL {{BASE}}/token-usage-report.zip -o /tmp/token-usage-report.zip &amp;&amp; mkdir -p ~/.claude/skills &amp;&amp; unzip -oq /tmp/token-usage-report.zip -d ~/.claude/skills</pre><button type="button" data-copy="복사됨">복사</button></div>
 <h3>Codex</h3>
 <div class="copy"><pre tabindex="0">curl -fsSL {{BASE}}/token-usage-report.zip -o /tmp/token-usage-report.zip &amp;&amp; mkdir -p ~/.codex/skills &amp;&amp; unzip -oq /tmp/token-usage-report.zip -d ~/.codex/skills</pre><button type="button" data-copy="복사됨">복사</button></div>
-<h3>Windows (PowerShell, Claude Code)</h3>
+<h3>Windows (PowerShell)</h3>
+<p>Claude Code용입니다. Codex에서는 <code>.claude</code>를 <code>.codex</code>로 바꾸세요.</p>
 <div class="copy"><pre tabindex="0">$zip = "$env:TEMP\token-usage-report.zip"; Invoke-WebRequest {{BASE}}/token-usage-report.zip -OutFile $zip; Expand-Archive $zip "$env:USERPROFILE\.claude\skills" -Force</pre><button type="button" data-copy="복사됨">복사</button></div>
 <h3>사용하기</h3>
 <p>새 세션에서 “2026년에 토큰 얼마나 썼어?”라고 물어보세요. <code>/token-usage-report</code>(Codex에서는 <code>$token-usage-report</code>)를 입력해도 됩니다. 10~30초 뒤에 리포트가 브라우저에서 열립니다.</p>
@@ -57,14 +59,14 @@
 <li><b>스토리와 탐색.</b> 책상에서 우주까지 가는 여행입니다. 직접 확대하고 축소하며 돌아다닐 수도 있습니다.</li>
 <li><b>여권.</b> 줄이 닿은 곳마다 스탬프가 찍힙니다.</li>
 <li><b>데이터.</b> 월, 일, 에이전트, 모델별 토큰과 비용을 보고 CSV로 저장합니다.</li>
-<li><b>공유 링크.</b> 버튼 하나로 내 여행을 볼 수 있는 웹 링크를 만들고 이메일로도 보냅니다. 요약 카드 이미지와 MP4 영상도 저장할 수 있습니다.</li>
+<li><b>공유 링크.</b> 내 여행을 볼 수 있는 웹 링크를 만들고 이메일로도 보냅니다. 400일 동안 바꾸지 않은 링크는 저절로 지워집니다. 요약 카드 이미지와 MP4 영상도 저장할 수 있습니다.</li>
 <li><b>14개 언어.</b> 한국어, 영어, 일본어, 중국어, 스페인어, 프랑스어, 독일어 등으로 볼 수 있습니다.</li>
 </ul>
 </section>
 
 <section>
 <h2>링크로 보여 주고, 다른 사람의 신호도 찾아보세요</h2>
-<p>리포트에서 공유 버튼을 누르면 웹 링크가 만들어집니다. 복사해서 붙여 넣거나 이메일로 보내세요. 받은 사람은 아무것도 설치하지 않고 내 3D 여행을 봅니다. 공개하기로 한 사람들의 여행은 우주 공간에 이름 없는 신호로 떠 있습니다.</p>
+<p>리포트의 공유 창에서 웹 링크를 만들 수 있습니다. 복사해서 붙여 넣거나 이메일로 보내세요. 받은 사람은 아무것도 설치하지 않고 내 3D 여행을 봅니다. 공개하기로 한 사람들의 여행은 우주 공간에 이름 없는 신호로 떠 있습니다.</p>
 <div class="actions"><a class="btn" href="/signals">신호 찾으러 가기</a></div>
 </section>
 
@@ -74,7 +76,7 @@
 <ul>
 <li><b>랭킹은 선택입니다.</b> 리포트의 랭킹 화면에서 버튼을 누를 때만 30일 동안 쓴 모델 이름, 모델별 토큰 수, 무작위 ID가 이 사이트로 옵니다. 언제든 같은 화면에서 지울 수 있습니다.</li>
 <li><b>공유 링크도 선택입니다.</b> 리포트에서 링크를 만들 때만 2026년에 쓴 모델 이름과 모델별 토큰 수, 원하면 적은 이름이 올라갑니다. 날짜, 에이전트, 비용은 올라가지 않고 언제든 지울 수 있습니다.</li>
-<li><b>묻지 않는 것.</b> 이메일과 계정은 묻지 않습니다. 접속 기록에 남는 것까지 자세한 내용은 <a href="/privacy.md">개인정보 안내</a>에 있습니다.</li>
+<li><b>묻지 않는 것.</b> 이메일과 계정은 묻지 않습니다. 접속 기록에 남는 것까지 자세한 내용은 <a href="/privacy">개인정보 안내</a>에 있습니다.</li>
 <li><b>아예 빼려면.</b> <code>--no-ranking</code>을 붙여 실행하면 랭킹과 공유 링크가 없는 리포트가 만들어집니다.</li>
 </ul>
 </section>
@@ -92,7 +94,7 @@
 </section>
 </main>
 <footer>
-<p>운영: Lightsoft · <a href="/llms.txt">llms.txt</a> · <a href="/privacy.md">개인정보 안내</a> · <a href="/readme.ko.md">README</a> · <a href="https://github.com/Zimins/token-voyage">GitHub</a> · <a href="/token-usage-report.zip">token-usage-report.zip</a> ({{SIZE}})</p>
+<p>운영: Lightsoft · <a href="/llms.txt">llms.txt</a> · <a href="/privacy">개인정보 안내</a> · <a href="/readme.ko.md">README</a> · <a href="https://github.com/Zimins/token-voyage">GitHub</a> · <a href="/token-usage-report.zip">token-usage-report.zip</a> ({{SIZE}})</p>
 <p>SHA-256 <code>{{SHA256}}</code></p>
 </footer>
 <script src="/copy.js"></script>

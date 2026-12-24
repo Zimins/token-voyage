@@ -49,7 +49,7 @@ test('payload: 추정한 줄과 분류 안 된 토큰도 센다. 사람이 지�
 });
 test('payload: 이름의 규칙은 서버와 같다', () => {
   for (const [raw, name] of [['', null], ['   ', null], [null, null], ['  하늘  ', '하늘'], ['Ana  María', 'Ana María'], ['O’Neil & Co-op_1 ·', 'O’Neil & Co-op_1 ·'], ['하늘', '하늘'], ['가'.repeat(20), '가'.repeat(20)], ['𠮷'.repeat(20), '𠮷'.repeat(20)]]) assert.deepEqual(P.readName(raw), { name, ok: true }, String(raw));
-  for (const raw of ['가'.repeat(21), 'a.com', 'http://x', 'a/b', 'me@x', '---', '&', '😀', 'a\u3164b', 'a\u200bb', '<b>']) assert.equal(P.readName(raw).ok, false, raw);
+  for (const raw of ['가'.repeat(21), 'a.com', 'http://x', 'a/b', 'me@x', '---', '&', '😀', 'a\u3164b', 'a\u200bb', '<b>', 'evil\uA4F8com', 'https\uA4FD\u3033\u3033evil', 'a\u02D0b', 'a\u2CC6b', 'a \u0338b']) assert.equal(P.readName(raw).ok, false, raw);
 });
 
 // ───────────────────────── 클라이언트
@@ -142,9 +142,9 @@ test('클라이언트: 저장할 수 없으면 보내지 않는다', async () =>
 
 test('클라이언트: 오류마다 이름이 있다. 서버가 분명히 거절하면 남는 것이 없고, 답을 못 받으면 열쇠를 지킨다', async (t) => {
   const seen = []; t.mock.method(console, 'error', (...a) => seen.push(a.join(' ')));
-  for (const [status, code] of [[429, 'rate'], [422, 'rejected'], [403, 'rejected']]) {
+  for (const [status, code, said = 'x'] of [[429, 'rate'], [422, 'rejected'], [403, 'rejected'], [403, 'blocked', 'link_blocked']]) {
     const w = world(), { client } = w.open();
-    w.queue.push(() => w.reply(status, { error: { code: 'x', message: 'y' } }));
+    w.queue.push(() => w.reply(status, { error: { code: said, message: 'y' } }));
     assert.equal(await client.save(), null);
     assert.deepEqual([client.error, client.link, w.record()], [{ code, during: 'make' }, null, null], String(status));
   }

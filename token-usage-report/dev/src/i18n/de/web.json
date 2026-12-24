@@ -6,14 +6,14 @@
   "web.ogTextStart": "Bei 1 cm pro Token sind das {distance}. Folge der Linie vom Schreibtisch bis ins Weltall.",
   "web.imageAlt": "{amount}, {distance}. Ein Bild davon, wie weit die leuchtende Linie reicht",
   "web.make": "Eigene Reise erstellen",
-  "web.signals": "Andere Signale",
+  "web.signals": "Signale von anderen",
   "web.source": "Quellcode (GitHub)",
   "web.copied": "Der Link zu dieser Seite ist kopiert.",
   "web.copyFail": "Der Link konnte nicht kopiert werden. Kopiere die Adresse aus der Adressleiste des Browsers.",
   "web.gone.title": "Dieser Link lässt sich nicht öffnen",
   "web.gone.text": "Er wurde gelöscht, oder die Adresse ist falsch.",
   "web.own.story.intro.title": "Alle Tokens, gedruckt als eine einzige Zeile Text.",
-  "web.own.story.intro.note": "Ein gedrucktes Token misst etwa 1 cm. Die Linie beginnt an der Tastatur.",
+  "web.own.story.intro.note": "Tokens sind die kleinen Textstücke, die eine KI liest und schreibt. Ein gedrucktes Token misst etwa 1 cm. Die Linie beginnt an der Tastatur.",
   "web.own.story.total.context": "{period}: insgesamt",
   "web.own.story.total.contextAtLeast": "{period}: insgesamt mindestens",
   "web.own.story.zoom.context": "Aneinandergereiht gedruckt misst die Linie",
@@ -81,5 +81,6 @@
   "web.own.solar.fact.planetStage": "Die mittlere Entfernung von der Sonne beträgt {mean} ({au} AE). Als kleinste Entfernung zur Erde nennt die NASA {min}. Der Markierungsring des Planeten auf der Linie ist {stage} entfernt gezeichnet. Das ist die mittlere Entfernung bei seiner größten Annäherung. Am {date}, dem hier gezeichneten Tag, war der Planet {now} von der Erde entfernt.",
   "web.own.cosmos.fact.milkyWay": "Von hier aus schrumpft die ganze Milchstraße, etwa {distance} im Durchmesser, zu einem einzigen Lichtfleck. Alles auf dieser Reise ist in ihr passiert.",
   "web.own.cosmos.fact.here": "Diese Linie, alle Tokens, die je gedruckt wurden, und die ganze Milchstraße passen in diesen einen Punkt. Der Rand dessen, was man sehen kann, ist in jeder Richtung etwa {distance} entfernt.",
-  "web.own.galaxy.fact.here": "Die Sonne, die Erde und die ganze Linie aus Tokens liegen in diesem einen Punkt, {distance} vom Zentrum der Milchstraße entfernt: etwas mehr als auf halbem Weg zum Rand der Scheibe."
+  "web.own.galaxy.fact.here": "Die Sonne, die Erde und die ganze Linie aus Tokens liegen in diesem einen Punkt, {distance} vom Zentrum der Milchstraße entfernt: etwas mehr als auf halbem Weg zum Rand der Scheibe.",
+  "web.privacy": "Datenschutz"
 }

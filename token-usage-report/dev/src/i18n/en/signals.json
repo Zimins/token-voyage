@@ -32,5 +32,18 @@
   },
   "signals.view.beyond": "The signals are farther out",
   "signals.view.within": "All signals are far inside this view",
-  "signals.view.none": "No signals around here"
+  "signals.view.none": "No signals around here",
+  "signals.own.desk.computerFact": "This is the starting point. Every distance is measured from here, at {length} per token.",
+  "signals.own.earth.home": "Starting point",
+  "signals.own.earth.home.fact": "The starting point is the main city of the time zone set on this device. This page does not know where the signals come from. The time zone never leaves this page.",
+  "signals.own.earth.home.factGuessed": "The starting point is a default city for the language of this page. This page does not know where the signals come from.",
+  "signals.own.earth.earth.fact": "Earth is {diameter} across. Distances are measured straight out from the top of it, so the round ground falls away beneath.",
+  "signals.own.region.city": "The city of the starting point",
+  "signals.own.moon.webb.fact": "The James Webb Space Telescope loops around the Sun–Earth L2 point, marked by the small ring. L2 is {distance} from Earth, straight away from the Sun. The loop is about as wide as the Moon's orbit.",
+  "signals.own.solar.sub.earth": "the starting point",
+  "signals.own.solar.fact.earth": "Earth orbits the Sun at {distance}. Every planet here is drawn where it was on {date}, the March equinox.",
+  "signals.own.solar.fact.planetMilestone": "Its mean distance from the Sun is {mean} ({au} AU), and the shaded lane spans its nearest and farthest. NASA lists {min} as its minimum distance from Earth: its milestone ring is drawn there, almost touching the edge of the lane that faces Earth. On {date}, the day drawn here, it was {now} from Earth.",
+  "signals.own.solar.fact.planetStage": "Its mean distance from the Sun is {mean} ({au} AU). NASA lists {min} as its minimum distance from Earth. Its milestone ring stands at {stage}, the mean distance when it passes closest. On {date}, the day drawn here, it was {now} from Earth.",
+  "signals.own.cosmos.fact.here": "Every signal, every token ever printed and the whole Milky Way fit inside this one point. The edge of what can be seen is about {distance} away in every direction.",
+  "signals.own.galaxy.fact.here": "The Sun, the Earth and every signal here are in this one spot, {distance} from the centre of the Milky Way: a little more than halfway out in the disc."
 }

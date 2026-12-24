@@ -23,5 +23,18 @@
   "signals.view.here": "この画面にシグナル{n}件",
   "signals.view.beyond": "シグナルはもっと遠くにあります",
   "signals.view.within": "シグナルはすべて、ずっと内側にあります",
-  "signals.view.none": "この近くにシグナルはありません"
+  "signals.view.none": "この近くにシグナルはありません",
+  "signals.own.desk.computerFact": "ここが出発点です。距離はすべてここから、1トークンを{length}として測ります。",
+  "signals.own.earth.home": "出発点",
+  "signals.own.earth.home.fact": "出発点は、このデバイスに設定されているタイムゾーンを代表する都市です。このページは、シグナルがどこから来たのかを知りません。タイムゾーンの情報がこのページの外に出ることはありません。",
+  "signals.own.earth.home.factGuessed": "出発点は、このページの言語に合わせた既定の都市です。このページは、シグナルがどこから来たのかを知りません。",
+  "signals.own.earth.earth.fact": "地球の直径は{diameter}です。距離は地球のてっぺんからまっすぐ外へ向かって測るため、丸い地面は下へ離れていきます。",
+  "signals.own.region.city": "出発点の街",
+  "signals.own.moon.webb.fact": "ジェームズ・ウェッブ宇宙望遠鏡は、小さなリングで示した太陽・地球系のL2点のまわりを回っています。L2は地球から{distance}、太陽とは正反対の方向にあります。望遠鏡が回る軌道の幅は、月の軌道とほぼ同じです。",
+  "signals.own.solar.sub.earth": "出発点",
+  "signals.own.solar.fact.earth": "地球は太陽から{distance}のところを回っています。ここにある惑星はすべて、3月の春分にあたる{date}の位置に描いています。",
+  "signals.own.solar.fact.planetMilestone": "太陽からの平均距離は{mean}（{au} AU）で、淡く塗った帯は、太陽に最も近い位置から最も遠い位置までの範囲を示します。NASAの資料では、地球との最小距離は{min}とされています。目印のリングはその距離に描いてあり、帯の地球側の縁にほとんど接しています。ここに描いた{date}には、地球から{now}の位置にありました。",
+  "signals.own.solar.fact.planetStage": "太陽からの平均距離は{mean}（{au} AU）です。NASAの資料では、地球との最小距離は{min}とされています。目印のリングは、最も接近するときの平均距離である{stage}に置いてあります。ここに描いた{date}には、地球から{now}の位置にありました。",
+  "signals.own.cosmos.fact.here": "すべてのシグナルも、これまでに印刷されたすべてのトークンも、天の川銀河全体も、この一点の中に収まります。見える範囲の果ては、どの方向にも約{distance}先です。",
+  "signals.own.galaxy.fact.here": "太陽も、地球も、ここにあるすべてのシグナルも、この一点の中にあります。天の川銀河の中心から{distance}、円盤の半径の半分を少し超えたあたりです。"
 }

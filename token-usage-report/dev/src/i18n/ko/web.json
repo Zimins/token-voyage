@@ -6,14 +6,14 @@
   "web.ogTextStart": "토큰 하나를 1cm로 치면 {distance}입니다. 책상에서 우주까지 직접 따라가 보세요.",
   "web.imageAlt": "{amount}, {distance}. 빛나는 줄이 어디까지 닿았는지 보여 주는 그림",
   "web.make": "내 여행 만들기",
-  "web.signals": "다른 신호",
+  "web.signals": "다른 사람들의 신호",
   "web.source": "소스 코드 (GitHub)",
   "web.copied": "이 페이지의 링크를 복사했습니다.",
   "web.copyFail": "복사하지 못했습니다. 브라우저 주소창의 주소를 복사하세요.",
   "web.gone.title": "이 링크는 열 수 없습니다",
-  "web.gone.text": "만든 사람이 지웠거나 주소가 잘못되었습니다.",
-  "web.own.story.intro.title": "쓴 토큰을 한 줄로 인쇄한다면.",
-  "web.own.story.intro.note": "토큰 하나는 인쇄하면 약 1cm. 줄은 키보드에서 시작합니다.",
+  "web.gone.text": "지워졌거나 주소가 잘못되었습니다.",
+  "web.own.story.intro.title": "AI와 쓴 토큰을 한 줄로 인쇄한다면.",
+  "web.own.story.intro.note": "토큰은 AI가 읽고 쓰는 글의 조각입니다. 하나를 인쇄하면 약 1cm, 줄은 키보드에서 시작합니다.",
   "web.own.story.total.context": "{period} 동안 쓴 양은",
   "web.own.story.total.contextAtLeast": "{period} 동안 쓴 양은 적어도",
   "web.own.story.zoom.context": "한 줄로 이어 붙이면 줄의 길이는",
@@ -78,5 +78,6 @@
   "web.own.solar.fact.planetStage": "태양에서의 평균 거리는 {mean}({au} AU)입니다. NASA 자료표에 실린 지구와의 최소 거리는 {min}입니다. 줄의 이정표 고리는 가까이 지나갈 때의 평균 거리인 {stage}에 놓여 있습니다. 여기에 그린 날({date})에는 지구에서 {now} 떨어져 있었습니다.",
   "web.own.cosmos.fact.milkyWay": "여기서는 지름 약 {distance}인 우리은하 전체가 작은 빛 얼룩 하나로 줄어듭니다. 이 여행의 모든 일은 그 안에서 일어났습니다.",
   "web.own.cosmos.fact.here": "이 줄도, 지금까지 인쇄된 모든 토큰도, 우리은하 전체도 이 한 점 안에 들어갑니다. 볼 수 있는 우주의 끝은 어느 방향으로나 약 {distance} 떨어져 있습니다.",
-  "web.own.galaxy.fact.here": "태양과 지구, 그리고 지금까지 인쇄한 토큰 줄 전체가 이 한 점에 있습니다. 우리은하 중심에서 {distance} 떨어진 곳으로, 원반의 절반을 조금 넘게 나온 자리입니다."
+  "web.own.galaxy.fact.here": "태양과 지구, 그리고 지금까지 인쇄한 토큰 줄 전체가 이 한 점에 있습니다. 우리은하 중심에서 {distance} 떨어진 곳으로, 원반의 절반을 조금 넘게 나온 자리입니다.",
+  "web.privacy": "개인정보 안내"
 }

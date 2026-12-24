@@ -71,9 +71,9 @@
   "share.axis.galaxy": "Galaxie",
   "share.axis.universe": "Univers",
   "share.far.desk": {
-    "one": "De quoi traverser votre bureau {n} fois",
-    "many": "De quoi traverser votre bureau {n} de fois",
-    "other": "De quoi traverser votre bureau {n} fois"
+    "one": "De quoi traverser un bureau {n} fois",
+    "many": "De quoi traverser un bureau {n} de fois",
+    "other": "De quoi traverser un bureau {n} fois"
   },
   "share.far.room": {
     "one": "De quoi traverser la pièce {n} fois",
@@ -81,14 +81,14 @@
     "other": "De quoi traverser la pièce {n} fois"
   },
   "share.far.home": {
-    "one": "De quoi traverser votre logement {n} fois",
-    "many": "De quoi traverser votre logement {n} de fois",
-    "other": "De quoi traverser votre logement {n} fois"
+    "one": "De quoi traverser une maison {n} fois",
+    "many": "De quoi traverser une maison {n} de fois",
+    "other": "De quoi traverser une maison {n} fois"
   },
   "share.far.street": {
-    "one": "De quoi parcourir {n} fois toute votre rue",
-    "many": "De quoi parcourir {n} de fois toute votre rue",
-    "other": "De quoi parcourir {n} fois toute votre rue"
+    "one": "De quoi parcourir {n} fois toute une rue",
+    "many": "De quoi parcourir {n} de fois toute une rue",
+    "other": "De quoi parcourir {n} fois toute une rue"
   },
   "share.far.neighbourhood": {
     "one": "De quoi traverser le quartier {n} fois",
@@ -230,7 +230,7 @@
   "share.link.listedHint": "Sans votre nom ni votre lien : seulement un nombre de tokens arrondi et jusqu’à trois de vos principaux modèles.",
   "share.link.make": "Créer et copier le lien",
   "share.link.making": "Création du lien…",
-  "share.link.unsure": "Le serveur n’a pas répondu : impossible de savoir si le lien est en ligne. Vous pouvez le créer à nouveau ou le supprimer.",
+  "share.link.unsure": "On ne sait pas encore si le lien a été créé. Vous pouvez le créer à nouveau ou le supprimer.",
   "share.link.address": "Lien de partage",
   "share.link.copy": "Copier le lien",
   "share.link.send": "Envoyer vers une autre application",
@@ -254,5 +254,6 @@
   "share.link.error.rejected": "Le serveur n’a pas accepté ces données. Essayez un autre nom.",
   "share.link.error.server": "Le serveur a rencontré un problème. Réessayez dans un moment.",
   "share.link.error.storage": "Ce navigateur n’a pas pu enregistrer les informations du lien. Aucun lien n’a donc été créé : vous ne pourriez pas le supprimer plus tard. Essayez avec Chrome ou Edge.",
-  "share.image.title": "Enregistrer en image"
+  "share.image.title": "Enregistrer en image",
+  "share.link.error.blocked": "L’exploitant a fermé ce lien : il n’est plus possible de l’ouvrir. Questions : contact@lightsoft.dev"
 }

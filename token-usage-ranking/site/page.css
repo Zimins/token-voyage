@@ -14,3 +14,5 @@ html, body { margin: 0; background: #05060a; }
 #plain a { color: #bff3ff; text-underline-offset: 3px; }
 #plain .make { padding: 10px 20px; border-radius: 999px; background: #bff3ff; color: #05060a; font-weight: 650; text-decoration: none; }
 #plain a:focus-visible { outline: 2px solid #7fdcff; outline-offset: 3px; }
+#plain .links--small { margin-top: 20px; font-size: 0.875rem; }
+#plain .links--small a { color: #8b95a7; }

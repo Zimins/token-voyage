@@ -74,7 +74,7 @@
     "other": "家を{n}回横切る長さ"
   },
   "share.far.street": {
-    "other": "家の前の通りを{n}回通り抜ける長さ"
+    "other": "通りを{n}回通り抜ける長さ"
   },
   "share.far.neighbourhood": {
     "other": "近所を{n}回横切る距離"
@@ -163,7 +163,7 @@
   "share.link.listedHint": "名前とリンクは表示されません。見えるのは、おおよそのトークン数と、よく使ったモデル（3つまで）だけです。",
   "share.link.make": "リンクを作成してコピー",
   "share.link.making": "リンクを作成しています…",
-  "share.link.unsure": "サーバーから応答がなかったため、リンクが公開されたかどうか分かりません。もう一度作成するか、削除できます。",
+  "share.link.unsure": "リンクが作成されたかどうか、まだ分かりません。もう一度作成するか、削除できます。",
   "share.link.address": "共有リンク",
   "share.link.copy": "リンクをコピー",
   "share.link.send": "ほかのアプリに送る",
@@ -187,5 +187,6 @@
   "share.link.error.rejected": "サーバーがこの内容を受け付けませんでした。別の名前をお試しください。",
   "share.link.error.server": "サーバーに問題が発生しました。少し待ってから、もう一度お試しください。",
   "share.link.error.storage": "このブラウザに記録を保存できなかったため、リンクは作成していません。作成しても、後で削除できなくなるためです。ChromeかEdgeでお試しください。",
-  "share.image.title": "画像として保存"
+  "share.image.title": "画像として保存",
+  "share.link.error.blocked": "運営者がこのリンクを閉じたため、もう一度開くことはできません。お問い合わせ：contact@lightsoft.dev"
 }

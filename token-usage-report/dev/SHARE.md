@@ -29,13 +29,13 @@ delete, and is never sent to anybody but the server.
 Creates or replaces. Same limits as submissions (1..50 models, 16 KB, tokens 1..1e15); the sum must not
 be larger than 1e15 either. Model names go through `normalizeModel`. RL_WRITE.
 Name: NFC, trimmed, runs of spaces made one; 1..20 code points; `/^[\p{L}\p{M}\p{N} _'’&·-]+$/u` with at
-least one letter or digit. So no dots, slashes, colons or @: a name can never be an address. An empty
-name is `null`. A bad name → 422 `validation_failed`.
+least one letter or digit. So no dots, slashes, colons or @, and none of the letters that look like them (`DISGUISE` in
+`payload.js`): a name can never be a working address. An empty name is `null`. A bad name → 422 `validation_failed`. A link the operator took down (table `blocked`) → 403 `link_blocked`.
 
 `DELETE /v1/shares`, Bearer key → `204`, also when nothing was there. RL_WRITE.
 
 `GET /v1/signals` → `200 { "signals": [{ "tokens": <2 significant digits>, "models": [<up to 3 names, largest first>] }] }`,
-largest first, at most 300 (the most recently updated ones). No name, id, day or exact number.
+largest first, at most 300; when there are more, chance decides. No name, id, day or exact number.
 `Cache-Control: public, max-age=60`. RL_READ.
 
 The daily job also deletes shares older than 400 days.
@@ -70,6 +70,7 @@ shareMeta({ name, models, lang, origin, id }) → {
   total,                      // full number with separators
   models: [{ name, share }],  // up to 5, share as text
   makeText, makeUrl,          // "Make your own" → '/#install' (ko) or '/en#install'
+  signalsText, signalsUrl, privacyText, privacyUrl, sourceText, sourceUrl,
 }
 signalsMeta({ lang, origin }) → the same shape without the numbers
 goneMeta({ lang, origin })    → { lang, dir, title, text, makeText, makeUrl }
@@ -106,7 +107,7 @@ or a cost. `signalsPayload` → `{ year: '2026', web: { kind: 'signals' }, …, 
   with a direction made from its index and numbers (deterministic, spread evenly), a soft pulse (none with reduced motion), and
   a label of kind `signal` with a `fact` (`signals.fact`, models, note). Points of a distance fade in when the view is near their
   scale. Many signals of nearly the same distance must stay readable.
-- There is no line and no "you" on this page.
+- There is no line and no "you" on this page: `signals.own.<key>` replaces texts that speak of the line.
 
 ## 7. The report's share drawer (`src/ui/share.js`, `src/share/client.js`, `src/share/payload.js`)
 
@@ -130,9 +131,9 @@ or a cost. `signalsPayload` → `{ year: '2026', web: { kind: 'signals' }, …, 
 - Where: in the drawer beside "open" once a link exists (not while it is stale: there the update comes first), and on the web pages
   beside the button that copies the page's link. Always an `<a href="mailto:…">` (works without JavaScript handlers), text
   `share.link.email`, not opened in a new tab.
-- One pure function `mailLink({ title, text, url, t })` in `src/share/mail.js` makes the address. Subject: `meta.ogTitle`
+- One pure function `mailLink({ title, text, url, lang, t })` in `src/share/mail.js` makes the address. Subject: `meta.ogTitle`
   (title and amount). Body, lines separated by CRLF: `meta.description`, empty line, the share link alone on its line, empty line,
-  `share.email.make` with `SITE_URL`, `share.email.source` with `REPO_URL` (both from `src/data/links.js`). The owner's texts come from
+  `share.email.make` with `SITE_URL` + `makePath(lang)`, `share.email.source` with `REPO_URL` (both from `src/data/links.js`). The owner's texts come from
   `shareMeta()` so that mail, preview and page say the same. Everything through `encodeURIComponent`; control characters are
   removed from the name first, so nobody can add a header or a recipient through a name. The whole address stays under
   1,900 characters in all 14 languages (Windows cuts off longer ones): if it is longer, leave out `meta.description`. Test this.

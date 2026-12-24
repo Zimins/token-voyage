@@ -33,5 +33,18 @@
   },
   "signals.view.beyond": "Les signaux sont plus loin",
   "signals.view.within": "Tous les signaux sont bien plus près",
-  "signals.view.none": "Aucun signal par ici"
+  "signals.view.none": "Aucun signal par ici",
+  "signals.own.desk.computerFact": "Voici le point de départ. Toutes les distances sont mesurées à partir d’ici, à raison de {length} par token.",
+  "signals.own.earth.home": "Point de départ",
+  "signals.own.earth.home.fact": "Le point de départ est la ville principale du fuseau horaire réglé sur cet appareil. Cette page ne sait pas d’où viennent les signaux. Le fuseau horaire ne quitte jamais cette page.",
+  "signals.own.earth.home.factGuessed": "Le point de départ est une ville par défaut pour la langue de cette page. Cette page ne sait pas d’où viennent les signaux.",
+  "signals.own.earth.earth.fact": "La Terre mesure {diameter} de diamètre. Les distances sont mesurées tout droit à partir de son sommet : le sol arrondi s’éloigne donc peu à peu en dessous.",
+  "signals.own.region.city": "La ville de départ",
+  "signals.own.moon.webb.fact": "Le télescope spatial James-Webb tourne autour du point L2 du système Soleil–Terre, marqué par le petit anneau. L2 est à {distance} de la Terre, exactement à l’opposé du Soleil. La boucle est à peu près aussi large que l’orbite de la Lune.",
+  "signals.own.solar.sub.earth": "le point de départ",
+  "signals.own.solar.fact.earth": "La Terre tourne autour du Soleil à {distance}. Chaque planète est dessinée ici là où elle se trouvait le {date}, à l’équinoxe de mars.",
+  "signals.own.solar.fact.planetMilestone": "Sa distance moyenne au Soleil est de {mean} ({au} ua), et la bande ombrée va de son point le plus proche à son point le plus éloigné. La NASA indique {min} comme distance minimale à la Terre : l’anneau-repère de la planète est dessiné à cet endroit et touche presque le bord de la bande qui fait face à la Terre. Le {date}, le jour dessiné ici, elle était à {now} de la Terre.",
+  "signals.own.solar.fact.planetStage": "Sa distance moyenne au Soleil est de {mean} ({au} ua). La NASA indique {min} comme distance minimale à la Terre. L’anneau-repère de la planète se trouve à {stage}, la distance moyenne quand elle passe au plus près. Le {date}, le jour dessiné ici, elle était à {now} de la Terre.",
+  "signals.own.cosmos.fact.here": "Tous les signaux, tous les tokens jamais imprimés et la Voie lactée tout entière tiennent en ce seul point. La limite de ce que l’on peut voir est à environ {distance} dans toutes les directions.",
+  "signals.own.galaxy.fact.here": "Le Soleil, la Terre et tous les signaux affichés ici tiennent en ce seul point, à {distance} du centre de la Voie lactée : un peu plus qu’à mi-chemin du bord du disque."
 }

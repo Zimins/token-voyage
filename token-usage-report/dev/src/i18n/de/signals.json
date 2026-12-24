@@ -32,5 +32,18 @@
   },
   "signals.view.beyond": "Die Signale sind weiter draußen",
   "signals.view.within": "Alle Signale liegen viel weiter innen",
-  "signals.view.none": "Hier gibt es keine Signale"
+  "signals.view.none": "Hier gibt es keine Signale",
+  "signals.own.desk.computerFact": "Das ist der Startpunkt. Alle Entfernungen werden von hier aus gemessen, mit {length} pro Token.",
+  "signals.own.earth.home": "Startpunkt",
+  "signals.own.earth.home.fact": "Der Startpunkt ist die wichtigste Stadt der Zeitzone, die auf diesem Gerät eingestellt ist. Diese Seite weiß nicht, woher die Signale kommen. Die Zeitzone verlässt diese Seite nie.",
+  "signals.own.earth.home.factGuessed": "Der Startpunkt ist eine Standardstadt für die Sprache dieser Seite. Woher die Signale kommen, weiß diese Seite nicht.",
+  "signals.own.earth.earth.fact": "Die Erde hat {diameter} Durchmesser. Entfernungen werden von ganz oben geradeaus nach außen gemessen, deshalb sinkt der runde Boden darunter immer weiter ab.",
+  "signals.own.region.city": "Die Stadt am Startpunkt",
+  "signals.own.moon.webb.fact": "Das James-Webb-Weltraumteleskop kreist um den Punkt L2 im System Sonne–Erde, den der kleine Ring markiert. L2 ist {distance} von der Erde entfernt, genau auf der sonnenabgewandten Seite. Die Schleife ist ungefähr so breit wie die Umlaufbahn des Mondes.",
+  "signals.own.solar.sub.earth": "der Startpunkt",
+  "signals.own.solar.fact.earth": "Die Erde umkreist die Sonne, {distance} von ihr entfernt. Jeder Planet ist hier dort gezeichnet, wo er am {date} stand, zur Tagundnachtgleiche im März.",
+  "signals.own.solar.fact.planetMilestone": "Die mittlere Entfernung von der Sonne beträgt {mean} ({au} AE), und der schattierte Streifen reicht vom sonnennächsten bis zum sonnenfernsten Punkt. Als kleinste Entfernung zur Erde nennt die NASA {min}: Dort ist der Markierungsring des Planeten gezeichnet. Er berührt fast den Rand des Streifens, der zur Erde zeigt. Am {date}, dem hier gezeichneten Tag, war der Planet {now} von der Erde entfernt.",
+  "signals.own.solar.fact.planetStage": "Die mittlere Entfernung von der Sonne beträgt {mean} ({au} AE). Als kleinste Entfernung zur Erde nennt die NASA {min}. Der Markierungsring des Planeten ist {stage} entfernt gezeichnet. Das ist die mittlere Entfernung bei seiner größten Annäherung. Am {date}, dem hier gezeichneten Tag, war der Planet {now} von der Erde entfernt.",
+  "signals.own.cosmos.fact.here": "Alle Signale, alle Tokens, die je gedruckt wurden, und die ganze Milchstraße passen in diesen einen Punkt. Der Rand dessen, was man sehen kann, ist in jeder Richtung etwa {distance} entfernt.",
+  "signals.own.galaxy.fact.here": "Die Sonne, die Erde und alle Signale hier liegen in diesem einen Punkt, {distance} vom Zentrum der Milchstraße entfernt: etwas mehr als auf halbem Weg zum Rand der Scheibe."
 }

@@ -33,5 +33,18 @@
   },
   "signals.view.beyond": "Las señales están más lejos",
   "signals.view.within": "Todas las señales están mucho más adentro",
-  "signals.view.none": "No hay señales por aquí"
+  "signals.view.none": "No hay señales por aquí",
+  "signals.own.desk.computerFact": "Este es el punto de partida. Todas las distancias se miden desde aquí, a {length} por token.",
+  "signals.own.earth.home": "Punto de partida",
+  "signals.own.earth.home.fact": "El punto de partida es la ciudad principal de la zona horaria configurada en este dispositivo. Esta página no sabe de dónde vienen las señales. La zona horaria nunca sale de esta página.",
+  "signals.own.earth.home.factGuessed": "El punto de partida es una ciudad predeterminada para el idioma de esta página. Esta página no sabe de dónde vienen las señales.",
+  "signals.own.earth.earth.fact": "La Tierra mide {diameter} de diámetro. Las distancias se miden desde lo alto de ella, siempre recto hacia fuera, así que el suelo redondo se va alejando por debajo.",
+  "signals.own.region.city": "La ciudad de partida",
+  "signals.own.moon.webb.fact": "El telescopio espacial James Webb gira alrededor del punto L2 del sistema Sol-Tierra, marcado con el anillo pequeño. L2 está a {distance} de la Tierra, en dirección contraria al Sol. Esa órbita es más o menos tan ancha como la de la Luna.",
+  "signals.own.solar.sub.earth": "el punto de partida",
+  "signals.own.solar.fact.earth": "La Tierra gira alrededor del Sol a {distance}. Todos los planetas se dibujan aquí donde estaban el {date}, el equinoccio de marzo.",
+  "signals.own.solar.fact.planetMilestone": "Su distancia media al Sol es de {mean} ({au} UA), y la franja sombreada va de su punto más cercano al más lejano. La NASA da {min} como distancia mínima a la Tierra: ahí está dibujado su anillo, casi tocando el borde de la franja que mira a la Tierra. El {date}, el día que se dibuja aquí, estaba a {now} de la Tierra.",
+  "signals.own.solar.fact.planetStage": "Su distancia media al Sol es de {mean} ({au} UA). La NASA da {min} como distancia mínima a la Tierra. Su anillo está a {stage}, la distancia media cuando pasa más cerca. El {date}, el día que se dibuja aquí, estaba a {now} de la Tierra.",
+  "signals.own.cosmos.fact.here": "Todas las señales, todos los tokens impresos hasta hoy y la Vía Láctea entera caben en este único punto. El borde de lo que se puede ver está a una distancia aproximada de {distance} en todas las direcciones.",
+  "signals.own.galaxy.fact.here": "El Sol, la Tierra y todas las señales de aquí están en este único punto, a {distance} del centro de la Vía Láctea: algo más de medio camino hacia el borde del disco."
 }

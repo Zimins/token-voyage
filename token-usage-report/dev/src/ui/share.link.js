@@ -72,7 +72,7 @@ export function createLinkPart(app, client) {
   // 이메일로 보내기: 내 메일 프로그램이 받는 사람 없이 열린다. 글은 링크의 미리보기와 같다 (SHARE.md §8)
   function mail(url) {
     const { name, id } = client.link, meta = shareMeta({ name, models: client.models, lang: app.lang.code, origin: new URL(url).origin, id });
-    return mailLink({ title: meta.ogTitle, text: meta.description, url, t });
+    return mailLink({ title: meta.ogTitle, text: meta.description, url, lang: app.lang.code, t });
   }
   async function send(url) {
     const { name } = client.link;

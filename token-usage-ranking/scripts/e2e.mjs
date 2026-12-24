@@ -100,7 +100,7 @@ try {
   assert.equal((await call("DELETE", "/v1/submissions", { bearer: ids[0] })).status, 204);
   assert.equal((await call("GET", "/v1/stats", { bearer: ids[0] })).status, 403);
   const tables = query("SELECT name FROM sqlite_master WHERE type = 'table' AND name NOT GLOB '_cf_*' AND name NOT GLOB 'sqlite_*' ORDER BY name");
-  assert.deepEqual(tables.map((t) => t.name), ["d1_migrations", "shares", "summary", "usage"]);
+  assert.deepEqual(tables.map((t) => t.name), ["blocked", "d1_migrations", "shares", "summary", "usage"]);
   const rows = query("SELECT * FROM usage");
   assert.equal(rows.length, 10);
   assert.deepEqual(Object.keys(rows[0]), ["id", "model", "tokens", "day"]);
@@ -155,6 +155,12 @@ try {
     assert.equal(response.status, 200, file);
     if (file.startsWith("/app/")) assert.equal(response.headers.get("Cache-Control"), "public, max-age=31536000, immutable", file);
     if (file.endsWith("app.js")) assert.match(await response.text(), /THIRD-PARTY NOTICES/);
+  }
+  // Without no-transform Cloudflare may put its analytics script into the pages.
+  for (const page of ["/", "/en", "/privacy", "/en/privacy", "/demo/", "/demo/report", "/signals", path]) {
+    const response = await fetch(base + page);
+    assert.match(response.headers.get("Content-Type"), /^text\/html/, page);
+    assert.match(response.headers.get("Cache-Control"), /\bno-transform\b/, page);
   }
   await checkPicture(image);
   await checkPicture((await sharedPage("/signals?l=ko")).meta["og:image"]);

@@ -6,14 +6,14 @@
   "web.ogTextStart": "Dengan 1 cm per token, jaraknya {distance}. Ikuti garisnya dari meja sampai ke luar angkasa.",
   "web.imageAlt": "{amount}, {distance}. Gambar yang menunjukkan sejauh mana garis bercahaya itu menjangkau",
   "web.make": "Buat perjalanan Anda",
-  "web.signals": "Sinyal lain",
+  "web.signals": "Sinyal dari orang lain",
   "web.source": "Kode sumber (GitHub)",
   "web.copied": "Tautan ke halaman ini disalin.",
   "web.copyFail": "Tautan tidak bisa disalin. Salin alamatnya dari bilah alamat browser.",
   "web.gone.title": "Tautan ini tidak bisa dibuka",
-  "web.gone.text": "Pembuatnya sudah menghapusnya, atau alamatnya salah.",
+  "web.gone.text": "Tautannya sudah dihapus, atau alamatnya salah.",
   "web.own.story.intro.title": "Cetak semua token menjadi satu garis teks.",
-  "web.own.story.intro.note": "Satu token kira-kira 1 cm hasil cetak. Garisnya dimulai dari keyboard.",
+  "web.own.story.intro.note": "Token adalah potongan kecil teks yang dibaca dan ditulis AI. Satu token kira-kira 1 cm hasil cetak. Garisnya dimulai dari keyboard.",
   "web.own.story.total.context": "{period}: totalnya",
   "web.own.story.total.contextAtLeast": "{period}: totalnya setidaknya",
   "web.own.story.zoom.context": "Dicetak sambung-menyambung, panjang garisnya",
@@ -78,5 +78,6 @@
   "web.own.solar.fact.planetStage": "Jarak rata-ratanya dari Matahari {mean} ({au} AU). NASA mencantumkan {min} sebagai jarak minimumnya dari Bumi. Cincin perhentiannya di garis berada di {stage}, yaitu jarak rata-rata saat planet ini melintas paling dekat. Pada {date}, hari yang digambar di sini, jaraknya {now} dari Bumi.",
   "web.own.cosmos.fact.milkyWay": "Dari sini seluruh Bima Sakti, yang lebarnya sekitar {distance}, menyusut menjadi satu noda cahaya. Semua yang ada di perjalanan ini terjadi di dalamnya.",
   "web.own.cosmos.fact.here": "Garis ini, semua token yang pernah dicetak, dan seluruh Bima Sakti muat di dalam satu titik ini. Tepi dari apa yang bisa dilihat berjarak sekitar {distance} ke segala arah.",
-  "web.own.galaxy.fact.here": "Matahari, Bumi, dan seluruh garis token ada di satu titik ini, {distance} dari pusat Bima Sakti: sedikit lebih dari setengah jalan ke luar piringan."
+  "web.own.galaxy.fact.here": "Matahari, Bumi, dan seluruh garis token ada di satu titik ini, {distance} dari pusat Bima Sakti: sedikit lebih dari setengah jalan ke luar piringan.",
+  "web.privacy": "Privasi"
 }
