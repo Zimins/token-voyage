@@ -46,7 +46,9 @@ footer p + p { margin-top: 6px; }
 .landing { position: relative; }
 .landing > header { position: absolute; z-index: 2; inset: 0 0 auto; }
 .landing header a { color: var(--fg); }
-.hero { position: relative; margin: 0 calc(50% - 50vw); overflow: hidden; background: #000; }
+.landing main { width: 100%; }
+.landing main > section:not(.hero) { width: min(1080px, 100% - 40px); margin-inline: auto; }
+.hero { position: relative; margin: 0; overflow: hidden; background: #000; }
 .stage, .stage img, .stage video { position: absolute; inset: 0; width: 100%; height: 100%; }
 .stage img, .stage video { object-fit: cover; object-position: 66% 45%; }
 .stage video { opacity: 0; transition: opacity 0.6s; }
@@ -70,7 +72,7 @@ footer p + p { margin-top: 6px; }
 .tabs [data-trip]::after { background: var(--line); transform: scaleX(var(--done, 0)); transform-origin: 0 50%; }
 .tabs [data-trip] span { position: relative; top: 5px; }
 .tabs [aria-pressed="true"], .tabs [data-trip]:hover { color: var(--fg); }
-.tabs .toggle { flex: none; display: grid; place-items: center; width: 44px; height: 44px; margin-inline-start: -12px; }
+.tabs .toggle { flex: none; place-items: center; width: 44px; height: 44px; margin-inline-start: -12px; }
 .toggle::before { content: ""; box-sizing: border-box; width: 13px; height: 14px; border: solid var(--fg); border-width: 0 4px; }
 .toggle[data-on="0"]::before { width: 0; height: 0; border-color: transparent transparent transparent var(--fg); border-width: 7px 0 7px 13px; }
 .tabs button { display: none; }
@@ -88,6 +90,7 @@ footer p + p { margin-top: 6px; }
   .stage img, .stage video { object-position: 50% 50%; }
   .stage::after { background: linear-gradient(0deg, var(--bg), rgba(5, 6, 10, 0.7) 20%, transparent 40%), linear-gradient(180deg, rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.5) 34%, transparent 50%); }
 }
+@media (max-width: 359px) { .reach { min-height: 3.5em; } } /* two lines for the longest places, so nothing jumps */
 @media (prefers-reduced-motion: reduce) { .stage video { transition: none; } }
 /* end of the first screen */
 @media (max-width: 640px) { .pair { grid-template-columns: 1fr; } .copy { flex-direction: column; } .copy button { width: 100%; min-height: 46px; border-left: 0; border-top: 1px solid var(--edge); } }
