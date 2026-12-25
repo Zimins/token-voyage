@@ -134,5 +134,7 @@
   "rank.withdrawn.title": "Ya no participas",
   "rank.withdrawn.text": "El servicio ha confirmado que tus filas se han borrado. Salen de las cifras compartidas en el próximo cálculo diario, y del historial de recuperación de la base de datos en un máximo de 30 días.",
   "rank.withdrawn.local": "Este navegador ha olvidado el ID aleatorio y las cifras guardadas.",
-  "rank.withdrawn.mock": "Modo de vista previa: no se había enviado nada, así que no había nada que borrar."
+  "rank.withdrawn.mock": "Modo de vista previa: no se había enviado nada, así que no había nada que borrar.",
+  "rank.block.filled": "El uso de los 30 días hasta el {date} se completó con las estadísticas de Claude Code. Eso no se envía a la clasificación, así que no hay nada que enviar.",
+  "rank.shares.youFilled": "En estos 30 días solo hay valores completados con las estadísticas de Claude Code, que la clasificación no cuenta."
 }

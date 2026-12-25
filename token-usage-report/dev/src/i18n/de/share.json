@@ -225,5 +225,9 @@
   "share.link.error.server": "Beim Server gab es ein Problem. Versuche es gleich noch einmal.",
   "share.link.error.storage": "Dieser Browser konnte die Angaben zum Link nicht speichern. Deshalb wurde kein Link erstellt: Du könntest ihn später nicht löschen. Versuche es mit Chrome oder Edge.",
   "share.image.title": "Als Bild speichern",
-  "share.link.error.blocked": "Dieser Link wurde vom Betreiber geschlossen und lässt sich nicht wieder öffnen. Fragen: contact@lightsoft.dev"
+  "share.link.error.blocked": "Dieser Link wurde vom Betreiber geschlossen und lässt sich nicht wieder öffnen. Fragen: contact@lightsoft.dev",
+  "share.card.approx": "Etwa",
+  "share.card.inaccurate": "möglicherweise ungenau",
+  "share.card.stampAbout": "≈ {date}",
+  "share.link.inaccurate": "Diese Summe enthält Werte aus der Statistik von Claude Code und kann daher ungenau sein."
 }

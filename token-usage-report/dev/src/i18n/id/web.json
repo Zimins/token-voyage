@@ -79,5 +79,6 @@
   "web.own.cosmos.fact.milkyWay": "Dari sini seluruh Bima Sakti, yang lebarnya sekitar {distance}, menyusut menjadi satu noda cahaya. Semua yang ada di perjalanan ini terjadi di dalamnya.",
   "web.own.cosmos.fact.here": "Garis ini, semua token yang pernah dicetak, dan seluruh Bima Sakti muat di dalam satu titik ini. Tepi dari apa yang bisa dilihat berjarak sekitar {distance} ke segala arah.",
   "web.own.galaxy.fact.here": "Matahari, Bumi, dan seluruh garis token ada di satu titik ini, {distance} dari pusat Bima Sakti: sedikit lebih dari setengah jalan ke luar piringan.",
-  "web.privacy": "Privasi"
+  "web.privacy": "Privasi",
+  "web.own.story.total.contextApprox": "{period}: totalnya sekitar"
 }

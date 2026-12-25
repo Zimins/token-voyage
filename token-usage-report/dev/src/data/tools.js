@@ -6,7 +6,7 @@ const TOOLS = {
   codebuff: 'Codebuff', cline: 'Cline', hermes: 'Hermes', goose: 'Goose', openclaw: 'OpenClaw', kilo: 'Kilo Code', kimi: 'Kimi', qwen: 'Qwen Code',
   copilot: 'GitHub Copilot', antigravity: 'Antigravity', cursor: 'Cursor', zcode: 'Z Code', dsh: 'dsh', aside: 'Aside', omo: 'OmO', omp: 'Oh My Pi', senpi: 'Senpi',
 };
-const VIA = { cowork: 'Cowork', multica: 'Multica', paperclip: 'Paperclip' };
+const VIA = { cowork: 'Cowork', multica: 'Multica', paperclip: 'Paperclip', stats: 'Stats' };
 const known = (map, id) => (Object.hasOwn(map, id) ? map[id] : null);
 const capital = (id) => (id ? id.charAt(0).toUpperCase() + id.slice(1) : '');
 

@@ -7,5 +7,6 @@
   "reach.fact.stageReachedBy": "{tokens}トークンの線なら、ここまで届きます。距離は{distance}です。あなたの線は{date}までにここを通過しました。",
   "reach.fact.ring": "{tokens}トークンの線なら、ここで終わります。距離は{distance}です。",
   "reach.fact.ringEstimate": "約{tokens}トークンの線なら、ここで終わります。距離は{distance}です。トークン数は推定値です。",
-  "reach.ringKicker": "{kind}・{basis}"
+  "reach.ringKicker": "{kind}・{basis}",
+  "reach.fact.stageReachedAbout": "{tokens}トークンの線なら、ここまで届きます。距離は{distance}です。あなたの線は{date}ごろここを通過しました。"
 }

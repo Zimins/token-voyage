@@ -132,6 +132,24 @@ export function envListValue(dirs) {
   return { value: listed.length ? listed.join(',') : null, unlisted: dirs.filter((d) => d.includes(',')) };
 }
 
+// 디스크에 남아 있는 대화 기록 가운데 가장 오래전에 고친 것의 시각(ms). 하나도 없으면 null.
+export function oldestClaudeSession(projectRoots) {
+  let oldest = null;
+  for (const root of projectRoots) {
+    for (const project of ls(root)) {
+      if (!entryIsDir(root, project)) continue;
+      for (const f of ls(join(root, project.name))) {
+        if (!f.name.endsWith('.jsonl')) continue;
+        try {
+          const at = statSync(join(root, project.name, f.name)).mtimeMs;
+          if (oldest === null || at < oldest) oldest = at;
+        } catch {} // 그사이에 지워진 파일은 건너뛴다
+      }
+    }
+  }
+  return oldest;
+}
+
 // <projects>/<프로젝트>/<세션 id>.jsonl 의 세션 id 모음.
 export function claudeSessionIds(projectRoots) {
   const ids = new Set();

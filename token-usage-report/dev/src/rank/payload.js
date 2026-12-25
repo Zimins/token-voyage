@@ -2,6 +2,7 @@
 // 순수 함수: 네트워크·시계·저장소를 건드리지 않는다.
 // 보내는 것은 두 항목뿐이다: { installId, models: [{ model, tokens }] } — 리포트 날짜까지 30일 동안의 모델 이름과 모델별 토큰 수(입력 + 출력 + 캐시 쓰기 + 캐시 읽기).
 // 보내지 않는 것: 도구 이름, 비용, 날짜, 토큰 종류, 버전 등 그 밖의 모든 것. est(추정) 표시가 있는 행과 분류되지 않은 토큰(x)도 뺀다.
+//   Claude Code 통계로 채운 값(에이전트 claude-stats)도 보내지 않는다.
 //   모델 이름은 보내기 전에 여기서 손질한다. 경로·주소·이메일·배포 이름처럼 "사람이 지은 이름"으로 보이면 'other' 가 된다: 그런 글자는 컴퓨터 밖으로 나가지 않는다.
 //   널리 알려진 이름의 목록은 서버에만 있다. 그래서 평범해 보이는 자작 이름은 여기서 가려내지 못한다(동의 화면이 그렇게 밝힌다).
 // 기간 설정과 무관하게 원본 payload 전체에서 만든다: app.model 은 est 표시를 지니지 않고, 보는 기간에 따라 달라진다.
@@ -50,6 +51,16 @@ export function cleanModel(raw) {
   return s;
 }
 
+// 보낼 것이 없는 까닭이 "통계로 채운 값뿐이라서"인가: 그 30일에 claude-stats 행이 있다. 랭킹 화면의 말이 달라진다.
+export function onlyFilled(payload) {
+  const end = periodEnd(payload);
+  return Boolean(end) && Object.entries(payload?.days ?? {}).some(([date, agents]) => {
+    if (!DAY.test(date) || !agents?.['claude-stats']?.length) return false;
+    const age = daysBetween(date, end);
+    return age >= 0 && age < LIMITS.days;
+  });
+}
+
 // 보낼 본문. installId 를 주지 않으면 자리 표시 ID 가 들어간다(미리보기). 사용량이 없으면 models 가 비고, 그런 본문은 보내지 않는다.
 export function buildSubmission(payload, { installId = PLACEHOLDER_ID, limits = LIMITS } = {}) {
   const days = payload?.days && typeof payload.days === 'object' ? payload.days : {};
@@ -58,8 +69,9 @@ export function buildSubmission(payload, { installId = PLACEHOLDER_ID, limits = 
     if (!end || !DAY.test(date)) continue;
     const age = daysBetween(date, end);
     if (age < 0 || age >= limits.days) continue; // 리포트 날짜보다 뒤의 기록도 보내지 않는다
-    for (const rows of Object.values(agents ?? {})) {
-      if (!Array.isArray(rows)) continue;
+    for (const [agent, rows] of Object.entries(agents ?? {})) {
+      // 통계로 채운 값(claude-stats)은 실제보다 클 수 있어 순위에 넣지 않는다. 해가 지난 뒤나 보관 기간이 짧으면 30일 안에 들 수 있다.
+      if (agent === 'claude-stats' || !Array.isArray(rows)) continue;
       for (const row of rows) {
         if (!row || row.est) continue;
         const tokens = count(row.i) + count(row.o) + count(row.w) + count(row.r);

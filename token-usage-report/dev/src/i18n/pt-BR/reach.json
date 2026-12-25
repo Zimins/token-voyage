@@ -35,5 +35,10 @@
     "many": "Uma linha de cerca de {tokens} de tokens terminaria aqui: {distance}. O número de tokens é uma estimativa.",
     "other": "Uma linha de cerca de {tokens} tokens terminaria aqui: {distance}. O número de tokens é uma estimativa."
   },
-  "reach.ringKicker": "{kind} · {basis}"
+  "reach.ringKicker": "{kind} · {basis}",
+  "reach.fact.stageReachedAbout": {
+    "one": "Uma linha de {tokens} token chega até aqui: {distance}. Sua linha passou por este ponto por volta de {date}.",
+    "many": "Uma linha de {tokens} de tokens chega até aqui: {distance}. Sua linha passou por este ponto por volta de {date}.",
+    "other": "Uma linha de {tokens} tokens chega até aqui: {distance}. Sua linha passou por este ponto por volta de {date}."
+  }
 }

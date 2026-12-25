@@ -9,7 +9,7 @@ import {
 } from 'three';
 import { THEME, hexToRgb } from '../util/color.js';
 import { smoothstep } from '../util/ease.js';
-import { historyIncomplete } from '../passport/stamps.text.js';
+import { historyIncomplete, dateAbout } from '../passport/stamps.text.js';
 
 const RING_SEGMENTS = 512, MAX_RINGS = 64, LINE_SEGMENTS = 160;
 const GLYPH_PX = 10;       // 글자 높이 (CSS 픽셀). 저해상도 화면(dpr < 1.5)에서는 점이 뭉개지지 않게 12
@@ -201,7 +201,7 @@ export function createLayer(app) {
       const distance = fmt.distance(s.m, { digits: s.digits });
       return {
         id: `reach:stage:${s.id}`, pos: [0, 0, 0], text: t.has(s.labelKey) ? t(s.labelKey) : t(`journey.stage.${s.id}`), sub: distance, kind: 'stage', priority: 0, opacity: 0, anchor: 'right', names: namesOf(s), stage: s,
-        fact: { key: s.reached && s.date ? passedKey : 'reach.fact.stage', vars: { count: fmt.count(s.tokens), tokens: fmt.compact(s.tokens), distance: spelled(s.m, s.digits), date: s.date ? fmt.date(s.date) : '' }, source: s.source, kicker: t(`journey.measure.${s.measure}`) },
+        fact: { key: s.reached && s.date ? (dateAbout(app.model, s.date) ? 'reach.fact.stageReachedAbout' : passedKey) : 'reach.fact.stage', vars: { count: fmt.count(s.tokens), tokens: fmt.compact(s.tokens), distance: spelled(s.m, s.digits), date: s.date ? fmt.date(s.date) : '' }, source: s.source, kicker: t(`journey.measure.${s.measure}`) },
       };
     });
     storyLabels = journey.rings.map((r) => ({

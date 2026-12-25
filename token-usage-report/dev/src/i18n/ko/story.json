@@ -80,5 +80,10 @@
   "story.actions.share": "카드 저장",
   "story.actions.explore": "둘러보기",
   "story.actions.replay": "다시 보기",
-  "story.actions.link": "링크 공유"
+  "story.actions.link": "링크 공유",
+  "story.total.contextApprox": "{period} 동안 내가 쓴 양은 약",
+  "story.summary.heroApprox": "약 {tokens} 토큰 · {distance}",
+  "story.note.stats": "일부는 Claude Code 통계로 채운 값이라 부정확할 수 있습니다.",
+  "story.here.dateAbout": "{date}쯤 닿았습니다.",
+  "story.note.shared": "각자 컴퓨터의 기록으로 센 수치라 부정확할 수 있습니다."
 }

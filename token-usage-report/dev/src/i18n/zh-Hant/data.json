@@ -167,5 +167,13 @@
   "data.tool.windsurf": "Windsurf",
   "data.tool.copilot-chat": "GitHub Copilot Chat",
   "data.tool.devin": "Devin",
-  "data.tool.kiro": "Kiro"
+  "data.tool.kiro": "Kiro",
+  "data.note.stats": "{from}至{to}期間被刪除的 Claude Code 紀錄，是用 Claude Code 保留的統計資料補上的（Token：{tokens}）。數字可能不準確，也可能多於實際用量。統計資料裡沒有的日期仍然缺少。",
+  "data.note.gemini": "{date}之前的 Gemini CLI 用量可能低於實際用量：Gemini CLI 預設會刪除超過 30 天的對話。",
+  "data.flag.stats": "可能不準確",
+  "data.source.claude-stats": "Claude Code 保留的統計資料（僅用於已刪除的日期）",
+  "data.bar.stats": "{name}：{value}，可能不準確",
+  "data.bar.bothStats": "{name}：{value}，本月尚未結束，可能不準確",
+  "data.tag.stats": "可能不準確",
+  "data.via.stats": "統計"
 }

@@ -36,7 +36,7 @@ const FINE = {
   'cosmos.here': '보는 사람도 우리은하 안에 있다', 'galaxy.here': '보는 사람도 태양계에 있다', 'stars.fact.orionNebula': '누구나 맨눈으로 본다', 'stars.fact.deneb': '누구나 맨눈으로 본다',
   'story.summary.title': 'story/timeline.js 가 페이지의 제목을 대신 쓴다',
   'story.agents.context': '에이전트가 없어 나오지 않는다', 'story.rank.context': '순위가 없어 나오지 않는다',
-  'reach.fact.stageReached': '닿은 날이 없어 나오지 않는다', 'reach.fact.stageReachedBy': '닿은 날이 없어 나오지 않는다',
+  'reach.fact.stageReached': '닿은 날이 없어 나오지 않는다', 'reach.fact.stageReachedBy': '닿은 날이 없어 나오지 않는다', 'reach.fact.stageReachedAbout': '닿은 날이 없어 나오지 않는다',
 };
 test('글의 표: 주인을 부르는 글에는 모두 web.own.<키> 가 있고, 그 글은 아무도 부르지 않는다', () => {
   for (const lang of ['ko', 'en']) {
@@ -95,7 +95,8 @@ test('이메일: 받는 사람 없이, 페이지의 주소와 미리보기와 �
   const app = make(sharedReport(), 'en'), read = (href) => { const q = new URLSearchParams(href.slice('mailto:?'.length)); return [q.get('subject'), q.get('body').split('\r\n')]; };
   const models = app.payload.days['2026-01-01'].shared.map((r) => ({ model: r.m, tokens: r.x })), meta = META.shareMeta({ name: app.web.name, models, lang: 'en', origin: 'https://share.example', id: 'AbCdEf0123456789' });
   const [subject, body] = read(PAGE.pageMail(app));
-  assert.equal(subject, meta.ogTitle); assert.equal(body[0], meta.description); assert.equal(body[2], 'https://share.example/s/AbCdEf0123456789?l=en', '주소의 언어는 보는 사람의 것이다');
+  assert.equal(subject, meta.ogTitle); assert.equal(body[0], meta.description); assert.equal(body[1], meta.noteText, '부정확할 수 있다는 말');
+  assert.equal(body[3], 'https://share.example/s/AbCdEf0123456789?l=en', '주소의 언어는 보는 사람의 것이다');
   const [title, lines] = read(PAGE.pageMail(make(META.signalsPayload(), 'ko')));
   assert.equal(title, META.signalsMeta({ lang: 'ko', origin: 'https://share.example' }).title); assert.equal(lines[0], 'https://share.example/signals?l=ko');
 });

@@ -114,5 +114,12 @@
   "story.actions.share": "Lưu thẻ",
   "story.actions.explore": "Khám phá",
   "story.actions.replay": "Xem lại",
-  "story.actions.link": "Chia sẻ liên kết"
+  "story.actions.link": "Chia sẻ liên kết",
+  "story.total.contextApprox": "{period}: bạn đã dùng khoảng",
+  "story.summary.heroApprox": {
+    "other": "Khoảng {tokens} token · {distance}"
+  },
+  "story.note.stats": "Một phần lấy từ thống kê của Claude Code và có thể không chính xác.",
+  "story.here.dateAbout": "Đã tới vào khoảng ngày {date}.",
+  "story.note.shared": "Được đếm từ bản ghi trên máy của mỗi người nên có thể không chính xác."
 }

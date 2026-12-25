@@ -82,6 +82,8 @@ only, with a notice).
 
 ```js
 { generatedAt, today: 'YYYY-MM-DD', year?: 'YYYY', claudeCompleteFrom: 'YYYY-MM-DD'|null,
+  claudeStats?: { from: 'YYYY-MM-DD', to: 'YYYY-MM-DD', tokens } | null,   // deleted days filled from Claude Code's statistics
+  geminiCompleteFrom?: 'YYYY-MM-DD'|null,                                  // Gemini CLI deletes old conversations
   days: { 'YYYY-MM-DD': { <agent>: [ { m: model, i, o, w, r, c, x?, est? } ] } },  // tokens: input, output, cache write, cache read; c = USD; x = unclassified; est = estimated row
   agentInfo?: { <agent>: { family, via: string|null, costPartial?: true } },
   coverage?: [ { id, status: 'partial'|'unavailable', tokens?, from?: 'YYYY-MM', to?: 'YYYY-MM' } ],
@@ -99,7 +101,7 @@ older payload, a hand-made one): code that reads them must work without them.
   Without it the periods are `'all'` and each year in the data (the `huge` fixture).
 - `agentInfo`: one entry per agent key that appears in `days`. `family` is the underlying tool
   (`claude`, `codex`, `pi`, …) and `via` the route it ran through (`cowork`, `multica`,
-  `paperclip`, or `null` when the tool was used directly): `claude-cowork` is
+  `paperclip`, `stats` for rows filled from statistics, or `null` when the tool was used directly): `claude-cowork` is
   `{ family: 'claude', via: 'cowork' }`. `costPartial: true` means some of this agent's rows have
   tokens but no cost (the source records no price), so its cost is a lower bound. Agents stay
   separate rows in the data panel (shown as the tool's name with the route, e.g. "Claude ·
@@ -110,7 +112,7 @@ older payload, a hand-made one): code that reads them must work without them.
   `grok-bot`, `antigravity`, `windsurf`, `copilot-chat`, `devin`, `kiro`.
 - `sources`: what the collector tried, in order: `ccusage` (Claude Code, Codex, Gemini, Grok
   Build, Pi, OpenCode and the other CLIs), `claude-cowork`, `multica-codex`, `multica-db`,
-  `aside`, `paperclip`, `cursor`, `unmeasured`. `skipped` reasons: `not-found`, `no-data`,
+  `aside`, `paperclip`, `cursor`, `claude-stats` (§6), `unmeasured`. `skipped` reasons: `not-found`, `no-data`,
   `no-dump`, `no-pg-restore`, `no-sqlite`, `no-symlink`, `needs-ccusage`, `volume-offline`,
   `excluded`; `error` means the source failed and its numbers are missing from this report.
 - The fixtures carry all four fields (`huge` has agents with a `via`, a `costPartial` agent and a
@@ -272,9 +274,50 @@ returning what to draw. Slides, in order (dropped when their data is missing):
     as at the end of the video.
 
 **What the numbers may claim.** A total is "at least" when records may be missing (`model.lowerBound`:
-Claude Code deleted old logs, a source is partial or unavailable, or a source failed), in the story, the
-passport, the card and its alternative text. A stop's date is "by <date>" when the beginning of the
-history may be missing (`historyIncomplete`), and "on <date>" only when it is complete. A ring built on
+Claude Code or Gemini CLI deleted old logs, a source is partial or unavailable, or a source failed), in the story, the
+passport, the card and its alternative text. When the period holds days filled from Claude Code's statistics
+(`model.approximate`), the total is "about" instead, never "at least", and the story, the card and the data
+screen say that it may be inaccurate: the statistics can count more than was really used.
+Filled rows have the agent key `claude-stats` (family `claude`, via `stats`). `scripts/lib/claude-stats.mjs`
+does the filling:
+
+- **Source.** `stats-cache.json` in each Claude config folder. A day's value per model is the file's own daily
+  number `n`; the four token kinds are estimated from the model's all-time split (`modelUsage`). What `n` means
+  depends on the file. Older files: input + output, so the all-time split is scaled by `n` over the all-time
+  input + output (or the sum of the daily values, if larger). `dailyModelTokensVersion` 5 and later: all four
+  kinds, so `n` is only split by their ratio. A record with the same date, model and `n` in two files is a
+  copied folder and counts once; otherwise the files are summed.
+- **The rewrite.** Claude Code that uses the newer format rebuilds an older file's daily values from the
+  transcripts still on disk, so days already deleted drop out of them for good (they remain only in the
+  undated all-time totals, which are not used). Values read before that survive in the history file.
+- **History.** `history-v2.json` keeps the records as read (`stats: {date: [{m, n, i, o, w, r, whole?}]}`),
+  apart from the counted days. A saved record is replaced by the file's unless it is gone from the file or
+  has become smaller: `n` is compared between records of one format, the sum of the four kinds across formats.
+  It also keeps, for every run that read Claude logs, one entry per config folder,
+  `runs: [{dir, day, from}]` (`dir` relative to the home folder): on `day` that folder's logs from `from` on
+  were there in full. `from` is the later of `day - retention + 1`, with the folder's own retention period
+  (the oldest day of that period may already be partly deleted), and the date of the oldest transcript still
+  in the folder (so a period raised afterwards does not claim logs that were already deleted); a folder with
+  no transcript left counts at most 30 days. A later change never rewrites an earlier run. A history from
+  before `runs` existed gets entries once, only for what is known: the retention window (at most 30 days) of
+  its first run and of the last time it was written. Whatever ran in between is unknown and not counted as
+  read, because topping a day up is better than losing it.
+- **Which days.** Never a day within the last 30 (or the retention period, if shorter). A day with nothing
+  counted is filled. A day with something counted is filled unless every config folder was read for it
+  (`from <= date < day`): folders in the entries that still exist, seen from this shell or not.
+  `--no-history` and `--skip claude-stats` fill nothing.
+- **How much.** The statistics' total for the day minus what was counted, shared among the models in
+  proportion to what each is missing. Filled rows are computed again on every run.
+- **Where they do not go.** The 30-day ranking submission leaves them out (§8), and the rank screen says so
+  when those 30 days hold nothing else. A share link carries them inside the model totals: the link dialog
+  (before the first upload and before an update), and the email from it, say that the total may be
+  inaccurate. The server stores only a name, model names and tokens, so every shared page says it may be
+  inaccurate (`story.note.shared`): on the story's total slide, in the plain page without 3D, and in the
+  email sent from it.
+
+A date from the first filled day on is "around <date>" (`dateAbout`). Otherwise a stop's date is "by <date>"
+when the beginning of the history may be missing (`historyIncomplete`: Claude Code or Gemini CLI), and
+"on <date>" only when it is complete. A ring built on
 self-submitted, estimated, derived or forecast figures says so in its name.
 
 Captions: 1–3 lines per slide, each line one style (`context` grey, `hero` white and large,
@@ -302,7 +345,8 @@ truth for the protocol and for every fact on the consent screen. It stores one r
 model (SHA-256 of a random id, model name, tokens, day of the last update) and nothing else.
 
 - **Sent**: `{ installId, models: [{ model, tokens }] }` for the 30 days up to the report's date, at most 50
-  models (the smallest are added up as `other`). `est` rows are left out. No tool names, days, months,
+  models (the smallest are added up as `other`). `est` rows are left out, and so are the rows filled from
+  Claude Code's statistics (§6): they can count more than was used. No tool names, days, months,
   costs, token kinds, version or time zone.
 - **Usage leaves the computer only on a click made for this report**, with the whole JSON open on the
   same screen above the button. Opening a report sends nothing, also in a browser that joined before.
@@ -731,7 +775,8 @@ buildModel(payload, { from, to }) → {
   models: [{ agent, model, …totals }],                                                               // largest first
   firstDate, lastDate, activeDays, spanDays,
   records: { busiestDay, busiestMonth, longestStreak, currentStreak, topAgent, topModel },
-  lowerBound,                              // true when the total may be too low: see §6
+  claudeStats, geminiCompleteFrom, approximate,   // approximate: part of the total comes from the statistics
+  lowerBound,                              // true when the total may be too low: see §6 (false when approximate)
   dateReached(tokens), cumulativeOn(date),
 }
 ```

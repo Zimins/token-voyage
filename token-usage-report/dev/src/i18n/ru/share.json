@@ -291,5 +291,9 @@
   "share.link.error.server": "На сервере возникла проблема. Попробуйте ещё раз чуть позже.",
   "share.link.error.storage": "Этот браузер не смог сохранить запись, поэтому ссылка не создана: потом её нельзя было бы удалить. Попробуйте Chrome или Edge.",
   "share.image.title": "Сохранить как изображение",
-  "share.link.error.blocked": "Оператор закрыл эту ссылку, поэтому открыть её снова нельзя. Вопросы: contact@lightsoft.dev"
+  "share.link.error.blocked": "Оператор закрыл эту ссылку, поэтому открыть её снова нельзя. Вопросы: contact@lightsoft.dev",
+  "share.card.approx": "Примерно",
+  "share.card.inaccurate": "возможна неточность",
+  "share.card.stampAbout": "≈ {date}",
+  "share.link.inaccurate": "В эту сумму входят значения из статистики Claude Code, поэтому она может быть неточной."
 }

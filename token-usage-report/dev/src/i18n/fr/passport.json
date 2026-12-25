@@ -136,5 +136,13 @@
   "passport.card.about": "Une image de votre voyage, prête à enregistrer ou à partager.",
   "passport.card.alt": "Aperçu de la carte récapitulative. Distance : {distance}. Tokens : {tokens}. Tampon le plus lointain : {stage}.",
   "passport.card.pending": "La carte récapitulative n’est pas encore prête.",
-  "passport.card.noStamp": "aucun pour l’instant"
+  "passport.card.noStamp": "aucun pour l’instant",
+  "passport.history.stats": "Les jours du {from} au {to} ont été complétés avec les statistiques de Claude Code et peuvent être inexacts : les dates des tampons et des badges aussi.",
+  "passport.cover.approx": {
+    "one": "Environ {n} token",
+    "many": "Environ {n} de tokens",
+    "other": "Environ {n} tokens"
+  },
+  "passport.reachedAbout": "Atteint vers le {date}",
+  "passport.earnedAbout": "Obtenu vers le {date}"
 }

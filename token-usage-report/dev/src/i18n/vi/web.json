@@ -79,5 +79,6 @@
   "web.own.cosmos.fact.milkyWay": "Nhìn từ đây, toàn bộ Dải Ngân Hà, rộng khoảng {distance}, thu lại thành một vệt sáng duy nhất. Mọi điều trong hành trình này đều diễn ra bên trong nó.",
   "web.own.cosmos.fact.here": "Dòng chữ này, mọi token từng được in ra và cả Dải Ngân Hà đều nằm gọn trong một điểm này. Rìa của những gì có thể thấy cách ta khoảng {distance} theo mọi hướng.",
   "web.own.galaxy.fact.here": "Mặt Trời, Trái Đất và toàn bộ dòng token đều nằm ở một điểm này, cách trung tâm Dải Ngân Hà {distance}: hơn nửa đường ra mép đĩa một chút.",
-  "web.privacy": "Quyền riêng tư"
+  "web.privacy": "Quyền riêng tư",
+  "web.own.story.total.contextApprox": "{period}: tổng cộng khoảng"
 }

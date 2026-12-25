@@ -177,5 +177,13 @@
   "data.tool.windsurf": "Windsurf",
   "data.tool.copilot-chat": "GitHub Copilot Chat",
   "data.tool.devin": "Devin",
-  "data.tool.kiro": "Kiro"
+  "data.tool.kiro": "Kiro",
+  "data.note.stats": "O histórico apagado do Claude Code de {from} a {to} foi preenchido com as estatísticas que o Claude Code guarda (tokens: {tokens}). Ele pode não ser exato e contar mais do que você realmente usou. Os dias que não estão nas estatísticas continuam faltando.",
+  "data.note.gemini": "O uso do Gemini CLI anterior a {date} pode ser menor que o seu uso real: por padrão, o Gemini CLI exclui conversas depois de 30 dias.",
+  "data.flag.stats": "Pode não ser exato",
+  "data.source.claude-stats": "Estatísticas guardadas pelo Claude Code (só para dias apagados)",
+  "data.bar.stats": "{name}: {value}, pode não ser exato",
+  "data.bar.bothStats": "{name}: {value}, mês em andamento, pode não ser exato",
+  "data.tag.stats": "pode não ser exato",
+  "data.via.stats": "estatísticas"
 }

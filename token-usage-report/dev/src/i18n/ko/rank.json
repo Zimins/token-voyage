@@ -123,5 +123,7 @@
   "rank.withdrawn.title": "이제 참여하고 있지 않습니다",
   "rank.withdrawn.text": "서비스가 내 자료를 모두 지웠다고 확인했습니다. 전체 통계에서는 하루에 한 번 하는 다음 계산 때 빠지고, 데이터베이스의 복구 기록에는 최대 30일 동안 남습니다.",
   "rank.withdrawn.local": "이 브라우저도 무작위 ID와 보관해 둔 숫자를 잊었습니다.",
-  "rank.withdrawn.mock": "미리보기입니다. 보낸 것이 없으므로 지울 것도 없었습니다."
+  "rank.withdrawn.mock": "미리보기입니다. 보낸 것이 없으므로 지울 것도 없었습니다.",
+  "rank.block.filled": "{date}까지 30일의 사용량은 Claude Code 통계로 채운 값입니다. 이 값은 순위에 보내지 않으므로 보낼 것이 없습니다.",
+  "rank.shares.youFilled": "이 30일은 Claude Code 통계로 채운 값뿐이라 순위에서는 뺍니다."
 }

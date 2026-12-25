@@ -23,5 +23,6 @@
     "one": "cerca de {tokens} token · {distance} (estimativa)",
     "many": "cerca de {tokens} de tokens · {distance} (estimativa)",
     "other": "cerca de {tokens} tokens · {distance} (estimativa)"
-  }
+  },
+  "rail.stageReachedAbout": "{distance} · alcançado por volta de {date}"
 }

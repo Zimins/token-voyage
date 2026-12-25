@@ -67,7 +67,7 @@ test('리포트 데이터: 기존 항목에 agentInfo, coverage, sources, rankin
   const r = m.run('data', [], { TOKEN_USAGE_REPORT_RANKING_URL: 'https://ranking.example/api' });
   assert.equal(r.code, 0, r.err);
   const p = r.payload;
-  assert.deepEqual(Object.keys(p), ['generatedAt', 'today', 'year', 'claudeCompleteFrom', 'days', 'agentInfo', 'coverage', 'sources', 'ranking']);
+  assert.deepEqual(Object.keys(p), ['generatedAt', 'today', 'year', 'claudeCompleteFrom', 'claudeStats', 'geminiCompleteFrom', 'days', 'agentInfo', 'coverage', 'sources', 'ranking']);
   assert.deepEqual(totals(p), { claude: 1000, 'multica-claude': 200 });
   // 데이터베이스에는 비용 기록이 없다. 그 토큰이 든 에이전트는 비용이 실제보다 적다는 표시를 달고, 요약에도 적는다.
   assert.deepEqual(p.agentInfo, { claude: { family: 'claude', via: null }, 'multica-claude': { family: 'claude', via: 'multica', costPartial: true } });
@@ -75,7 +75,7 @@ test('리포트 데이터: 기존 항목에 agentInfo, coverage, sources, rankin
   assert.equal(Object.values(p.days).flatMap((d) => Object.values(d)).flat().some((x) => 'est' in x), false); // est는 토큰 추정 표시라서 쓰지 않는다
   assert.deepEqual(p.sources.map((s) => [s.id, s.status, s.reason]), [
     ['ccusage', 'ok', undefined], ['claude-cowork', 'skipped', 'not-found'], ['multica-codex', 'skipped', 'no-data'], ['multica-db', 'ok', undefined],
-    ['aside', 'skipped', 'not-found'], ['paperclip', 'skipped', 'not-found'], ['cursor', 'skipped', 'not-found'], ['unmeasured', 'ok', undefined],
+    ['aside', 'skipped', 'not-found'], ['paperclip', 'skipped', 'not-found'], ['cursor', 'skipped', 'not-found'], ['claude-stats', 'skipped', 'not-found'], ['unmeasured', 'ok', undefined],
   ]);
   assert.ok(p.sources.every((s) => Number.isInteger(s.ms) && s.ms >= 0));
   if (process.platform === 'darwin') assert.deepEqual(p.coverage, [{ id: 'windsurf', status: 'unavailable' }]);
@@ -282,7 +282,7 @@ test('--only와 --out', posix, (t) => {
   assert.equal(r.code, 0, r.err);
   assert.ok(existsSync(out));
   assert.equal(existsSync(join(r.dataDir, 'report.html')), false);
-  assert.deepEqual(r.payload.sources.filter((s) => s.reason === 'excluded').length, 7);
+  assert.deepEqual(r.payload.sources.filter((s) => s.reason === 'excluded').length, 8);
   assert.equal(m.run('data', ['--only', 'nope']).code, 1);
 });
 

@@ -134,5 +134,7 @@
   "rank.withdrawn.title": "Vous ne participez plus",
   "rank.withdrawn.text": "Le service a confirmé que vos entrées sont supprimées. Elles quittent les chiffres partagés au prochain calcul quotidien, et l’historique de récupération de la base de données après 30 jours au maximum.",
   "rank.withdrawn.local": "Ce navigateur a oublié l’ID aléatoire et les chiffres enregistrés.",
-  "rank.withdrawn.mock": "Mode aperçu : rien n’avait été envoyé, il n’y avait donc rien à supprimer."
+  "rank.withdrawn.mock": "Mode aperçu : rien n’avait été envoyé, il n’y avait donc rien à supprimer.",
+  "rank.block.filled": "L’utilisation des 30 jours jusqu’au {date} a été complétée avec les statistiques de Claude Code. Elle n’est pas envoyée au classement, il n’y a donc rien à envoyer.",
+  "rank.shares.youFilled": "Ces 30 jours ne contiennent que des valeurs tirées des statistiques de Claude Code, que le classement ne compte pas."
 }

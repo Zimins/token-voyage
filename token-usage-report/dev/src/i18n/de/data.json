@@ -177,5 +177,13 @@
   "data.tool.windsurf": "Windsurf",
   "data.tool.copilot-chat": "GitHub Copilot Chat",
   "data.tool.devin": "Devin",
-  "data.tool.kiro": "Kiro"
+  "data.tool.kiro": "Kiro",
+  "data.note.stats": "Der gelöschte Claude-Code-Verlauf vom {from} bis {to} wurde aus der Statistik ergänzt, die Claude Code aufbewahrt (Tokens: {tokens}). Er kann ungenau sein und mehr zählen, als du wirklich verbraucht hast. Tage, die in der Statistik fehlen, fehlen weiterhin.",
+  "data.note.gemini": "Die Nutzung von Gemini CLI vor dem {date} ist möglicherweise niedriger angegeben, als sie wirklich war: Gemini CLI löscht Gespräche standardmäßig nach 30 Tagen.",
+  "data.flag.stats": "Möglicherweise ungenau",
+  "data.source.claude-stats": "Statistik von Claude Code (nur für gelöschte Tage)",
+  "data.bar.stats": "{name}: {value}, möglicherweise ungenau",
+  "data.bar.bothStats": "{name}: {value}, laufender Monat, möglicherweise ungenau",
+  "data.tag.stats": "möglicherweise ungenau",
+  "data.via.stats": "Statistik"
 }

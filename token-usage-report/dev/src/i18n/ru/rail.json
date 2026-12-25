@@ -26,5 +26,6 @@
     "few": "примерно {tokens} токена · {distance} (оценка)",
     "many": "примерно {tokens} токенов · {distance} (оценка)",
     "other": "примерно {tokens} токена · {distance} (оценка)"
-  }
+  },
+  "rail.stageReachedAbout": "{distance} · пройдено примерно {date}"
 }

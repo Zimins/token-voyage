@@ -6,18 +6,20 @@
 import { spawnSync } from 'node:child_process';
 import { existsSync, mkdirSync, mkdtempSync, readFileSync, writeFileSync } from 'node:fs';
 import { homedir, tmpdir } from 'node:os';
-import { dirname, join, resolve } from 'node:path';
+import { dirname, join, relative, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { addDays, agentInfo, daysTotal, inYear, list, localDate, seconds, shiftDate, sum, systemZone, total } from './lib/core.mjs';
+import { FILL_LABEL, STATS_FILE, fillDays, mergeRecords } from './lib/claude-stats.mjs';
+import { addDays, agentInfo, daysTotal, inYear, list, localDate, seconds, shiftDate, sum, systemZone, tokens, total } from './lib/core.mjs';
 import { HISTORY_FILE, HistoryError, loadHistory, mergeDays, mergeSeen, saveHistory } from './lib/history.mjs';
 import { ledgerDays, mergeLedger, pruneLedger } from './lib/ledger.mjs';
 import { legacyExcess } from './lib/multica.mjs';
-import { claudeConfig } from './lib/paths.mjs';
+import { claudeConfig, oldestClaudeSession } from './lib/paths.mjs';
 import { killChildren, removeStale, removeTree } from './lib/proc.mjs';
 import { countedClaude, countedCodex } from './lib/seen.mjs';
 import aside from './sources/aside.mjs';
 import ccusage from './sources/ccusage.mjs';
 import claudeCowork from './sources/claude-cowork.mjs';
+import claudeStats from './sources/claude-stats.mjs';
 import cursor from './sources/cursor.mjs';
 import multicaCodex from './sources/multica-codex.mjs';
 import multicaDb from './sources/multica-db.mjs';
@@ -25,7 +27,7 @@ import paperclip from './sources/paperclip.mjs';
 import unmeasured from './sources/unmeasured.mjs';
 
 // 순서가 중요하다: multica-db는 앞의 소스가 디스크에서 센 세션을 빼고, unmeasured는 집계된 에이전트를 뺀다.
-const SOURCES = [ccusage, claudeCowork, multicaCodex, multicaDb, aside, paperclip, cursor, unmeasured];
+const SOURCES = [ccusage, claudeCowork, multicaCodex, multicaDb, aside, paperclip, cursor, claudeStats, unmeasured];
 // 익명 순위 서버. 리포트는 이 주소를 담기만 하고, 사용자가 화면에서 동의하기 전에는 아무것도 보내지 않는다.
 // 주소가 바뀌면 예전 주소로 참여한 설치는 새 리포트에서 철회할 수 없으므로 함부로 바꾸지 않는다.
 const RANKING_URL = 'https://2026tokenworld.lightsoft.dev';
@@ -55,7 +57,7 @@ ${REPORT_YEAR}년 1월 1일부터 12월 31일까지의 사용량만 셉니다.
 
   --out 파일.html     3D 리포트를 다른 위치에 저장
   --no-open           브라우저를 열지 않음
-  --no-history        누적 기록을 읽지도 쓰지도 않고, 지금 남은 로그만 집계
+  --no-history        누적 기록을 읽지도 쓰지도 않고, 지금 남은 로그만 집계 (Claude Code 통계로 채우지 않음)
   --data-dir 폴더     누적 기록(history-v2.json)과 리포트를 둘 폴더
                       (기본 ~/.token-usage-report, 환경 변수 TOKEN_USAGE_REPORT_HOME)
   --no-ranking        순위와 공유 링크를 뺀 리포트를 만듦 (서버 주소를 넣지 않음)
@@ -149,16 +151,29 @@ for (const [signal, number] of Object.entries(SIGNALS)) {
   });
 }
 
-function claudeRetentionDays() {
-  for (const dir of [...claudeConfig(sys).dirs, join(sys.home, '.claude')]) {
-    try {
-      const n = JSON.parse(readFileSync(join(dir, 'settings.json'), 'utf8')).cleanupPeriodDays;
-      if (Number.isFinite(n) && n > 0) return n;
-    } catch {} // 설정 파일이 없으면 다음 위치를 보고, 끝까지 없으면 기본값을 쓴다.
-  }
-  return 30;
+function cleanupDays(dir) {
+  try {
+    const n = JSON.parse(readFileSync(join(dir, 'settings.json'), 'utf8')).cleanupPeriodDays;
+    if (Number.isFinite(n) && n > 0) return n;
+  } catch {} // 설정 파일이 없거나 읽을 수 없다
+  return null;
 }
-const retentionDays = claudeRetentionDays();
+// 설정 파일이 없으면 다음 위치를 보고, 끝까지 없으면 기본값을 쓴다.
+const retentionDays = [...claudeConfig(sys).dirs, join(sys.home, '.claude')].reduce((found, dir) => found ?? cleanupDays(dir), null) ?? 30;
+// 그 설정 폴더의 대화 기록이 지워지는 기간. ~/.config/claude 는 ~/.claude 의 설정도 본다.
+const folderRetentionDays = (dir) =>
+  cleanupDays(dir) ?? (dir === join(sys.env?.XDG_CONFIG_HOME || join(sys.home, '.config'), 'claude') ? cleanupDays(join(sys.home, '.claude')) : null) ?? 30;
+
+// Gemini CLI도 기본 설정에서 30일이 지난 대화를 지운다 (general.sessionRetention). 지우지 않게 해 두었으면 null.
+function geminiRetentionDays() {
+  let set = {};
+  try {
+    set = JSON.parse(readFileSync(join(sys.home, '.gemini', 'settings.json'), 'utf8')).general?.sessionRetention ?? {};
+  } catch {} // 설정 파일이 없거나 읽을 수 없으면 기본값으로 본다
+  if (set.enabled === false) return null;
+  const m = /^(\d+)([hdwm])$/.exec(String(set.maxAge ?? '30d'));
+  return m ? Math.ceil(Number(m[1]) * { h: 1 / 24, d: 1, w: 7, m: 30 }[m[2]]) : 30;
+}
 
 const now = new Date();
 const days = {}; // 로그 파일에서 센 값 (날짜 → 에이전트 → 행)
@@ -193,6 +208,7 @@ const warnings = [];
 const coverage = [];
 const freshLedgers = {}; // 장부 소스가 이번에 읽은 세션별 기록 (에이전트 이름 → { kind, costless, sessions })
 const freshSeen = { claudeSessions: [], codexThreads: [] };
+let freshStats = {}; // Claude Code 통계 파일의 날짜별 값
 let ccusageError = null;
 let reconciled = false;
 const keepSeen = (seen) => {
@@ -204,7 +220,8 @@ for (const [index, source] of SOURCES.entries()) {
   const result = { id: source.id, status: 'ok' };
   let detail = '';
   process.stderr.write(`[${index + 1}/${SOURCES.length}] ${source.label} … `);
-  if ((opts.only && !opts.only.includes(source.id)) || opts.skip.includes(source.id)) {
+  // --no-history 는 남은 로그만 센다는 뜻이라 통계로 채우는 것도 하지 않는다.
+  if ((opts.only && !opts.only.includes(source.id)) || opts.skip.includes(source.id) || (!opts.history && source.id === claudeStats.id)) {
     Object.assign(result, { status: 'skipped', reason: 'excluded' });
   } else {
     try {
@@ -222,6 +239,7 @@ for (const [index, source] of SOURCES.entries()) {
       if (out.coverage) coverage.push(...out.coverage);
       if (out.note) detail = detail ? `${detail} (${out.note})` : out.note;
       keepSeen(out.seen);
+      if (out.claudeStats) freshStats = out.claudeStats;
       if (out.reconciled) reconciled = true;
     } catch (e) {
       // 도구가 없어서 못 읽은 것(no-…)은 건너뜀으로, 그 밖은 실패로 남긴다.
@@ -284,22 +302,77 @@ for (const label of new Set([...Object.keys(savedLedgers), ...Object.keys(freshL
   const tokens = daysTotal(inYear(own, REPORT_YEAR));
   if (costless && tokens > 0) noCost[label] = tokens;
 }
-const allDays = byDate(addDays(structuredClone(logDays), ledgerCells));
-const sortedDays = inYear(allDays, REPORT_YEAR); // 여기부터 리포트에 들어가는 것은 모두 이 해의 기록이다
 const today = localDate(now, zone);
 const firstRun = history?.firstRun ?? today;
 
+// Claude Code 통계: 대화 기록이 지워진 날에 통계가 더 많은 만큼만 채운다. 읽은 값은 따로 저장해 두고(파일이 다시
+// 만들어져도 남게), 채운 값은 저장하지 않고 실행할 때마다 다시 계산한다.
+const statsAll = mergeRecords(history?.stats, freshStats);
+const knownClaude = new Map(); // 날짜 → Map(모델 → 이미 센 토큰)
+for (const [source, isClaude] of [[logDays, (agent) => agent === 'claude'], [ledgerCells, (agent) => ledgers[agent]?.kind === 'claude']]) {
+  for (const [date, agents] of Object.entries(source)) {
+    for (const [agent, models] of Object.entries(agents)) {
+      if (!isClaude(agent)) continue;
+      const known = knownClaude.get(date) ?? new Map();
+      for (const x of models) known.set(x.m, (known.get(x.m) ?? 0) + tokens(x));
+      knownClaude.set(date, known);
+    }
+  }
+}
+// 어느 날의 대화 기록을 지워지기 전에 읽었는지는 실행할 때마다 설정 폴더별로 적어 둔다: day 에 실행해서 dir 의 from 부터의
+// 기록이 온전히 있었다. 지난 실행의 구간은 고치지 않는다. 그래서 나중에 보관 기간을 바꿔도 이미 정한 것은 달라지지 않는다.
+const readLogs = sources.some((s) => s.id === ccusage.id && s.status === 'ok');
+const runs = [...(history?.runs ?? [])];
+const { dirs, projectRoots } = claudeConfig(sys);
+const known = new Set(runs.map((r) => r.dir)); // 한 번 적은 폴더는 비어도 계속 적는다: 안 적으면 그 뒤의 날이 모두 덜 읽은 것이 된다
+const folders = dirs
+  .map((dir, i) => ({ dir: relative(sys.home, dir), keep: folderRetentionDays(dir), oldest: oldestClaudeSession([projectRoots[i]]), stats: existsSync(join(dir, STATS_FILE)) }))
+  .filter((f) => f.oldest !== null || f.stats || known.has(f.dir));
+// 읽은 날을 적기 전의 기록(예전 버전): 알 수 있는 실행은 처음과 마지막으로 저장한 때뿐이다. 그 사이는 모르므로 센 것으로
+// 치지 않는다 (덜 세는 것보다 통계까지 더 채우는 쪽이 낫다).
+if (history && !history.runs) {
+  const saved = [history.legacy?.lastRun, history.savedAt].filter(Number.isFinite).map((at) => localDate(new Date(at), zone));
+  for (const day of [...new Set([firstRun, ...saved])].sort()) for (const { dir, keep } of folders) runs.push({ dir, day, from: shiftDate(day, 1 - Math.min(keep, 30)) });
+}
+for (const { dir, keep, oldest } of readLogs ? folders : []) {
+  // 보관 기간의 첫날은 시각에 따라 일부가 이미 지워졌을 수 있어 뺀다. 보관 기간을 방금 늘렸어도 지워진 기록은 돌아오지
+  // 않으므로, 남은 가장 오래된 대화 기록보다 앞선 날도 읽은 것으로 치지 않는다. 남은 것이 하나도 없으면 최근만 친다.
+  const kept = shiftDate(today, 1 - (oldest === null ? Math.min(keep, 30) : keep));
+  const onDisk = oldest === null ? kept : localDate(new Date(oldest), zone);
+  const from = onDisk > kept ? onDisk : kept;
+  const same = runs.findIndex((r) => r.dir === dir && r.day === today);
+  if (same < 0) runs.push({ dir, day: today, from });
+  else if (from < runs[same].from) runs[same] = { dir, day: today, from };
+}
+// 기록이 있을 수 있는 폴더를 모두 읽은 날만 센 것이다. 이번에는 안 보여도(다른 셸의 CLAUDE_CONFIG_DIR) 남아 있는 폴더는 넣는다.
+const recorded = [...new Set(runs.map((r) => r.dir))];
+const present = recorded.filter((dir) => existsSync(resolve(sys.home, dir)));
+const needed = present.length ? present : recorded;
+const covered = (date) => needed.length > 0 && needed.every((dir) => runs.some((r) => r.dir === dir && r.from <= date && date < r.day));
+const useStats = sources.find((s) => s.id === claudeStats.id)?.reason !== 'excluded';
+const filled = useStats
+  ? fillDays(inYear(statsAll, REPORT_YEAR), { known: knownClaude, covered, recent: shiftDate(today, -Math.min(retentionDays, 30)) })
+  : {};
+const filledDates = Object.keys(filled).sort();
+const statsFill = filledDates.length ? { from: filledDates[0], to: filledDates.at(-1), tokens: daysTotal(filled) } : null;
+const allDays = byDate(addDays(addDays(structuredClone(logDays), ledgerCells), filled));
+const sortedDays = inYear(allDays, REPORT_YEAR); // 여기부터 리포트에 들어가는 것은 모두 이 해의 기록이다
+
 // 이 날 이전의 Claude Code 기록은 지워졌을 수 있다. 그 해가 시작되기 전이면 이 리포트의 수치와는 관계없다.
 // 그 해의 Claude Code 기록이 하나도 남지 않았을 때가 가장 많이 빠진 때이므로, 모든 해의 기록에서 Claude Code를 썼는지 본다.
-const claudeFrom = Object.values(allDays).some((d) => d.claude) ? shiftDate(firstRun, -retentionDays) : null;
+const claudeFrom = Object.values(allDays).some((d) => d.claude || d[FILL_LABEL]) ? shiftDate(firstRun, -retentionDays) : null;
+const geminiDays = geminiRetentionDays();
+const geminiFrom = geminiDays !== null && Object.values(allDays).some((d) => d.gemini) ? shiftDate(firstRun, -geminiDays) : null;
 const rankingUrl = opts.ranking ? String(process.env.TOKEN_USAGE_REPORT_RANKING_URL ?? RANKING_URL).trim() : '';
 const payload = {
   generatedAt: now.toISOString(),
   today,
   year: REPORT_YEAR,
   claudeCompleteFrom: claudeFrom > `${REPORT_YEAR}-01-01` ? claudeFrom : null,
+  claudeStats: statsFill, // 통계로 채운 날의 범위와 토큰 수. 없으면 null
+  geminiCompleteFrom: geminiFrom > `${REPORT_YEAR}-01-01` ? geminiFrom : null,
   days: sortedDays,
-  agentInfo: agentInfo(sortedDays, new Set(Object.keys(noCost))),
+  agentInfo: agentInfo(sortedDays, new Set([...Object.keys(noCost), ...(statsFill ? [FILL_LABEL] : [])])),
   coverage,
   sources,
   ranking: { url: rankingUrl },
@@ -317,9 +390,9 @@ if (opts.json) {
 
 // 그 해의 기록이 없어도 다른 해의 기록은 저장한다. 원본 로그가 지워지면 되살릴 수 없다.
 let migrated = null;
-if (opts.history && Object.keys(allDays).length) {
+if (opts.history && (Object.keys(allDays).length || Object.keys(statsAll).length)) {
   try {
-    saveHistory(historyFile, { firstRun, timeZone: zone, days: logDays, seen, ledgers, legacy: reconciled ? null : ctx.legacy });
+    saveHistory(historyFile, { firstRun, timeZone: zone, days: logDays, seen, ledgers, legacy: reconciled ? null : ctx.legacy, stats: statsAll, runs });
     migrated = history?.migratedFrom ?? null;
   } catch (e) {
     warnings.push(`누적 기록을 저장하지 못했습니다: ${historyFile} (${e.message})\n      다음 실행은 이번 결과를 기억하지 못합니다.`);
@@ -377,11 +450,16 @@ if (year.length) console.log(`합계\t${num(sum(year, 'tokens'))}\t${sum(year, '
 console.log(`\n소스별 집계 (전체 ${seconds(sum(sources, 'ms'))})`);
 for (const line of lines) console.log(line);
 if (ccusageError) console.log('\n주의: ccusage를 실행하지 못해 Claude Code, Codex 등 기본 집계가 이번 실행에서 빠졌습니다. 저장해 둔 누적 기록만 반영했습니다.');
-if (payload.claudeCompleteFrom) console.log(`\n주의: ${payload.claudeCompleteFrom} 이전 Claude Code 사용량은 로그가 이미 지워져 실제보다 적을 수 있습니다.`);
+if (statsFill) {
+  console.log(`\n주의: ${statsFill.from}~${statsFill.to}의 지워진 Claude Code 기록은 Claude Code 통계(stats-cache.json)로 채웠습니다 (${num(statsFill.tokens)} 토큰, 합계에 포함). 부정확할 수 있습니다. 같은 응답을 여러 번 센 값이 있어 실제보다 많을 수 있습니다.`);
+}
+if (payload.claudeCompleteFrom) console.log(`\n주의: ${payload.claudeCompleteFrom} 이전 Claude Code 사용량은 로그가 이미 지워져 ${statsFill ? '통계에도 없는 날은 빠져 있을 수 있습니다' : '실제보다 적을 수 있습니다'}.`);
+if (payload.geminiCompleteFrom) console.log(`\n주의: ${payload.geminiCompleteFrom} 이전 Gemini CLI 사용량은 실제보다 적을 수 있습니다. Gemini CLI는 기본 설정에서 30일이 지난 대화 기록을 지웁니다.`);
 if (Object.keys(noCost).length) {
   const labels = Object.entries(noCost).map(([label, n]) => `${label} ${num(n)}`).join(', ');
   console.log(`\n주의: 비용 기록이 없는 원본(Multica 데이터베이스)에서 온 ${num(Object.values(noCost).reduce((a, n) => a + n, 0))} 토큰은 비용에 들어 있지 않습니다 (${labels}). 실제 API 환산 비용은 표보다 큽니다.`);
 }
+if (statsFill) console.log(`\n주의: 통계로 채운 ${num(statsFill.tokens)} 토큰은 비용에 들어 있지 않습니다.`);
 if (today > `${REPORT_YEAR}-12-31`) console.log(`\n참고: ${REPORT_YEAR}년은 이미 끝났습니다. ${today.slice(0, 4)}년 사용량은 이 리포트에 들어 있지 않습니다.`);
 if (zone !== systemTimeZone) {
   console.log(`\n참고: 날짜는 누적 기록을 처음 만든 시간대(${zone})로 나눴습니다. 이 컴퓨터의 지금 시간대는 ${systemTimeZone}입니다.`);

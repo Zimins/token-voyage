@@ -79,5 +79,6 @@
   "web.own.cosmos.fact.milkyWay": "ここから見ると、直径約{distance}の天の川銀河全体が、小さな光のしみ一つに縮みます。この旅の出来事は、すべてその中で起きました。",
   "web.own.cosmos.fact.here": "この線も、これまでに印刷されたすべてのトークンも、天の川銀河全体も、この一点の中に収まります。見える範囲の果ては、どの方向にも約{distance}先です。",
   "web.own.galaxy.fact.here": "太陽も、地球も、トークンの線全体も、この一点の中にあります。天の川銀河の中心から{distance}、円盤の半径の半分を少し超えたあたりです。",
-  "web.privacy": "プライバシー"
+  "web.privacy": "プライバシー",
+  "web.own.story.total.contextApprox": "{period}の合計は約"
 }

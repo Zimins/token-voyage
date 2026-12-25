@@ -82,5 +82,6 @@
   "web.own.cosmos.fact.milkyWay": "Von hier aus schrumpft die ganze Milchstraße, etwa {distance} im Durchmesser, zu einem einzigen Lichtfleck. Alles auf dieser Reise ist in ihr passiert.",
   "web.own.cosmos.fact.here": "Diese Linie, alle Tokens, die je gedruckt wurden, und die ganze Milchstraße passen in diesen einen Punkt. Der Rand dessen, was man sehen kann, ist in jeder Richtung etwa {distance} entfernt.",
   "web.own.galaxy.fact.here": "Die Sonne, die Erde und die ganze Linie aus Tokens liegen in diesem einen Punkt, {distance} vom Zentrum der Milchstraße entfernt: etwas mehr als auf halbem Weg zum Rand der Scheibe.",
-  "web.privacy": "Datenschutz"
+  "web.privacy": "Datenschutz",
+  "web.own.story.total.contextApprox": "{period}: die Summe beträgt etwa"
 }

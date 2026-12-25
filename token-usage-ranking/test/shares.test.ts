@@ -181,7 +181,7 @@ describe("pages", () => {
     expect(meta["og:image"]).toMatch(new RegExp(`^${HOST}/s/${id}/og\\.jpg\\?l=en&amp;v=[0-9a-f]{10}$`));
     expect(meta["twitter:image"]).toBe(meta["og:image"]);
     expect(meta["og:image:alt"]).toBe(meta["twitter:image:alt"]);
-    for (const part of ["2,768,123,456 tokens", "27,700 km", OPUS, "76%", "/en#install", APP.css, APP.js, ...["app", "stage", "gl", "overlay", "ui", "live", "plain"].map((x) => `id="${x}"`)]) expect(text).toContain(part);
+    for (const part of ["2,768,123,456 tokens", "27,700 km", "may be inaccurate", OPUS, "76%", "/en#install", APP.css, APP.js, ...["app", "stage", "gl", "overlay", "ui", "live", "plain"].map((x) => `id="${x}"`)]) expect(text).toContain(part);
     expect(tags(text, "main")).toEqual([{ id: "plain", lang: "en", dir: "ltr" }]);
     expect(tags(text, "a").map((a) => a.href)).toEqual(["/en#install", "/signals", "/en/privacy", "https://github.com/Zimins/token-voyage"]);
     expect(payload(text)).toEqual({

@@ -9,6 +9,9 @@
 //     days:    { 'YYYY-MM-DD': { <에이전트>: [ { m, i, o, w, r, c, x? } ] } },   로그 파일에서 센 값. 날짜·에이전트별로 큰 쪽을 남긴다.
 //     seen:    { claudeSessions: [세션 id], codexThreads: [스레드 id] },        대화 기록·rollout 파일에서 이미 센 세션.
 //     ledgers: { <에이전트>: { kind, sessions: { <세션 id>: { ids?, rows } } } }, 장부에서 온 세션별 기록 (lib/ledger.mjs).
+//     stats?:  { 'YYYY-MM-DD': [ { m, n, i, o, w, r } ] },                   Claude Code 통계 파일의 값 (lib/claude-stats.mjs). days와 섞지 않는다.
+//     runs?:   [ { dir, day, from } ],                                      Claude Code 대화 기록을 읽은 실행: day 에 설정 폴더 dir(홈에서의 상대 경로)의 from 부터의 기록이 온전히 있었다
+//                                                                           통계로 채울 날을 가릴 때 본다. 비어 있어도 적는다: 칸이 없으면 이 칸이 생기기 전의 기록이다.
 //     legacy?: { firstRun, lastRun, excess } }                                   버전 1에서 넘어온 뒤 아직 Multica DB와 대조하지 않았다는 표시.
 //
 // timeZone: 날짜를 나눈 시간대. 날짜별로 큰 쪽을 남기는 규칙은 같은 시간대로 나눈 값끼리만 맞으므로,
@@ -45,6 +48,17 @@ function checkDays(days) {
     }
   }
   return days;
+}
+
+const isRun = (x) => isObject(x) && typeof x.dir === 'string' && isDate(x.day) && isDate(x.from);
+
+function checkStats(stats) {
+  if (!isObject(stats)) throw new HistoryError('stats 항목이 올바르지 않습니다');
+  for (const [date, list] of Object.entries(stats)) {
+    const ok = isDate(date) && Array.isArray(list) && list.every((x) => isObject(x) && typeof x.m === 'string' && ['n', 'i', 'o', 'w', 'r'].every((k) => count(x[k])));
+    if (!ok) throw new HistoryError(`stats 항목이 올바르지 않습니다 (${date})`);
+  }
+  return stats;
 }
 
 function checkFirstRun(value) {
@@ -94,6 +108,8 @@ export function parseHistory(raw) {
     days: checkDays(raw.days),
     seen: { claudeSessions: idList(raw.seen?.claudeSessions), codexThreads: idList(raw.seen?.codexThreads) },
     ledgers,
+    ...(raw.stats === undefined ? {} : { stats: checkStats(raw.stats) }),
+    ...(Array.isArray(raw.runs) ? { runs: raw.runs.filter(isRun).sort((a, b) => a.day.localeCompare(b.day)) } : {}),
     legacy,
   };
 }
@@ -115,9 +131,10 @@ export function loadHistory(dataDir) {
   if (!current && !existsSync(legacyFile)) return null;
   const from = current ? file : legacyFile;
   try {
-    if (current) return { ...parseHistory(readJson(file)), file, migratedFrom: null };
+    // savedAt: 그 파일을 마지막으로 쓴 시각. 읽은 날(runs)을 적지 않던 버전의 기록이 언제까지의 것인지 알려 준다.
+    if (current) return { ...parseHistory(readJson(file)), file, savedAt: statSync(file).mtimeMs, migratedFrom: null };
     const lastRun = statSync(legacyFile).mtimeMs;
-    return { ...migrateV1(readJson(legacyFile), { lastRun }), file, migratedFrom: legacyFile };
+    return { ...migrateV1(readJson(legacyFile), { lastRun }), file, savedAt: lastRun, migratedFrom: legacyFile };
   } catch (e) {
     throw e instanceof HistoryError ? Object.assign(e, { file: from }) : Object.assign(new HistoryError(e.message), { file: from });
   }
@@ -139,10 +156,10 @@ export function mergeDays(days, saved) {
 export const mergeSeen = (saved, fresh) => [...new Set([...(saved ?? []), ...(fresh ?? [])])].sort();
 
 // 임시 파일에 쓴 다음 이름을 바꿔서, 쓰다가 멈춰도 기존 기록이 깨지지 않게 한다.
-export function saveHistory(file, { firstRun, timeZone, days, seen, ledgers = {}, legacy = null }) {
+export function saveHistory(file, { firstRun, timeZone, days, seen, ledgers = {}, legacy = null, stats = {}, runs = null }) {
   mkdirSync(dirname(file), { recursive: true });
   const tmp = `${file}.${process.pid}.tmp`;
-  const data = { version: HISTORY_VERSION, firstRun, timeZone, days, seen, ledgers: encodeLedgers(ledgers), ...(legacy ? { legacy } : {}) };
+  const data = { version: HISTORY_VERSION, firstRun, timeZone, days, seen, ledgers: encodeLedgers(ledgers),  ...(Object.keys(stats).length ? { stats } : {}), ...(runs ? { runs } : {}), ...(legacy ? { legacy } : {}) };
   try {
     writeFileSync(tmp, JSON.stringify(data));
     renameSync(tmp, file);

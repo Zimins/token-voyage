@@ -134,5 +134,7 @@
   "rank.withdrawn.title": "Você não está mais participando",
   "rank.withdrawn.text": "O serviço confirmou que suas linhas foram excluídas. Elas saem dos números compartilhados no próximo cálculo diário e do histórico de recuperação do banco de dados em até 30 dias.",
   "rank.withdrawn.local": "Este navegador esqueceu o ID aleatório e os números salvos.",
-  "rank.withdrawn.mock": "Modo de prévia: nada tinha sido enviado, então não havia nada para excluir."
+  "rank.withdrawn.mock": "Modo de prévia: nada tinha sido enviado, então não havia nada para excluir.",
+  "rank.block.filled": "O uso dos 30 dias até {date} foi preenchido com as estatísticas do Claude Code. Isso não é enviado ao ranking, então não há nada para enviar.",
+  "rank.shares.youFilled": "Nestes 30 dias há só valores preenchidos com as estatísticas do Claude Code, que o ranking não conta."
 }

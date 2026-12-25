@@ -129,5 +129,12 @@
   "passport.card.about": "आपके सफ़र की एक तस्वीर, सेव या शेयर करने के लिए तैयार।",
   "passport.card.alt": "सारांश कार्ड की झलक। दूरी: {distance}। टोकन: {tokens}। सबसे दूर की मुहर: {stage}।",
   "passport.card.pending": "सारांश कार्ड अभी तैयार नहीं है।",
-  "passport.card.noStamp": "अभी कोई नहीं"
+  "passport.card.noStamp": "अभी कोई नहीं",
+  "passport.history.stats": "{from} से {to} तक के दिन Claude Code के आँकड़ों से भरे गए हैं और गलत हो सकते हैं, इसलिए मुहरों और बैज की तारीखें भी अलग हो सकती हैं।",
+  "passport.cover.approx": {
+    "one": "लगभग {n} टोकन",
+    "other": "लगभग {n} टोकन"
+  },
+  "passport.reachedAbout": "{date} के आसपास पहुँचे",
+  "passport.earnedAbout": "{date} के आसपास मिला"
 }

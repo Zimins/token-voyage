@@ -4,7 +4,7 @@
 // 언어·기간이 바뀌면 뼈대가 update(reason) 를 부른다: 구역을 다시 만들고 포커스(data-key)와 스크롤을 되돌린다.
 import { el, icon } from '../../util/dom.js';
 import { daysInMonth, daysBetween } from '../../model.js';
-import { agentName as nameOf, toolName } from '../../data/tools.js';
+import { agentName as nameOf, familyOf, toolName, viaOf } from '../../data/tools.js';
 import { OTHER, METRICS, TYPES, metricValue, zero, addInto, stackOf, sumAgents, agentRows, priceState, joinPrice, sameDays, niceScale, modelSpans, agentDays, rankByName, monthDelta, monthlyCsv, dailyCsv, coverageGroups } from './data.calc.js';
 import { createTip, columns, tableView, scrollRegion } from './data.chart.js';
 
@@ -40,7 +40,8 @@ function mount(app, body) {
 
   // ── 이름과 숫자
   const brand = (kind, id) => (t.has(`data.${kind}.${id}`) ? t(`data.${kind}.${id}`) : id);
-  const agentName = (id) => nameOf(id, app.payload?.agentInfo);
+  // 다른 앱의 이름은 고유 명사라 그대로 두지만, "통계"는 말이라서 번역한다.
+  const agentName = (id) => (viaOf(app.payload?.agentInfo)(id) === 'stats' ? `${toolName(familyOf(app.payload?.agentInfo)(id))} · ${t('data.via.stats')}` : nameOf(id, app.payload?.agentInfo));
   const seriesName = (id) => (id === OTHER ? t('data.other') : toolName(id));
   // 줄인 숫자: 만 아래는 그대로 적는다("1.2천"보다 "1,200"이 읽기 쉽다)
   const few = (v) => (Math.abs(v) < 10000 ? fmt.full(v) : fmt.compact(v));
@@ -76,7 +77,7 @@ function mount(app, body) {
       hasData: model.totals.total > 0 || model.totals.cost > 0,
       anyOn: shown.some((s) => !state.off.has(s.id)),
       month: model.months.find((m) => m.key === state.month) ?? null,
-      claudeOn: model.agents.some((a) => a.id === 'claude') && on('claude'),
+      claudeOn: model.agents.some((a) => (a.id === 'claude' || a.id === 'claude-stats') && on(a.id)),
       stack: (byAgent) => {
         const parts = stackOf(byAgent, shown, state.metric, state.off);
         if (state.metric === 'cost') for (const p of parts) p.price = priceState(agentRows(byAgent, series.get(p.id).agents), isPartial);
@@ -117,8 +118,10 @@ function mount(app, body) {
   };
   const agentsOf = (byAgent) => Object.entries(byAgent).filter(([id]) => c.on(id)).map(([id, v]) => ({ id, total: v.total, cost: v.cost }));
   // 달의 표시: 진행 중이면서 기록이 빠졌을 수도 있다. 하나가 다른 하나를 가리지 않는다.
-  const flagsOf = (m) => [m.partial ? 'partial' : null, m.incomplete && c.claudeOn ? 'incomplete' : null].filter(Boolean);
-  const flagText = (flag) => (flag === 'partial' ? t('data.flag.partial', { date: fmt.date(c.model.today) }) : t('data.flag.incomplete'));
+  // 통계로 채운 날이 있는 달은 "부정확할 수 있음"(처음 실행한 뒤의 빈 곳이어도 표시한다), 그 밖의 지워진 달은 "실제보다 적을 수 있음".
+  const filledMonth = (m) => Boolean(m.byAgent?.['claude-stats']);
+  const flagsOf = (m) => [m.partial ? 'partial' : null, (m.incomplete || filledMonth(m)) && c.claudeOn ? 'incomplete' : null].filter(Boolean);
+  const flagText = (flag, m) => (flag === 'partial' ? t('data.flag.partial', { date: fmt.date(c.model.today) }) : t(filledMonth(m) ? 'data.flag.stats' : 'data.flag.incomplete'));
 
   function download(which) {
     const text = which === 'months' ? monthlyCsv(c.model, c.on) : dailyCsv(c.model, c.on);
@@ -195,8 +198,9 @@ function mount(app, body) {
     const stacks = list.map((m) => c.stack(m.byAgent)), sums = stacks.map(totalOf), prices = stacks.map(priceOfParts);
     const single = list.length < 2;   // 막대 하나짜리 차트는 그리지 않는다: 표로 보여 준다
     const view = single ? 'table' : state.view.months;
-    const barKey = (m) => (flagsOf(m).length > 1 ? 'data.bar.both' : flagsOf(m).length ? `data.bar.${flagsOf(m)[0]}` : 'data.bar');
-    const noteOf = (m) => flagsOf(m).map(flagText).join(' · ') || null;
+    const stated = (m) => filledMonth(m) && flagsOf(m).includes('incomplete'); // 낭독기의 말도 눈에 보이는 말과 같게
+    const barKey = (m) => (flagsOf(m).length > 1 ? (stated(m) ? 'data.bar.bothStats' : 'data.bar.both') : stated(m) ? 'data.bar.stats' : flagsOf(m).length ? `data.bar.${flagsOf(m)[0]}` : 'data.bar');
+    const noteOf = (m) => flagsOf(m).map((flag) => flagText(flag, m)).join(' · ') || null;
     let content;
     if (view === 'chart') {
       const scale = niceScale(Math.max(...sums, 0), { whole: !c.isCost });
@@ -218,7 +222,7 @@ function mount(app, body) {
     } else {
       const many = c.shown.length > 1;
       // 달 이름 옆에는 짧은 표시만 둔다(긴 꼬리표는 좁은 화면에서 이름 칸이 표를 다 차지한다). 뜻은 표 아래 각주와 낭독기용 글자에 있다.
-      const ref = (m) => flagsOf(m).map((flag) => [el('span', { class: 'data__ref', 'aria-hidden': 'true', text: MARK[flag] }), el('span', { class: 'sr-only', text: t(`data.tag.${flag}`) })]);
+      const ref = (m) => flagsOf(m).map((flag) => [el('span', { class: 'data__ref', 'aria-hidden': 'true', text: MARK[flag] }), el('span', { class: 'sr-only', text: t(flag === 'incomplete' && filledMonth(m) ? 'data.tag.stats' : `data.tag.${flag}`) })]);
       const rows = list.map((m, i) => ({ cells: [[fmt.monthTitle(m.key), ref(m)], ...(many ? stacks[i].map((p) => exactCell(p.value, p.price)) : []), exactCell(sums[i], prices[i])] })).reverse();
       const foot = { sum: true, cells: [t('data.sum'), ...(many ? stacks[0].map((_, n) => exactCell(stacks.reduce((v, s) => v + s[n].value, 0), c.isCost ? joinPrice(stacks.map((s) => s[n].price)) : undefined)) : []), exactCell(sums.reduce((a, b) => a + b, 0), c.isCost ? joinPrice(prices) : undefined)] };
       content = watch(tableView({
@@ -231,7 +235,9 @@ function mount(app, body) {
     const notes = [];
     const note = (flag, text) => el('p', { class: view === 'chart' && flag === 'partial' ? 'data__footnote' : 'data__footnote data__footnote--key' },
       view === 'chart' ? (flag === 'incomplete' ? el('span', { class: 'data__mark-key', 'aria-hidden': 'true' }) : null) : el('span', { class: 'data__ref', 'aria-hidden': 'true', text: MARK[flag] }), el('span', { class: 'data__footnote-text', text }));
-    if (list.some((m) => flagsOf(m).includes('incomplete')) && model.claudeCompleteFrom) notes.push(note('incomplete', t('data.note.incomplete', { date: fmt.date(model.claudeCompleteFrom) })));
+    if (model.claudeStats && c.claudeOn) notes.push(note('incomplete', t('data.note.stats', { from: fmt.date(model.claudeStats.from), to: fmt.date(model.claudeStats.to), tokens: fmt.compactLong(model.claudeStats.tokens) })));
+    else if (list.some((m) => flagsOf(m).includes('incomplete')) && model.claudeCompleteFrom) notes.push(note('incomplete', t('data.note.incomplete', { date: fmt.date(model.claudeCompleteFrom) })));
+    if (model.geminiCompleteFrom && model.agents.some((a) => a.id === 'gemini' && c.on(a.id))) notes.push(el('p', { class: 'data__footnote' }, el('span', { class: 'data__footnote-text', text: t('data.note.gemini', { date: fmt.date(model.geminiCompleteFrom) }) })));
     if (list.at(-1)?.partial) notes.push(note('partial', t('data.note.partial', { month: fmt.month(list.at(-1).key), date: fmt.date(model.today) })));
     if (c.isCost) notes.push(lowerNote(model.agents.filter((a) => c.on(a.id))));
     return card({ title: t(`data.months.${state.metric}`), hint: view === 'chart' ? t('data.months.hint') : null, name: 'months', tools: [single ? null : viewToggle('months'), csvButton('months')] }, content, notes);
@@ -295,7 +301,7 @@ function mount(app, body) {
       })) : el('p', { class: 'data__hint', text: t('data.empty.month') });
     }
     return el('section', { class: 'data__month' },
-      el('header', { class: list.length > 1 ? 'data__month-head' : 'data__month-head data__month-head--single' }, list.length > 1 ? nav('prev', prev) : null, el('h3', { class: 'data__month-title', text: fmt.monthTitle(m.key) }), list.length > 1 ? nav('next', next) : null, flagsOf(m).map((flag) => el('span', { class: 'data__tag', text: flagText(flag) }))),
+      el('header', { class: list.length > 1 ? 'data__month-head' : 'data__month-head data__month-head--single' }, list.length > 1 ? nav('prev', prev) : null, el('h3', { class: 'data__month-title', text: fmt.monthTitle(m.key) }), list.length > 1 ? nav('next', next) : null, flagsOf(m).map((flag) => el('span', { class: 'data__tag', text: flagText(flag, m) }))),
       el('dl', { class: 'stats data__month-stats' },
         stat(t(`data.metric.${state.metric}`), short(now, price), c.isCost ? [deltaText, costNote(price)] : deltaText),
         c.isCost ? stat(t('data.metric.all'), few(mSum.total), t('data.withCache')) : stat(t('data.cost'), money(mSum.cost, price), costNote(price)),
@@ -367,7 +373,7 @@ function mount(app, body) {
     return [
       canScope ? el('div', { class: 'data__filters data__filters--scope' }, seg('scope', 'data.filter.scope', [['period', periodName()], ['month', fmt.monthTitle(m.key)]], inMonth ? 'month' : 'period', (v) => { state.scope = v; paint('breakdown'); })) : null,
       card({ title: t(`data.models.${state.metric}`), hint: t('data.models.hint'), name: 'models' }, ranked.rows.length ? [watch(scrollRegion(rankTable, rankCaption)), gaps ? el('p', { class: 'data__footnote', text: t('data.note.sharePriced') }) : null, more] : el('p', { class: 'data__hint', text: t('data.empty.month') })),
-      card({ title: t('data.agents.title'), hint: rows.some((a) => c.series.viaOf(a.id)) ? t('data.agents.hint') : null, name: 'agents' }, rows.length ? watch(scrollRegion(agentTable, agentCaption)) : el('p', { class: 'data__hint', text: t('data.empty.month') }),
+      card({ title: t('data.agents.title'), hint: rows.some((a) => ![null, 'stats'].includes(c.series.viaOf(a.id) ?? null)) ? t('data.agents.hint') : null, name: 'agents' }, rows.length ? watch(scrollRegion(agentTable, agentCaption)) : el('p', { class: 'data__hint', text: t('data.empty.month') }),
         lowerNote(rows)),
     ];
   }

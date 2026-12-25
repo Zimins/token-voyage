@@ -127,5 +127,7 @@
   "rank.withdrawn.title": "Bạn không còn tham gia nữa",
   "rank.withdrawn.text": "Dịch vụ đã xác nhận rằng các hàng của bạn đã được xóa. Chúng rời khỏi số liệu chung ở lần tính hằng ngày tiếp theo, và rời khỏi lịch sử khôi phục của cơ sở dữ liệu sau tối đa 30 ngày.",
   "rank.withdrawn.local": "Trình duyệt này đã quên ID ngẫu nhiên và số liệu đã lưu.",
-  "rank.withdrawn.mock": "Chế độ xem trước: chưa có gì được gửi đi, nên không có gì để xóa."
+  "rank.withdrawn.mock": "Chế độ xem trước: chưa có gì được gửi đi, nên không có gì để xóa.",
+  "rank.block.filled": "Mức dùng trong 30 ngày tính đến {date} được bù từ thống kê của Claude Code. Phần này không gửi lên bảng xếp hạng nên không có gì để gửi.",
+  "rank.shares.youFilled": "30 ngày này chỉ có giá trị bù từ thống kê của Claude Code, bảng xếp hạng không tính phần này."
 }

@@ -79,5 +79,6 @@
   "web.own.cosmos.fact.milkyWay": "从这里看，直径约{distance}的整个银河系缩成了一小团光斑。这次旅程中的一切都发生在它里面。",
   "web.own.cosmos.fact.here": "这条线、印出过的每一个 Token，还有整个银河系，都在这一个点里。无论朝哪个方向，可见范围的边缘都距此约{distance}。",
   "web.own.galaxy.fact.here": "太阳、地球，还有整条 Token 线，都在这一个点上。它距银河系中心{distance}，在银盘里从中心到边缘一半稍多的位置。",
-  "web.privacy": "隐私说明"
+  "web.privacy": "隐私说明",
+  "web.own.story.total.contextApprox": "{period}的总量大约是"
 }

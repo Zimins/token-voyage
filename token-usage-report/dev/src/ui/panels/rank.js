@@ -177,7 +177,7 @@ export function init(app) {
       column(fromPublic ? 'public' : 'world', fromPublic ? 'rank.shares.public' : 'rank.shares.participants',
         fromPublic ? t(rank.mock ? 'rank.shares.publicMock' : 'rank.shares.publicNote', { date: fmt.date(rank.reference.asOf) }) : t('rank.shares.note'), world,
         fromPublic && rank.reference.source ? t('rank.shares.source', { source: rank.reference.source }) : null),
-      column('you', 'rank.shares.you', own.total > 0 ? t('rank.shares.youNote', { date: fmt.date(until) }) : t('rank.shares.youEmpty'), mine)));
+      column('you', 'rank.shares.you', own.total > 0 ? t('rank.shares.youNote', { date: fmt.date(until) }) : t(rank.blocker() === 'filled' ? 'rank.shares.youFilled' : 'rank.shares.youEmpty'), mine)));
   }
 
   // 보관된 숫자와 이 리포트의 숫자: 같으면 그렇다고 하고, 다르면 바꾸는 단추를 보낼 내용과 함께 보여 준다

@@ -146,5 +146,14 @@
   "story.actions.share": "Enregistrer la carte",
   "story.actions.explore": "Explorer",
   "story.actions.replay": "Revoir",
-  "story.actions.link": "Partager un lien"
+  "story.actions.link": "Partager un lien",
+  "story.total.contextApprox": "{period} : vous avez utilisé environ",
+  "story.summary.heroApprox": {
+    "one": "Environ {tokens} token · {distance}",
+    "many": "Environ {tokens} de tokens · {distance}",
+    "other": "Environ {tokens} tokens · {distance}"
+  },
+  "story.note.stats": "Une partie vient des statistiques de Claude Code et peut être inexacte.",
+  "story.here.dateAbout": "Atteinte vers le {date}.",
+  "story.note.shared": "Compté à partir des journaux de chaque ordinateur : ce chiffre peut être inexact."
 }

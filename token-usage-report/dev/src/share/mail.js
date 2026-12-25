@@ -8,11 +8,13 @@ export const MAIL_MAX = 1900; // Windows 는 2,000자 남짓에서 긴 주소를
 // 이름에 줄바꿈이나 제어 문자가 있어도 머리글이나 받는 사람을 더할 수 없게 한 줄로 만든다. 방향 표시 문자도 메일 제목에서는 글자로 보일 수 있어 뺀다.
 const oneLine = (s) => String(s ?? '').replace(/[\u0000-\u001f\u007f-\u009f\u2028\u2029]+/g, ' ').replace(/[\u200e\u200f\u202a-\u202e\u2066-\u2069]/g, '').trim();
 
-// { title, text, url, lang, t } → 'mailto:?subject=…&body=…'. text 는 한두 문장의 설명이고, 주소가 너무 길어지면 뺀다.
-export function mailLink({ title, text = '', url, lang, t }) {
-  const make = (withText) => {
+// { title, text, note, url, lang, t } → 'mailto:?subject=…&body=…'. text 는 한두 문장의 설명이고, 주소가 너무 길어지면 뺀다.
+// note 는 "부정확할 수 있다"처럼 설명을 빼더라도 남겨야 하는 한 문장이다.
+export function mailLink({ title, text = '', note = '', url, lang, t }) {
+  const make = (withText, withNote = true) => {
+    const lead = [withText ? oneLine(text) : '', withNote ? oneLine(note) : ''].filter(Boolean);
     const body = [
-      ...(withText ? [oneLine(text), ''] : []),
+      ...(lead.length ? [...lead, ''] : []),
       url, '',
       oneLine(t('share.email.make', { url: SITE_URL + makePath(lang) })),
       oneLine(t('share.email.source', { url: REPO_URL })),
@@ -20,5 +22,7 @@ export function mailLink({ title, text = '', url, lang, t }) {
     return `mailto:?subject=${encodeURIComponent(oneLine(title))}&body=${encodeURIComponent(body)}`;
   };
   const full = make(Boolean(text));
-  return full.length <= MAIL_MAX ? full : make(false);
+  if (full.length <= MAIL_MAX) return full;
+  const short = make(false);
+  return short.length <= MAIL_MAX ? short : make(false, false);
 }

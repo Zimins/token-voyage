@@ -73,8 +73,8 @@ function nextLine(app, b) {
 }
 
 // 배지 하나 → { name, value, detail, tier, next, date, note, gold } (없는 줄은 빈 문자열)
-//   approx: 오래된 기록이 지워졌을 수 있으면 얻은 날을 "늦어도 그날"로 말한다.
-export function badgeText(app, b, { approx = false } = {}) {
+//   approx: 오래된 기록이 지워졌을 수 있으면 얻은 날을 "늦어도 그날"로 말한다.  about: 통계로 채운 값이 섞인 날은 "{date}쯤".
+export function badgeText(app, b, { approx = false, about = false } = {}) {
   const { t, fmt } = app;
   return {
     name: t(`passport.badge.${b.id}.name`),
@@ -82,7 +82,7 @@ export function badgeText(app, b, { approx = false } = {}) {
     detail: detail(app, b),
     tier: !b.earned ? t('passport.tier.none') : b.tiers.length > 1 ? t('passport.tier.of', { tier: fmt.full(b.tier), total: fmt.full(b.tiers.length) }) : '',
     next: nextLine(app, b),
-    date: b.earned && b.date && b.id !== 'first' ? t(approx ? 'passport.earnedBy' : 'passport.earnedOn', { date: fmt.date(b.date) }) : '',
+    date: b.earned && b.date && b.id !== 'first' ? t(about ? 'passport.earnedAbout' : approx ? 'passport.earnedBy' : 'passport.earnedOn', { date: fmt.date(b.date) }) : '',
     note: note(app, b),
     gold: b.gold ? t('passport.gold') : '',
   };

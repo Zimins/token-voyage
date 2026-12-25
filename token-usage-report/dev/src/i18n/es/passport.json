@@ -136,5 +136,13 @@
   "passport.card.about": "Una imagen de tu viaje, lista para guardar o compartir.",
   "passport.card.alt": "Vista previa de la tarjeta de resumen. Distancia: {distance}. Tokens: {tokens}. Sello más lejano: {stage}.",
   "passport.card.pending": "La tarjeta de resumen todavía no está lista.",
-  "passport.card.noStamp": "ninguno todavía"
+  "passport.card.noStamp": "ninguno todavía",
+  "passport.history.stats": "Los días del {from} al {to} se completaron con las estadísticas de Claude Code y pueden no ser exactos; las fechas de sellos e insignias también pueden variar.",
+  "passport.cover.approx": {
+    "one": "Cerca de {n} token",
+    "many": "Cerca de {n} de tokens",
+    "other": "Cerca de {n} tokens"
+  },
+  "passport.reachedAbout": "Alcanzado hacia el {date}",
+  "passport.earnedAbout": "Conseguida hacia el {date}"
 }

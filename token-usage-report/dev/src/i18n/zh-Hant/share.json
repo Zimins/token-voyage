@@ -188,5 +188,9 @@
   "share.link.error.server": "伺服器出了問題。請稍後再試。",
   "share.link.error.storage": "這個瀏覽器無法儲存紀錄，所以沒有建立連結，否則你以後就無法刪除它。請改用 Chrome 或 Edge。",
   "share.image.title": "儲存為圖片",
-  "share.link.error.blocked": "營運者已關閉這個連結，所以無法再打開。如有疑問，請聯絡 contact@lightsoft.dev"
+  "share.link.error.blocked": "營運者已關閉這個連結，所以無法再打開。如有疑問，請聯絡 contact@lightsoft.dev",
+  "share.card.approx": "約",
+  "share.card.inaccurate": "可能不準確",
+  "share.card.stampAbout": "{date}前後",
+  "share.link.inaccurate": "這個總數包含用 Claude Code 統計資料補上的值，可能不準確。"
 }

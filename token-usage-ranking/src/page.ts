@@ -155,6 +155,7 @@ async function sharePage(meta: ShareMeta, share: Share, id: string, origin: stri
     plain: html`<h1>${meta.title}</h1>
 <p class="total">${meta.totalText}</p>
 <p class="far">${meta.distance}${meta.sentence ? ` · ${meta.sentence}` : ""}</p>
+<p class="note">${meta.noteText}</p>
 <h2>${meta.modelsText}</h2>
 <ul>
 ${meta.models.map((m) => html`<li><bdi>${m.name}</bdi><span>${m.share}</span></li>\n`)}</ul>

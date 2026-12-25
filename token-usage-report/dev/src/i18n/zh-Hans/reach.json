@@ -7,5 +7,6 @@
   "reach.fact.stageReachedBy": "{tokens}个 Token 连成的线能到这里：{distance}。你的线不晚于{date}经过了这里。",
   "reach.fact.ring": "{tokens}个 Token 连成的线会在这里结束：{distance}。",
   "reach.fact.ringEstimate": "约{tokens}个 Token 连成的线会在这里结束：{distance}。Token 数为估算值。",
-  "reach.ringKicker": "{kind} · {basis}"
+  "reach.ringKicker": "{kind} · {basis}",
+  "reach.fact.stageReachedAbout": "{tokens}个 Token 连成的线能到这里：{distance}。你的线在{date}前后经过了这里。"
 }

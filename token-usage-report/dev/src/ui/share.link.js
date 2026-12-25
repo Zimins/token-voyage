@@ -72,7 +72,8 @@ export function createLinkPart(app, client) {
   // 이메일로 보내기: 내 메일 프로그램이 받는 사람 없이 열린다. 글은 링크의 미리보기와 같다 (SHARE.md §8)
   function mail(url) {
     const { name, id } = client.link, meta = shareMeta({ name, models: client.models, lang: app.lang.code, origin: new URL(url).origin, id });
-    return mailLink({ title: meta.ogTitle, text: meta.description, url, lang: app.lang.code, t });
+    const note = app.modelAll.approximate ? t('share.link.inaccurate') : ''; // 링크 페이지의 합계에는 '약'이 붙지 않는다
+    return mailLink({ title: meta.ogTitle, text: meta.description, note, url, lang: app.lang.code, t });
   }
   async function send(url) {
     const { name } = client.link;
@@ -116,6 +117,7 @@ export function createLinkPart(app, client) {
       el('div', { class: 'share__sends' },
         el('h3', { class: 'share__heading', text: t('share.link.sends') }),
         text('share__total', t('share.link.total', { tokens: fmt.full(client.total) })),
+        app.modelAll.approximate ? text('share__hint', t('share.link.inaccurate')) : null,
         el('details', { class: 'share__models' }, el('summary', { class: 'share__summary', dataset: { key: 'models' }, text: t('share.link.models', { count: client.models.length, n: fmt.full(client.models.length) }) }), list),
         text('share__hint', t('share.link.not'))),
       fields(),
@@ -138,6 +140,7 @@ export function createLinkPart(app, client) {
       el('div', { class: 'share__link' },
         el('label', { class: 'share__heading', for: 'share-address', text: t('share.link.address') }), address,
         stale ? text('share__status share__status--warn', t('share.link.stale', { before: fmt.full(client.link.tokens), now: fmt.full(client.total) })) : null,
+        app.modelAll.approximate ? text('share__hint', t('share.link.inaccurate')) : null, // 바꾸기·저장을 누르면 이 합계가 올라간다
         stale ? button('update', t(busy ? 'share.link.making' : 'share.link.update'), () => save('update', { copies: true }), { glyph: ICON.link, primary: true, busy }) : null,
         button('copy', t('share.link.copy'), copy, { glyph: ICON.link, primary: !stale }),
         done('copied', 'copyFail'), stale ? failure('make') : null,

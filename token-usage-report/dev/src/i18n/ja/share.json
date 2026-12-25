@@ -188,5 +188,9 @@
   "share.link.error.server": "サーバーに問題が発生しました。少し待ってから、もう一度お試しください。",
   "share.link.error.storage": "このブラウザに記録を保存できなかったため、リンクは作成していません。作成しても、後で削除できなくなるためです。ChromeかEdgeでお試しください。",
   "share.image.title": "画像として保存",
-  "share.link.error.blocked": "運営者がこのリンクを閉じたため、もう一度開くことはできません。お問い合わせ：contact@lightsoft.dev"
+  "share.link.error.blocked": "運営者がこのリンクを閉じたため、もう一度開くことはできません。お問い合わせ：contact@lightsoft.dev",
+  "share.card.approx": "約",
+  "share.card.inaccurate": "不正確な可能性あり",
+  "share.card.stampAbout": "{date}ごろ",
+  "share.link.inaccurate": "この合計にはClaude Codeの統計で補った値が含まれるため、不正確な場合があります。"
 }

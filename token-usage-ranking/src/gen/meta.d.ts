@@ -42,6 +42,8 @@ export interface ShareMeta extends PageMeta {
   total: string;
   /** The total with its unit: "2,768,123,456 tokens". */
   totalText: string;
+  /** Says that the figure may be inaccurate. */
+  noteText: string;
   modelsText: string;
   models: Array<{ name: string; share: string }>;
 }

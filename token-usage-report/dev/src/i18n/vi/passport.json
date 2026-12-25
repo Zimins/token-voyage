@@ -114,5 +114,11 @@
   "passport.card.about": "Một hình ảnh về hành trình của bạn, sẵn sàng để lưu hoặc chia sẻ.",
   "passport.card.alt": "Bản xem trước thẻ tóm tắt. Khoảng cách: {distance}. Token: {tokens}. Con dấu xa nhất: {stage}.",
   "passport.card.pending": "Thẻ tóm tắt chưa sẵn sàng.",
-  "passport.card.noStamp": "chưa có"
+  "passport.card.noStamp": "chưa có",
+  "passport.history.stats": "Các ngày từ {from} đến {to} được bù bằng thống kê của Claude Code và có thể không chính xác, nên ngày đạt con dấu và huy hiệu cũng có thể lệch.",
+  "passport.cover.approx": {
+    "other": "Khoảng {n} token"
+  },
+  "passport.reachedAbout": "Đã tới vào khoảng ngày {date}",
+  "passport.earnedAbout": "Đạt được vào khoảng ngày {date}"
 }

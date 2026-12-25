@@ -189,5 +189,16 @@
   "passport.card.about": "صورة واحدة لرحلتك، جاهزة للحفظ أو المشاركة.",
   "passport.card.alt": "معاينة بطاقة الملخص. المسافة: {distance}. الرموز: {tokens}. أبعد ختم: {stage}.",
   "passport.card.pending": "بطاقة الملخص ليست جاهزة بعد.",
-  "passport.card.noStamp": "لا يوجد بعد"
+  "passport.card.noStamp": "لا يوجد بعد",
+  "passport.history.stats": "الأيام من {from} إلى {to} استُكملت من إحصاءات Claude Code وقد تكون غير دقيقة، لذلك قد تختلف أيضًا تواريخ الأختام والشارات.",
+  "passport.cover.approx": {
+    "zero": "نحو {n} رمز",
+    "one": "نحو رمز واحد",
+    "two": "نحو رمزين",
+    "few": "نحو {n} رموز",
+    "many": "نحو {n} رمزًا",
+    "other": "نحو {n} رمز"
+  },
+  "passport.reachedAbout": "بلغتها نحو {date}",
+  "passport.earnedAbout": "نلتها نحو {date}"
 }

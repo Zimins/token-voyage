@@ -82,5 +82,6 @@
   "web.own.cosmos.fact.milkyWay": "From here the whole Milky Way, about {distance} across, shrinks to a single smudge of light. Everything in this voyage happened inside it.",
   "web.own.cosmos.fact.here": "This line, every token ever printed and the whole Milky Way fit inside this one point. The edge of what can be seen is about {distance} away in every direction.",
   "web.own.galaxy.fact.here": "The Sun, the Earth and the whole line of tokens are in this one spot, {distance} from the centre of the Milky Way: a little more than halfway out in the disc.",
-  "web.privacy": "Privacy"
+  "web.privacy": "Privacy",
+  "web.own.story.total.contextApprox": "{period}: the total is about"
 }

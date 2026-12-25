@@ -136,5 +136,13 @@
   "passport.card.about": "Uma imagem da sua viagem, pronta para salvar ou compartilhar.",
   "passport.card.alt": "Prévia do cartão de resumo. Distância: {distance}. Tokens: {tokens}. Carimbo mais distante: {stage}.",
   "passport.card.pending": "O cartão de resumo ainda não está pronto.",
-  "passport.card.noStamp": "nenhum ainda"
+  "passport.card.noStamp": "nenhum ainda",
+  "passport.history.stats": "Os dias de {from} a {to} foram preenchidos com as estatísticas do Claude Code e podem não ser exatos; as datas de carimbos e insígnias também podem variar.",
+  "passport.cover.approx": {
+    "one": "Cerca de {n} token",
+    "many": "Cerca de {n} de tokens",
+    "other": "Cerca de {n} tokens"
+  },
+  "passport.reachedAbout": "Alcançado por volta de {date}",
+  "passport.earnedAbout": "Conquistada por volta de {date}"
 }

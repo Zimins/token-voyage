@@ -133,5 +133,7 @@
   "rank.withdrawn.title": "Du nimmst nicht mehr teil",
   "rank.withdrawn.text": "Der Dienst hat bestätigt, dass deine Zeilen gelöscht sind. Aus den geteilten Zahlen verschwinden sie mit der nächsten täglichen Berechnung, aus dem Wiederherstellungsverlauf der Datenbank nach höchstens 30 Tagen.",
   "rank.withdrawn.local": "Dieser Browser hat die zufällige ID und die gespeicherten Zahlen vergessen.",
-  "rank.withdrawn.mock": "Vorschaumodus: Es war nichts gesendet worden, also gab es nichts zu löschen."
+  "rank.withdrawn.mock": "Vorschaumodus: Es war nichts gesendet worden, also gab es nichts zu löschen.",
+  "rank.block.filled": "Die Nutzung der 30 Tage bis zum {date} stammt aus der Statistik von Claude Code. Sie wird nicht an die Rangliste gesendet, es gibt also nichts zu senden.",
+  "rank.shares.youFilled": "Diese 30 Tage enthalten nur Werte aus der Statistik von Claude Code, die in der Rangliste nicht zählen."
 }

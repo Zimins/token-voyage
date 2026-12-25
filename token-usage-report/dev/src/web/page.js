@@ -35,7 +35,7 @@ export function pageMail(app) {
   const { web, t } = app, url = pageUrl(app), { origin, pathname } = new URL(url), lang = app.lang.code;
   if (web.kind === 'signals') return mailLink({ title: signalsMeta({ lang, origin }).ogTitle, url, lang, t });
   const meta = shareMeta({ name: web.name, models: shareModels(app.modelAll), lang, origin, id: pathname.split('/').pop() });
-  return mailLink({ title: meta.ogTitle, text: meta.description, url, lang, t });
+  return mailLink({ title: meta.ogTitle, text: meta.description, note: meta.noteText, url, lang, t });
 }
 
 export function init(app) {

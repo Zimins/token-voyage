@@ -11,5 +11,6 @@
   "rail.stageNext": "{distance} · 下一站，还差{tokens} Token",
   "rail.stageAhead": "{distance} · 尚未到达",
   "rail.ring": "{tokens} Token · {distance}",
-  "rail.ringEstimate": "约{tokens} Token · {distance}（估算）"
+  "rail.ringEstimate": "约{tokens} Token · {distance}（估算）",
+  "rail.stageReachedAbout": "{distance} · {date}前后到达"
 }

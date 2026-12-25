@@ -134,5 +134,13 @@
   "story.actions.share": "Karte speichern",
   "story.actions.explore": "Erkunden",
   "story.actions.replay": "Noch einmal ansehen",
-  "story.actions.link": "Link teilen"
+  "story.actions.link": "Link teilen",
+  "story.total.contextApprox": "{period}: dein Verbrauch, etwa",
+  "story.summary.heroApprox": {
+    "one": "Etwa {tokens} Token · {distance}",
+    "other": "Etwa {tokens} Tokens · {distance}"
+  },
+  "story.note.stats": "Ein Teil stammt aus der Statistik von Claude Code und kann ungenau sein.",
+  "story.here.dateAbout": "Erreicht etwa am {date}.",
+  "story.note.shared": "Aus den Protokollen des jeweiligen Computers gezählt, daher möglicherweise ungenau."
 }

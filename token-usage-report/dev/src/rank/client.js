@@ -24,7 +24,7 @@
 //                 'pending'(철회했지만 아직 지워지지 않음) · 'storage'(ID 를 저장할 수 없음)
 import { safeStorage } from '../app.js';
 import { PUBLIC_SHARES, priorEstimate } from '../data/prior.js';
-import { buildSubmission, checkSubmission, describeSubmission, formatSubmission, ownShares, periodEnd, totalOf } from './payload.js';
+import { buildSubmission, checkSubmission, describeSubmission, formatSubmission, onlyFilled, ownShares, periodEnd, totalOf } from './payload.js';
 
 export const STORE_PREFIX = 'token-voyage:rank:v2:';
 const TIMEOUT_MS = 15000;
@@ -297,7 +297,7 @@ export function createRankClient(app, env = {}) {
     // 지금 보낼 수 없는 이유: 'off' · 'empty'(지난 30일 사용량 없음) · 'storage' · 'unsupported'(ID 를 만들 수 없음) · 'rejected' · null
     blocker() {
       if (!client.available) return 'off';
-      if (totalOf(preview()) === 0) return 'empty';
+      if (totalOf(preview()) === 0) return onlyFilled(app.payload) ? 'filled' : 'empty'; // 'filled': 그 30일은 통계로 채운 값뿐이라 보내지 않는다
       if (mock) return null;
       if (!storage) return 'storage'; // ID 를 남길 수 없으면 나중에 지울 수 없다
       if (!rec && typeof cryptoObj?.randomUUID !== 'function' && typeof cryptoObj?.getRandomValues !== 'function') return 'unsupported';

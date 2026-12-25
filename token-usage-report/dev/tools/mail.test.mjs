@@ -44,3 +44,19 @@ test('메일: 너무 길면 설명을 빼고 링크는 남긴다', () => {
   assert.ok(href.length <= MAIL_MAX);
   assert.ok(read(href).body.startsWith('https://example.com/s/1\r\n'));
 });
+
+test('메일: "부정확할 수 있다"는 말은 모든 언어에서 남는다 (길면 설명 쪽을 뺀다)', () => {
+  for (const lang of LANGS) {
+    const t = makeT(lang);
+    for (const name of [null, '가나다라마바사아자차카타파하거너더러머버']) {
+      for (const total of [5e6, 41_000_000_000]) {
+        const meta = shareMeta({ name, models: [{ model: 'claude-opus-5-5', tokens: total }], lang: lang.code, origin: SITE_URL, id: ID });
+        for (const note of [t('share.link.inaccurate'), meta.noteText]) {
+          const href = mailLink({ title: meta.ogTitle, text: meta.description, note, url: meta.url, lang: lang.code, t });
+          assert.ok(href.length <= MAIL_MAX, `${lang.code}: ${href.length}`);
+          assert.ok(read(href).body.split('\r\n').includes(note), `${lang.code}: 안내가 빠졌습니다`);
+        }
+      }
+    }
+  }
+});

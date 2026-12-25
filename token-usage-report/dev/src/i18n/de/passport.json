@@ -129,5 +129,12 @@
   "passport.card.about": "Ein Bild deiner Reise, fertig zum Speichern oder Teilen.",
   "passport.card.alt": "Vorschau der Übersichtskarte. Entfernung: {distance}. Tokens: {tokens}. Weitester Stempel: {stage}.",
   "passport.card.pending": "Die Übersichtskarte ist noch nicht fertig.",
-  "passport.card.noStamp": "noch keiner"
+  "passport.card.noStamp": "noch keiner",
+  "passport.history.stats": "Die Tage vom {from} bis {to} stammen aus der Statistik von Claude Code und können ungenau sein. Auch die Daten von Stempeln und Abzeichen können abweichen.",
+  "passport.cover.approx": {
+    "one": "Etwa {n} Token",
+    "other": "Etwa {n} Tokens"
+  },
+  "passport.reachedAbout": "Erreicht etwa am {date}",
+  "passport.earnedAbout": "Erhalten etwa am {date}"
 }

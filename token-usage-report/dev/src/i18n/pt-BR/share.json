@@ -255,5 +255,9 @@
   "share.link.error.server": "O servidor teve um problema. Tente de novo daqui a pouco.",
   "share.link.error.storage": "Este navegador não conseguiu salvar o registro, por isso nenhum link foi criado: depois você não conseguiria excluir. Tente no Chrome ou no Edge.",
   "share.image.title": "Salvar como imagem",
-  "share.link.error.blocked": "O operador fechou este link, então não dá para abrir de novo. Dúvidas: contact@lightsoft.dev"
+  "share.link.error.blocked": "O operador fechou este link, então não dá para abrir de novo. Dúvidas: contact@lightsoft.dev",
+  "share.card.approx": "Cerca de",
+  "share.card.inaccurate": "pode não ser exato",
+  "share.card.stampAbout": "≈ {date}",
+  "share.link.inaccurate": "Este total inclui valores preenchidos com as estatísticas do Claude Code, por isso pode não ser exato."
 }

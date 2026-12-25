@@ -83,5 +83,6 @@
   "web.own.cosmos.fact.milkyWay": "D’ici, toute la Voie lactée, qui fait environ {distance} de diamètre, se réduit à une simple tache de lumière. Tout ce que montre ce voyage s’est passé à l’intérieur.",
   "web.own.cosmos.fact.here": "La ligne, tous les tokens jamais imprimés et la Voie lactée tout entière tiennent en ce seul point. La limite de ce que l’on peut voir est à environ {distance} dans toutes les directions.",
   "web.own.galaxy.fact.here": "Le Soleil, la Terre et toute la ligne de tokens tiennent en ce seul point, à {distance} du centre de la Voie lactée : un peu plus qu’à mi-chemin du bord du disque.",
-  "web.privacy": "Confidentialité"
+  "web.privacy": "Confidentialité",
+  "web.own.story.total.contextApprox": "{period} : le total est d’environ"
 }

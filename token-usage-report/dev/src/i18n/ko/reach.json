@@ -7,5 +7,6 @@
   "reach.fact.stageReachedBy": "토큰 {tokens}개를 한 줄로 이으면 여기까지 닿습니다: {distance}. 내 줄은 늦어도 {date}에는 이곳을 지났습니다.",
   "reach.fact.ring": "토큰 {tokens}개를 한 줄로 이으면 여기서 끝납니다: {distance}.",
   "reach.fact.ringEstimate": "토큰 약 {tokens}개를 한 줄로 이으면 여기서 끝납니다: {distance}. 토큰 수는 추정치입니다.",
-  "reach.ringKicker": "{kind} · {basis}"
+  "reach.ringKicker": "{kind} · {basis}",
+  "reach.fact.stageReachedAbout": "토큰 {tokens}개를 한 줄로 이으면 여기까지 닿습니다: {distance}. 내 줄은 {date}쯤 이곳을 지났습니다."
 }

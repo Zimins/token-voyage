@@ -988,3 +988,17 @@ test('panel: 순위 정보는 app.rank 에서만 읽고, 번역 키가 두 언�
   ];
   for (const key of [...used, ...made]) assert.ok(key in en, key);
 });
+
+test('보낼 본문: Claude Code 통계로 채운 값은 30일 안에 들어도 보내지 않는다', () => {
+  const row = (i) => [{ m: 'claude-opus-4-6', i, o: 0, w: 0, r: 0, c: 0 }];
+  const payload = { year: '2026', today: '2027-01-15', days: { '2026-12-05': { 'claude-stats': row(900) }, '2026-12-10': { claude: row(7), 'claude-stats': row(100) } } };
+  assert.deepEqual(P.buildSubmission(payload).models, [{ model: 'claude-opus-4-6', tokens: 7 }]);
+});
+
+test('보낼 것이 없는 까닭: 통계로 채운 값뿐인 30일은 "사용량 없음"과 다르게 말한다', () => {
+  const row = [{ m: 'claude-opus-4-6', i: 9, o: 0, w: 0, r: 0, c: 0 }];
+  const only = { year: '2026', today: '2027-02-05', days: { '2026-12-05': { 'claude-stats': row } } };
+  assert.deepEqual([P.totalOf(P.buildSubmission(only)), P.onlyFilled(only)], [0, true]);
+  assert.equal(P.onlyFilled({ year: '2026', today: '2027-02-05', days: { '2026-11-05': { 'claude-stats': row } } }), false);
+  assert.equal(P.onlyFilled({ year: '2026', today: '2027-02-05', days: {} }), false);
+});

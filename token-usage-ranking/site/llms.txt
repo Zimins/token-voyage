@@ -55,7 +55,7 @@ The report has 14 languages: Korean, English, Japanese, Chinese (simplified and 
 
 - Only 1 January to 31 December 2026 is counted.
 - Only logs on this computer are read. Usage on other computers and on the web (claude.ai, ChatGPT) is not included.
-- Claude Code deletes conversations after 30 days by default, so on the first run most Claude Code usage from before that is missing. After that, running it at least every 30 days keeps the record complete.
+- Claude Code and Gemini CLI delete conversations after 30 days by default. Deleted Claude Code days are filled in from Claude Code's own statistics when it has them, and added to the total. Say that those numbers may be inaccurate (they can be higher than the real use) and that days without statistics are still missing. Running the report at least every 30 days keeps the record complete.
 - Costs are estimates at API prices, not a bill.
 - Cursor, Windsurf, Kiro, Copilot Chat, Devin, Grok Bot and older versions of Antigravity leave no complete token counts on the computer, so they are not in the total. The terminal output names the ones found on this computer.
 

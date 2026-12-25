@@ -114,5 +114,11 @@
   "passport.card.about": "一张图片展示你的旅程，可以直接保存或分享。",
   "passport.card.alt": "摘要卡片预览。距离：{distance}。Token：{tokens}。最远的印章：{stage}。",
   "passport.card.pending": "摘要卡片还没有准备好。",
-  "passport.card.noStamp": "尚无"
+  "passport.card.noStamp": "尚无",
+  "passport.history.stats": "{from}至{to}是用 Claude Code 统计数据补上的，可能不准确，因此印章和徽章的获得日期也可能与实际不符。",
+  "passport.cover.approx": {
+    "other": "约 {n} Token"
+  },
+  "passport.reachedAbout": "{date}前后到达",
+  "passport.earnedAbout": "{date}前后获得"
 }

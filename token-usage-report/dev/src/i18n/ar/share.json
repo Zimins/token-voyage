@@ -357,5 +357,9 @@
   "share.link.error.server": "حدثت مشكلة في الخادم. حاول مجددًا بعد قليل.",
   "share.link.error.storage": "لم يتمكن هذا المتصفح من حفظ السجل، فلم يُنشأ أي رابط، لأنك لن تستطيع حذفه لاحقًا. جرّب Chrome أو Edge.",
   "share.image.title": "حفظ كصورة",
-  "share.link.error.blocked": "أغلق المشغّل هذا الرابط، فلا يمكن فتحه مجددًا. للاستفسار: ⁦contact@lightsoft.dev⁩"
+  "share.link.error.blocked": "أغلق المشغّل هذا الرابط، فلا يمكن فتحه مجددًا. للاستفسار: ⁦contact@lightsoft.dev⁩",
+  "share.card.approx": "نحو",
+  "share.card.inaccurate": "قد يكون غير دقيق",
+  "share.card.stampAbout": "≈ {date}",
+  "share.link.inaccurate": "يتضمن هذا المجموع قيمًا استُكملت من إحصاءات Claude Code، لذلك قد يكون غير دقيق."
 }

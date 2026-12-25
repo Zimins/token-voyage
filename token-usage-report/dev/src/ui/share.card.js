@@ -5,7 +5,7 @@
 // 모델 id 는 계정 · 조직 · 프로젝트가 들어갈 수 있는 앞부분을 떼고 적는다 (publicModelName).
 import { buildStamps } from '../passport/stamps.js';
 import { rankIsGold } from '../passport/badges.js';
-import { historyIncomplete } from '../passport/stamps.text.js';
+import { historyIncomplete, dateAbout } from '../passport/stamps.text.js';
 import { LIGHT_DAY } from '../format.js';
 import { percentTexts, percentView } from '../rank/view.js';
 import { publicModels } from '../util/names.js';
@@ -106,7 +106,7 @@ export function buildCardModel(app, { size = '4:5' } = {}) {
   try { all = buildStamps(journey) ?? []; } catch { all = []; }
   const earned = all.filter((s) => s.state === 'reached'), upcoming = all.find((s) => s.state === 'next');
   const shown = [...earned.slice(-4), upcoming].filter(Boolean); // 다섯 칸까지: 전화기에서 보는 그림이라 이름이 읽힐 만큼 칸이 넓어야 한다
-  const stampDay = (iso) => { const date = oneYear ? fmt.dateShort(iso) : fmt.monthYearShort(iso.slice(0, 7)); return historyIncomplete(data) ? t('share.card.stampBy', { date }) : date; }; // 여러 해면 달까지만
+  const stampDay = (iso) => { const date = oneYear ? fmt.dateShort(iso) : fmt.monthYearShort(iso.slice(0, 7)); return dateAbout(data, iso) ? t('share.card.stampAbout', { date }) : historyIncomplete(data) ? t('share.card.stampBy', { date }) : date; }; // 여러 해면 달까지만
   // 그림 쪽(drawStamp)에는 그림에 필요한 것만 넘긴다 (출처 문장에는 도시 이름이 있다)
   const bare = (s) => ({ ...s, stage: { id: s.stage.id, group: s.stage.group, m: s.stage.m, variant: null } });
   const stamps = {
@@ -121,9 +121,10 @@ export function buildCardModel(app, { size = '4:5' } = {}) {
     locale: app.lang?.intl ?? 'en',
     kicker: t('share.card.kicker'),
     period: periodText,
-    atLeast: !empty && data.lowerBound ? t('share.card.atLeast') : '', // 지워졌거나 세지 못한 기록이 있으면 합계는 하한이다 (스토리 · 여권과 같은 말)
+    // 지워졌거나 세지 못한 기록이 있으면 합계는 하한이고, 통계로 채운 값이 있으면 "약"이다 (스토리 · 여권과 같은 말)
+    atLeast: empty ? '' : data.approximate ? t('share.card.approx') : data.lowerBound ? t('share.card.atLeast') : '',
     total: fmt.full(total),
-    totalCaption: total >= 1e6 ? t('share.card.tokensCompact', { count: fmt.count(total), compact: fmt.compactLong(total) }) : t('share.card.tokens', { count: total }),
+    totalCaption: [total >= 1e6 ? t('share.card.tokensCompact', { count: fmt.count(total), compact: fmt.compactLong(total) }) : t('share.card.tokens', { count: total }), data.approximate ? t('share.card.inaccurate') : ''].filter(Boolean).join(' · '),
     reachLabel: t('share.card.reachLabel'),
     distance: empty ? '' : fmt.distance(reach.m, { digits: 3, long: reach.m >= LIGHT_DAY }), // 광일 · 광년은 풀어 쓴다: "ld" 는 낯설다
     sentence, next: nextText,

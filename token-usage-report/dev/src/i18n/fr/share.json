@@ -255,5 +255,9 @@
   "share.link.error.server": "Le serveur a rencontré un problème. Réessayez dans un moment.",
   "share.link.error.storage": "Ce navigateur n’a pas pu enregistrer les informations du lien. Aucun lien n’a donc été créé : vous ne pourriez pas le supprimer plus tard. Essayez avec Chrome ou Edge.",
   "share.image.title": "Enregistrer en image",
-  "share.link.error.blocked": "L’exploitant a fermé ce lien : il n’est plus possible de l’ouvrir. Questions : contact@lightsoft.dev"
+  "share.link.error.blocked": "L’exploitant a fermé ce lien : il n’est plus possible de l’ouvrir. Questions : contact@lightsoft.dev",
+  "share.card.approx": "Environ",
+  "share.card.inaccurate": "peut-être inexact",
+  "share.card.stampAbout": "≈ {date}",
+  "share.link.inaccurate": "Ce total comprend des valeurs complétées avec les statistiques de Claude Code : il peut être inexact."
 }

@@ -177,5 +177,13 @@
   "data.tool.windsurf": "Windsurf",
   "data.tool.copilot-chat": "GitHub Copilot Chat",
   "data.tool.devin": "Devin",
-  "data.tool.kiro": "Kiro"
+  "data.tool.kiro": "Kiro",
+  "data.note.stats": "{from} से {to} तक का मिट चुका Claude Code इतिहास उन आँकड़ों से भरा गया है जो Claude Code रखता है (टोकन: {tokens})। यह गलत हो सकता है और आपके असली इस्तेमाल से ज़्यादा भी गिन सकता है। जो दिन आँकड़ों में नहीं हैं, वे अब भी छूटे हुए हैं।",
+  "data.note.gemini": "{date} से पहले का Gemini CLI का इस्तेमाल असली इस्तेमाल से कम दिख सकता है: Gemini CLI पहले से तय सेटिंग में 30 दिन बाद बातचीत मिटा देता है।",
+  "data.flag.stats": "गलत हो सकता है",
+  "data.source.claude-stats": "Claude Code के रखे आँकड़े (सिर्फ़ मिटे हुए दिनों के लिए)",
+  "data.bar.stats": "{name}: {value}, गलत हो सकता है",
+  "data.bar.bothStats": "{name}: {value}, महीना अभी जारी है, गलत हो सकता है",
+  "data.tag.stats": "गलत हो सकता है",
+  "data.via.stats": "आँकड़े"
 }

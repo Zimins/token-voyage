@@ -172,5 +172,13 @@
   "data.tool.windsurf": "Windsurf",
   "data.tool.copilot-chat": "GitHub Copilot Chat",
   "data.tool.devin": "Devin",
-  "data.tool.kiro": "Kiro"
+  "data.tool.kiro": "Kiro",
+  "data.note.stats": "Deleted Claude Code history from {from} to {to} was filled in from the statistics Claude Code keeps (tokens: {tokens}). It may be inaccurate, and it may count more than you really used. Days that the statistics do not have are still missing.",
+  "data.note.gemini": "Gemini CLI usage before {date} may be lower than what you really used: by default Gemini CLI deletes conversations after 30 days.",
+  "data.flag.stats": "May be inaccurate",
+  "data.source.claude-stats": "Statistics kept by Claude Code (used only for deleted days)",
+  "data.bar.stats": "{name}: {value}, may be inaccurate",
+  "data.bar.bothStats": "{name}: {value}, month in progress, may be inaccurate",
+  "data.tag.stats": "may be inaccurate",
+  "data.via.stats": "statistics"
 }

@@ -167,5 +167,13 @@
   "data.tool.windsurf": "Windsurf",
   "data.tool.copilot-chat": "GitHub Copilot Chat",
   "data.tool.devin": "Devin",
-  "data.tool.kiro": "Kiro"
+  "data.tool.kiro": "Kiro",
+  "data.note.stats": "{from}から{to}までの削除されたClaude Codeの記録は、Claude Codeが残した統計で補いました(トークン: {tokens})。不正確な場合があり、実際より多く数えている可能性があります。統計にもない日は含まれていません。",
+  "data.note.gemini": "{date}より前のGemini CLIの使用量は、実際より少ない可能性があります。Gemini CLIは初期設定で30日を過ぎた会話を削除するためです。",
+  "data.flag.stats": "不正確な可能性",
+  "data.source.claude-stats": "Claude Codeが残した統計(削除された日にのみ使用)",
+  "data.bar.stats": "{name}：{value}、不正確な可能性",
+  "data.bar.bothStats": "{name}：{value}、進行中の月、不正確な可能性",
+  "data.tag.stats": "不正確な可能性",
+  "data.via.stats": "統計"
 }

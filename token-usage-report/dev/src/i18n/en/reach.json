@@ -28,5 +28,9 @@
     "one": "A line of about {tokens} token would end here: {distance}. The token count is an estimate.",
     "other": "A line of about {tokens} tokens would end here: {distance}. The token count is an estimate."
   },
-  "reach.ringKicker": "{kind} · {basis}"
+  "reach.ringKicker": "{kind} · {basis}",
+  "reach.fact.stageReachedAbout": {
+    "one": "A line of {tokens} token reaches this far: {distance}. Your line passed it around {date}.",
+    "other": "A line of {tokens} tokens reaches this far: {distance}. Your line passed it around {date}."
+  }
 }

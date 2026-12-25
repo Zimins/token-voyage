@@ -114,5 +114,12 @@
   "story.actions.share": "カードを保存",
   "story.actions.explore": "探索",
   "story.actions.replay": "もう一度見る",
-  "story.actions.link": "リンクを共有"
+  "story.actions.link": "リンクを共有",
+  "story.total.contextApprox": "{period}に使ったのは約",
+  "story.summary.heroApprox": {
+    "other": "約{tokens}トークン・{distance}"
+  },
+  "story.note.stats": "一部はClaude Codeの統計で補った値で、不正確な場合があります。",
+  "story.here.dateAbout": "{date}ごろ到達しました。",
+  "story.note.shared": "各自のコンピューターの記録で数えた数値のため、不正確な場合があります。"
 }

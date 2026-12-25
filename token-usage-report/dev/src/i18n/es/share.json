@@ -255,5 +255,9 @@
   "share.link.error.server": "El servidor ha tenido un problema. Inténtalo de nuevo en un momento.",
   "share.link.error.storage": "Este navegador no ha podido guardar el registro, así que no se ha creado ningún enlace: después no podrías borrarlo. Prueba con Chrome o Edge.",
   "share.image.title": "Guardar como imagen",
-  "share.link.error.blocked": "El operador ha cerrado este enlace, así que no se puede volver a abrir. Consultas: contact@lightsoft.dev"
+  "share.link.error.blocked": "El operador ha cerrado este enlace, así que no se puede volver a abrir. Consultas: contact@lightsoft.dev",
+  "share.card.approx": "Cerca de",
+  "share.card.inaccurate": "puede no ser exacto",
+  "share.card.stampAbout": "≈ {date}",
+  "share.link.inaccurate": "Este total incluye valores completados con las estadísticas de Claude Code, así que puede no ser exacto."
 }

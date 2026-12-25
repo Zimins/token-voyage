@@ -11,5 +11,6 @@
   "rail.stageNext": "{distance}・次の目的地、あと{tokens}トークン",
   "rail.stageAhead": "{distance}・未到達",
   "rail.ring": "{tokens}トークン・{distance}",
-  "rail.ringEstimate": "約{tokens}トークン・{distance}（推定）"
+  "rail.ringEstimate": "約{tokens}トークン・{distance}（推定）",
+  "rail.stageReachedAbout": "{distance}・{date}ごろ到達"
 }

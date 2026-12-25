@@ -7,5 +7,6 @@
   "reach.fact.stageReachedBy": "Garis sepanjang {tokens} token mencapai sejauh ini: {distance}. Garis Anda sudah melewatinya paling lambat {date}.",
   "reach.fact.ring": "Garis sepanjang {tokens} token akan berakhir di sini: {distance}.",
   "reach.fact.ringEstimate": "Garis sepanjang sekitar {tokens} token akan berakhir di sini: {distance}. Jumlah tokennya adalah perkiraan.",
-  "reach.ringKicker": "{kind} · {basis}"
+  "reach.ringKicker": "{kind} · {basis}",
+  "reach.fact.stageReachedAbout": "Garis sepanjang {tokens} token mencapai sejauh ini: {distance}. Garis Anda melewatinya sekitar {date}."
 }

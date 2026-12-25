@@ -409,3 +409,42 @@ browserTest('화면: 표로 보기 · 달 고르기 · 화살표 키 · CSV · �
     assert.deepEqual(problems, []);
   } finally { await browser.close(); }
 });
+
+// 표시가 붙는 달(통계로 채운 달 · 지워졌을 수 있는 달)에서도 화면이 그려지는지: 달 머리의 표시를 그리다 멈춘 적이 있다.
+browserTest('화면: 채운 달과 지워졌을 수 있는 달을 골라도 그려지고, 표시의 말이 맞다', async () => {
+  const { chromium } = await import('playwright-core');
+  const { execFileSync } = await import('node:child_process');
+  const { mkdtempSync, rmSync, writeFileSync } = await import('node:fs');
+  const { tmpdir } = await import('node:os');
+  const { NO_WEBGL_ARGS, watch, ready } = await import('./browser.mjs');
+  const dir = mkdtempSync(join(tmpdir(), 'tur-data-'));
+  const open = async (context, name, payload, want) => {
+    const json = join(dir, `${name}.json`), html = join(dir, `${name}.html`);
+    writeFileSync(json, JSON.stringify(payload));
+    execFileSync(process.execPath, [join(root, 'build.mjs'), '--quiet', '--data', json, '--out', html]);
+    const page = await context.newPage(), problems = watch(page, []);
+    await page.goto(`file://${html}#mode=data&freeze=1&lang=en`);
+    await ready(page, problems);
+    const months = page.locator('.data__card--months .data-chart__col'), tags = [];
+    for (let i = (await months.count()) - 1; i >= 0; i--) {
+      await months.nth(i).click();
+      assert.equal(await page.locator('.data__month-title').count(), 1, `${name}: ${i} 번째 달`);
+      tags.push(...await page.locator('.data__month-head .data__tag').allTextContents());
+    }
+    assert.ok(tags.includes(want), `${name}: ${JSON.stringify(tags)}`);
+    assert.deepEqual(problems, [], name);
+    await page.close();
+  };
+  const browser = await chromium.launch({ channel: 'chrome', headless: true, args: NO_WEBGL_ARGS });
+  try {
+    const context = await browser.newContext({ viewport: { width: 1100, height: 900 }, locale: 'en-US' });
+    const incomplete = load('medium'), dates = Object.keys(incomplete.days).sort(), middle = dates[Math.floor(dates.length / 2)];
+    incomplete.claudeCompleteFrom = middle;
+    await open(context, 'incomplete', incomplete, 'May be undercounted');
+    const filled = load('medium');
+    for (const date of dates.filter((d) => d < middle)) filled.days[date]['claude-stats'] = [{ m: 'claude-opus-4-6', i: 1000, o: 100, w: 0, r: 0, c: 0 }];
+    filled.agentInfo = { ...filled.agentInfo, 'claude-stats': { family: 'claude', via: 'stats', costPartial: true } };
+    filled.claudeStats = { from: dates[0], to: middle, tokens: 1000 };
+    await open(context, 'filled', filled, 'May be inaccurate');
+  } finally { await browser.close(); rmSync(dir, { recursive: true, force: true }); }
+});

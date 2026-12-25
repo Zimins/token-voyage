@@ -225,5 +225,9 @@
   "share.link.error.server": "सर्वर में कोई समस्या आई। थोड़ी देर बाद दोबारा कोशिश करें।",
   "share.link.error.storage": "यह ब्राउज़र रिकॉर्ड सेव नहीं कर सका, इसलिए लिंक नहीं बनाया गया: बाद में आप उसे मिटा नहीं पाते। Chrome या Edge में कोशिश करें।",
   "share.image.title": "तस्वीर के रूप में सेव करें",
-  "share.link.error.blocked": "संचालक ने यह लिंक बंद कर दिया है, इसलिए इसे दोबारा नहीं खोला जा सकता। सवालों के लिए: contact@lightsoft.dev"
+  "share.link.error.blocked": "संचालक ने यह लिंक बंद कर दिया है, इसलिए इसे दोबारा नहीं खोला जा सकता। सवालों के लिए: contact@lightsoft.dev",
+  "share.card.approx": "लगभग",
+  "share.card.inaccurate": "गलत हो सकता है",
+  "share.card.stampAbout": "≈ {date}",
+  "share.link.inaccurate": "इस कुल में Claude Code के आँकड़ों से भरे मान शामिल हैं, इसलिए यह गलत हो सकता है।"
 }

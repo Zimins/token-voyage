@@ -32,5 +32,6 @@
     "few": "نحو {tokens} رموز · {distance} (تقدير)",
     "many": "نحو {tokens} رمزًا · {distance} (تقدير)",
     "other": "نحو {tokens} رمز · {distance} (تقدير)"
-  }
+  },
+  "rail.stageReachedAbout": "{distance} · بلغتها نحو {date}"
 }

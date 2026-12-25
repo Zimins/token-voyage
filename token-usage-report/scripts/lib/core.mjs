@@ -148,6 +148,7 @@ export function agentTotals(days) {
 const AGENT_INFO = {
   'claude-cowork': { family: 'claude', via: 'cowork' },
   'claude-paperclip': { family: 'claude', via: 'paperclip' },
+  'claude-stats': { family: 'claude', via: 'stats' },
   'multica-claude': { family: 'claude', via: 'multica' },
   'multica-codex': { family: 'codex', via: 'multica' },
   'multica-pi': { family: 'pi', via: 'multica' },

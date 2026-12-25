@@ -134,5 +134,13 @@
   "story.actions.share": "Save card",
   "story.actions.explore": "Explore",
   "story.actions.replay": "Watch again",
-  "story.actions.link": "Share a link"
+  "story.actions.link": "Share a link",
+  "story.total.contextApprox": "{period}: you used about",
+  "story.summary.heroApprox": {
+    "one": "About {tokens} token · {distance}",
+    "other": "About {tokens} tokens · {distance}"
+  },
+  "story.note.stats": "Part of this comes from Claude Code statistics and may be inaccurate.",
+  "story.here.dateAbout": "Reached around {date}.",
+  "story.note.shared": "Counted from records on their own computer, so it may be inaccurate."
 }

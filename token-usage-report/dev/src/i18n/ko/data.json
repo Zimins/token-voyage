@@ -157,5 +157,13 @@
   "data.tool.windsurf": "Windsurf",
   "data.tool.copilot-chat": "GitHub Copilot Chat",
   "data.tool.devin": "Devin",
-  "data.tool.kiro": "Kiro"
+  "data.tool.kiro": "Kiro",
+  "data.note.stats": "{from}부터 {to}까지의 지워진 Claude Code 기록은 Claude Code가 남긴 통계로 채웠습니다(토큰 {tokens}). 부정확할 수 있고, 실제보다 많게 잡혔을 수 있습니다. 통계에도 없는 날은 빠져 있습니다.",
+  "data.note.gemini": "{date} 이전의 Gemini CLI 사용량은 실제보다 적을 수 있습니다. Gemini CLI는 기본 설정에서 30일이 지난 대화 기록을 지우기 때문입니다.",
+  "data.flag.stats": "부정확할 수 있음",
+  "data.source.claude-stats": "Claude Code가 남긴 통계 (지워진 날에만 씀)",
+  "data.bar.stats": "{name}: {value}, 부정확할 수 있음",
+  "data.bar.bothStats": "{name}: {value}, 진행 중인 달, 부정확할 수 있음",
+  "data.tag.stats": "부정확할 수 있음",
+  "data.via.stats": "통계"
 }

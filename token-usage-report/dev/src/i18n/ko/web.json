@@ -79,5 +79,6 @@
   "web.own.cosmos.fact.milkyWay": "여기서는 지름 약 {distance}인 우리은하 전체가 작은 빛 얼룩 하나로 줄어듭니다. 이 여행의 모든 일은 그 안에서 일어났습니다.",
   "web.own.cosmos.fact.here": "이 줄도, 지금까지 인쇄된 모든 토큰도, 우리은하 전체도 이 한 점 안에 들어갑니다. 볼 수 있는 우주의 끝은 어느 방향으로나 약 {distance} 떨어져 있습니다.",
   "web.own.galaxy.fact.here": "태양과 지구, 그리고 지금까지 인쇄한 토큰 줄 전체가 이 한 점에 있습니다. 우리은하 중심에서 {distance} 떨어진 곳으로, 원반의 절반을 조금 넘게 나온 자리입니다.",
-  "web.privacy": "개인정보 안내"
+  "web.privacy": "개인정보 안내",
+  "web.own.story.total.contextApprox": "{period} 동안 쓴 양은 약"
 }

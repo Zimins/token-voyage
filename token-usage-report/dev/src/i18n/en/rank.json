@@ -133,5 +133,7 @@
   "rank.withdrawn.title": "You are no longer taking part",
   "rank.withdrawn.text": "The service has confirmed that your rows are deleted. They leave the shared figures with the next daily computation, and the recovery history of the database after up to 30 days.",
   "rank.withdrawn.local": "This browser has forgotten the random ID and the saved figures.",
-  "rank.withdrawn.mock": "Preview mode: nothing had been sent, so there was nothing to delete."
+  "rank.withdrawn.mock": "Preview mode: nothing had been sent, so there was nothing to delete.",
+  "rank.block.filled": "The usage in the 30 days up to {date} was filled in from Claude Code statistics. That is not sent to the ranking, so there is nothing to send.",
+  "rank.shares.youFilled": "These 30 days hold only values filled in from Claude Code statistics, which the ranking leaves out."
 }

@@ -129,5 +129,12 @@
   "passport.card.about": "One image of your voyage, ready to save or share.",
   "passport.card.alt": "Summary card preview. Distance: {distance}. Tokens: {tokens}. Furthest stamp: {stage}.",
   "passport.card.pending": "The summary card is not ready yet.",
-  "passport.card.noStamp": "none yet"
+  "passport.card.noStamp": "none yet",
+  "passport.history.stats": "Days from {from} to {to} were filled in from Claude Code statistics and may be inaccurate, so the dates of stamps and badges may be off too.",
+  "passport.cover.approx": {
+    "one": "About {n} token",
+    "other": "About {n} tokens"
+  },
+  "passport.reachedAbout": "Reached around {date}",
+  "passport.earnedAbout": "Earned around {date}"
 }

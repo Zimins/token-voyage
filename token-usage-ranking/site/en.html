@@ -115,7 +115,7 @@
 <li><b>Only 2026 is counted.</b> From 1 January to 31 December.</li>
 <li><b>Only this computer is counted.</b> Usage on other computers and on the web (claude.ai, ChatGPT) is not included.</li>
 <li><b>Some tools cannot be counted.</b> Cursor, Windsurf, Copilot Chat and a few others do not keep full token records, so they are not in the total.</li>
-<li><b>On the first run, much of the past can be missing.</b> By default Claude Code deletes conversations after 30 days, so most of what you used before that cannot be counted. After the first run, running it at least every 30 days keeps the record complete.</li>
+<li><b>On the first run, part of the past can be missing.</b> By default Claude Code deletes conversations after 30 days. If Claude Code has kept its own usage statistics (<code>stats-cache.json</code>), deleted days are filled in from them and added to the total. Those filled numbers may be inaccurate and can be higher than what you really used, and days the statistics do not have stay missing. Gemini CLI also deletes conversations after 30 days by default. After the first run, running the report at least every 30 days keeps the record complete.</li>
 <li><b>Costs are estimates.</b> They use API prices, so they differ from what a subscription costs.</li>
 <li><b>The code is open.</b> See what is counted and how on <a href="https://github.com/Zimins/token-voyage">GitHub</a>. Pull requests are welcome.</li>
 </ul>

@@ -20,5 +20,6 @@
   "rail.ringEstimate": {
     "one": "लगभग {tokens} टोकन · {distance} (अनुमान)",
     "other": "लगभग {tokens} टोकन · {distance} (अनुमान)"
-  }
+  },
+  "rail.stageReachedAbout": "{distance} · {date} के आसपास पहुँचे"
 }

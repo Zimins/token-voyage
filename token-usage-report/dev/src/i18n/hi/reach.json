@@ -28,5 +28,9 @@
     "one": "लगभग {tokens} टोकन की लाइन यहाँ खत्म होगी: {distance}। टोकन की संख्या एक अनुमान है।",
     "other": "लगभग {tokens} टोकन की लाइन यहाँ खत्म होगी: {distance}। टोकन की संख्या एक अनुमान है।"
   },
-  "reach.ringKicker": "{kind} · {basis}"
+  "reach.ringKicker": "{kind} · {basis}",
+  "reach.fact.stageReachedAbout": {
+    "one": "{tokens} टोकन की लाइन यहाँ तक पहुँचती है: {distance}। आपकी लाइन ने इसे {date} के आसपास पार किया।",
+    "other": "{tokens} टोकन की लाइन यहाँ तक पहुँचती है: {distance}। आपकी लाइन ने इसे {date} के आसपास पार किया।"
+  }
 }

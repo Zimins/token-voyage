@@ -11,7 +11,7 @@
 import { el, on, clear } from '../util/dom.js';
 import { VIEW_MIN, VIEW_MAX, frameLog } from '../journey.js';
 import { clamp } from '../util/ease.js';
-import { historyIncomplete } from '../passport/stamps.text.js';
+import { historyIncomplete, dateAbout } from '../passport/stamps.text.js';
 import { stageRelation } from './explore.scale.js';
 import { hexToRgb, THEME } from '../util/color.js';
 import { railGlow } from '../web/signals.calc.js';
@@ -98,7 +98,7 @@ export function init(app) {
     }
     tipName.textContent = stageName(ref);
     if (signals) tipSub.textContent = distance;
-    else if (ref.reached) tipSub.textContent = ref.date ? t(historyIncomplete(app.model) ? 'rail.stageReachedBy' : 'rail.stageReached', { distance, date: fmt.date(ref.date) }) : distance;
+    else if (ref.reached) tipSub.textContent = ref.date ? t(dateAbout(app.model, ref.date) ? 'rail.stageReachedAbout' : historyIncomplete(app.model) ? 'rail.stageReachedBy' : 'rail.stageReached', { distance, date: fmt.date(ref.date) }) : distance;
     else if (ref === app.journey.next) tipSub.textContent = t('rail.stageNext', { distance, count: fmt.count(Math.max(0, ref.tokens - app.journey.reach.tokens)), tokens: fmt.compact(Math.max(0, ref.tokens - app.journey.reach.tokens)) });
     else tipSub.textContent = t('rail.stageAhead', { distance });
   }

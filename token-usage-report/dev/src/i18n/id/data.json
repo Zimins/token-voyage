@@ -167,5 +167,13 @@
   "data.tool.windsurf": "Windsurf",
   "data.tool.copilot-chat": "GitHub Copilot Chat",
   "data.tool.devin": "Devin",
-  "data.tool.kiro": "Kiro"
+  "data.tool.kiro": "Kiro",
+  "data.note.stats": "Riwayat Claude Code yang terhapus dari {from} sampai {to} diisi dari statistik yang disimpan Claude Code (token: {tokens}). Angkanya mungkin tidak akurat dan bisa lebih besar dari pemakaian Anda yang sebenarnya. Hari yang tidak ada di statistik tetap tidak terhitung.",
+  "data.note.gemini": "Pemakaian Gemini CLI sebelum {date} mungkin lebih rendah daripada yang sebenarnya: secara bawaan, Gemini CLI menghapus percakapan setelah 30 hari.",
+  "data.flag.stats": "Mungkin tidak akurat",
+  "data.source.claude-stats": "Statistik yang disimpan Claude Code (hanya untuk hari yang terhapus)",
+  "data.bar.stats": "{name}: {value}, mungkin tidak akurat",
+  "data.bar.bothStats": "{name}: {value}, bulan masih berjalan, mungkin tidak akurat",
+  "data.tag.stats": "mungkin tidak akurat",
+  "data.via.stats": "statistik"
 }

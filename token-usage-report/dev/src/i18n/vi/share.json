@@ -188,5 +188,9 @@
   "share.link.error.server": "Máy chủ gặp sự cố. Hãy thử lại sau giây lát.",
   "share.link.error.storage": "Trình duyệt này không lưu được thông tin, nên chưa có liên kết nào được tạo: nếu tạo, sau này bạn sẽ không xóa được. Hãy thử Chrome hoặc Edge.",
   "share.image.title": "Lưu thành hình ảnh",
-  "share.link.error.blocked": "Người vận hành đã đóng liên kết này, nên không thể mở lại. Mọi thắc mắc: contact@lightsoft.dev"
+  "share.link.error.blocked": "Người vận hành đã đóng liên kết này, nên không thể mở lại. Mọi thắc mắc: contact@lightsoft.dev",
+  "share.card.approx": "Khoảng",
+  "share.card.inaccurate": "có thể không chính xác",
+  "share.card.stampAbout": "≈ {date}",
+  "share.link.inaccurate": "Tổng này có các giá trị bù từ thống kê của Claude Code nên có thể không chính xác."
 }

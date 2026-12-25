@@ -188,5 +188,9 @@
   "share.link.error.server": "Server mengalami masalah. Coba lagi beberapa saat lagi.",
   "share.link.error.storage": "Browser ini tidak dapat menyimpan catatannya, jadi tidak ada tautan yang dibuat: Anda tidak akan bisa menghapusnya nanti. Coba Chrome atau Edge.",
   "share.image.title": "Simpan sebagai gambar",
-  "share.link.error.blocked": "Operator menutup tautan ini, jadi tautan ini tidak bisa dibuka lagi. Pertanyaan: contact@lightsoft.dev"
+  "share.link.error.blocked": "Operator menutup tautan ini, jadi tautan ini tidak bisa dibuka lagi. Pertanyaan: contact@lightsoft.dev",
+  "share.card.approx": "Sekitar",
+  "share.card.inaccurate": "mungkin tidak akurat",
+  "share.card.stampAbout": "≈ {date}",
+  "share.link.inaccurate": "Total ini mencakup nilai yang diisi dari statistik Claude Code, jadi mungkin tidak akurat."
 }

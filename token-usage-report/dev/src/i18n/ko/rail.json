@@ -11,5 +11,6 @@
   "rail.stageNext": "{distance} · 다음 단계, {tokens} 토큰 남음",
   "rail.stageAhead": "{distance} · 아직 닿지 않음",
   "rail.ring": "{tokens} 토큰 · {distance}",
-  "rail.ringEstimate": "약 {tokens} 토큰 · {distance} (추정)"
+  "rail.ringEstimate": "약 {tokens} 토큰 · {distance} (추정)",
+  "rail.stageReachedAbout": "{distance} · {date}쯤 닿음"
 }

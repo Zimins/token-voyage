@@ -84,5 +84,9 @@
   "passport.card.about": "내 여정을 담은 이미지 한 장입니다. 저장하거나 공유할 수 있습니다.",
   "passport.card.alt": "요약 카드 미리보기. 거리: {distance}. 토큰: {tokens}. 가장 먼 스탬프: {stage}.",
   "passport.card.pending": "요약 카드는 아직 준비 중입니다.",
-  "passport.card.noStamp": "아직 없음"
+  "passport.card.noStamp": "아직 없음",
+  "passport.history.stats": "{from}부터 {to}까지는 Claude Code 통계로 채운 값이라 부정확할 수 있습니다. 그래서 스탬프와 배지를 얻은 날짜도 실제와 다를 수 있습니다.",
+  "passport.cover.approx": "약 {n} 토큰",
+  "passport.reachedAbout": "{date}쯤 도달",
+  "passport.earnedAbout": "{date}쯤 획득"
 }

@@ -20,5 +20,6 @@
   "rail.ringEstimate": {
     "one": "etwa {tokens} Token · {distance} (Schätzung)",
     "other": "etwa {tokens} Tokens · {distance} (Schätzung)"
-  }
+  },
+  "rail.stageReachedAbout": "{distance} · erreicht etwa am {date}"
 }

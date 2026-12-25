@@ -123,5 +123,7 @@
   "rank.withdrawn.title": "你已不再參與",
   "rank.withdrawn.text": "服務已確認你的資料列都已刪除。下一次每日計算時，它們會從共享統計中移除，最多 30 天後也會從資料庫的復原歷史中消失。",
   "rank.withdrawn.local": "這個瀏覽器已清除隨機 ID 和儲存的數字。",
-  "rank.withdrawn.mock": "預覽模式：沒有傳送過任何內容，所以也沒有可刪除的內容。"
+  "rank.withdrawn.mock": "預覽模式：沒有傳送過任何內容，所以也沒有可刪除的內容。",
+  "rank.block.filled": "截至{date}的30天用量是用 Claude Code 統計資料補上的。這部分不會傳送到排行榜，因此沒有可傳送的內容。",
+  "rank.shares.youFilled": "這30天只有用 Claude Code 統計資料補上的值，排行榜不計入。"
 }

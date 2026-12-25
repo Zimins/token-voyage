@@ -146,5 +146,14 @@
   "story.actions.share": "Guardar tarjeta",
   "story.actions.explore": "Explorar",
   "story.actions.replay": "Ver otra vez",
-  "story.actions.link": "Compartir enlace"
+  "story.actions.link": "Compartir enlace",
+  "story.total.contextApprox": "{period}: has usado aproximadamente",
+  "story.summary.heroApprox": {
+    "one": "Cerca de {tokens} token · {distance}",
+    "many": "Cerca de {tokens} de tokens · {distance}",
+    "other": "Cerca de {tokens} tokens · {distance}"
+  },
+  "story.note.stats": "Una parte viene de las estadísticas de Claude Code y puede no ser exacta.",
+  "story.here.dateAbout": "Alcanzada hacia el {date}.",
+  "story.note.shared": "Contado a partir de los registros de cada ordenador, así que puede no ser exacto."
 }

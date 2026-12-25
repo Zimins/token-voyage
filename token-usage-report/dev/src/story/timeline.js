@@ -40,7 +40,7 @@ import { clamp, ease as easeOf, inOutSine, smoothstep } from '../util/ease.js';
 import { THEME } from '../util/color.js';
 import { FRAME_MARGIN, VIEW_MAX, VIEW_MIN } from '../journey.js';
 import { percentTexts, percentView } from '../rank/view.js';
-import { historyIncomplete } from '../passport/stamps.text.js';
+import { historyIncomplete, dateAbout } from '../passport/stamps.text.js';
 import { publicModelName, publicModels } from '../util/names.js';
 import { pageTitle } from '../web/page.js';
 
@@ -197,16 +197,20 @@ export function buildTimeline(app) {
   // ── total: 숫자가 굴러 올라가는 동안 줄이 책상을 벗어나 끝까지 뻗는다(로그로 자란다).
   const countAt = 0.5, countLen = 2.4, grow = Math.log(total / seed);
   // 오래된 기록이 지워졌을 수 있거나 세지 못한 도구가 있으면 합계는 하한이다: "적어도"라고 말한다.
-  const totalContext = t(model.lowerBound ? 'story.total.contextAtLeast' : 'story.total.context', { period });
+  // 지워진 기록을 통계로 채웠으면 "약"이라고 말하고 그 까닭을 한 줄 덧붙인다.
+  const totalContext = t(model.approximate ? 'story.total.contextApprox' : model.lowerBound ? 'story.total.contextAtLeast' : 'story.total.context', { period });
+  // 공유받은 링크에서는 채운 값이 있었는지 알 수 없다(이름·모델·토큰만 저장한다): 늘 부정확할 수 있다고 적는다.
+  const statsNote = model.approximate ? t('story.note.stats') : app.web?.kind === 'shared' ? t('story.note.shared') : null;
   const totalLines = [
     { style: 'context', text: totalContext, at: 0.2 },
     { style: 'hero', text: fmt.full(total), at: countAt, count: { value: total, duration: countLen } },
     { style: 'note', text: total >= 10000 ? t('story.total.note', { count: fmt.count(total), compact: fmt.compactLong(total) }) : t('story.total.unit', { count: total }), at: 1.2 },
+    ...(statsNote ? [{ style: 'note', text: statsNote, at: 1.8 }] : []),
   ];
   const activeDays = model.undated ? null : t('story.total.days', { count: model.activeDays, n: fmt.full(model.activeDays) });
   add({ id: 'total', duration: lasting(4.6, totalLines), align: 'center', camera: { fromLog: DESK, toLog: WIDE, ease: 'inOutSine' }, lines: totalLines, events: activeDays ? [tag(countAt + countLen + 0.1, 'days', activeDays)] : [],
   reachTokens: (progress, local) => (app.reducedMotion || local >= countAt + countLen ? total : Math.min(total, seed * Math.exp(grow * smoothstep(countAt, countAt + countLen, local)))),
-  aria: [totalContext, fmt.full(total), t('story.total.unit', { count: total }), activeDays].filter(Boolean).join(' ') });
+  aria: [totalContext, fmt.full(total), t('story.total.unit', { count: total }), activeDays, statsNote].filter(Boolean).join(' ') });
 
   // ── zoom (주인공 장면): 책상에서 내 도달 거리까지 한 번에 물러난다. 거리가 멀수록 조금 더 오래.
   const view = journey.viewLog, margin = FRAME_MARGIN; // 고리가 화면에 알맞게 들어오는 여유 (화면이 더 좁아질 수 없는 아주 짧은 줄에서도 같다)
@@ -217,7 +221,7 @@ export function buildTimeline(app) {
     const camera = { fromLog: WIDE, toLog: view, ease: (p) => inOutSine(Math.min(1, p * land)) };
     const events = [];
     if (here) {
-      const stamp = (s, at, len) => ({ at, type: 'stamp', id: s.id, duration: len, data: { name: stageName(s), date: s.date ? (approx ? t('passport.reachedBy', { date: fmt.date(s.date) }) : fmt.date(s.date)) : '' } });
+      const stamp = (s, at, len) => ({ at, type: 'stamp', id: s.id, duration: len, data: { name: stageName(s), date: s.date ? (dateAbout(model, s.date) ? t('passport.reachedAbout', { date: fmt.date(s.date) }) : approx ? t('passport.reachedBy', { date: fmt.date(s.date) }) : fmt.date(s.date)) : '' } });
       // 지금 단계: 고리가 들어올 때 켜져 슬라이드가 끝날 때까지 이어진다.
       const last = clamp(arrival(camera, duration, here.log + margin), QUIET, duration - 2);
       events.push(stamp(here, last, duration - 0.35 - last));
@@ -258,7 +262,7 @@ export function buildTimeline(app) {
     const lines = (here ? [
       { style: 'context', text: t('story.here.context'), at: 0.2 },
       { style: 'hero', text: stageName(here), at: 0.5 },
-      { style: 'note', text: next ? (here.date ? t(approx ? 'story.here.dateBy' : 'story.here.date', { date: fmt.date(here.date) }) : '') : t('story.here.end'), at: 1.0 },
+      { style: 'note', text: next ? (here.date ? t(dateAbout(model, here.date) ? 'story.here.dateAbout' : approx ? 'story.here.dateBy' : 'story.here.date', { date: fmt.date(here.date) }) : '') : t('story.here.end'), at: 1.0 },
     ] : [
       { style: 'context', text: t('story.here.first.context'), at: 0.2 },
       { style: 'hero', text: stageName(next), at: 0.5 },
@@ -383,7 +387,7 @@ export function buildTimeline(app) {
     if (activeDays) rows.push({ name: t('story.summary.row.active'), value: t('story.records.days', { count: model.activeDays, n: fmt.full(model.activeDays) }) });
     const lines = [
       { style: 'gold', text: app.web ? pageTitle(app) : t('story.summary.title', { period }), at: 0.2 },
-      { style: 'hero', text: t(model.lowerBound ? 'story.summary.heroAtLeast' : 'story.summary.hero', { count: fmt.count(total), tokens: fmt.compact(total), distance: fmt.distance(journey.reach.m) }), at: 0.6 },
+      { style: 'hero', text: t(model.approximate ? 'story.summary.heroApprox' : model.lowerBound ? 'story.summary.heroAtLeast' : 'story.summary.hero', { count: fmt.count(total), tokens: fmt.compact(total), distance: fmt.distance(journey.reach.m) }), at: 0.6 },
       { style: 'note', text: next ? t('story.summary.next', { count: fmt.count(Math.max(0, next.tokens - total)), stage: stageName(next), tokens: fmt.compact(Math.max(0, next.tokens - total)) }) : t('story.summary.end'), at: 1.3 },
     ];
     const duration = lasting(5.6, lines), settle = duration - 1, list = { type: 'list', title: t('story.summary.list'), rows };

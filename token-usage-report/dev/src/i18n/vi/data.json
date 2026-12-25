@@ -167,5 +167,13 @@
   "data.tool.windsurf": "Windsurf",
   "data.tool.copilot-chat": "GitHub Copilot Chat",
   "data.tool.devin": "Devin",
-  "data.tool.kiro": "Kiro"
+  "data.tool.kiro": "Kiro",
+  "data.note.stats": "Lịch sử Claude Code đã bị xóa từ ngày {from} đến {to} được bù bằng số liệu thống kê mà Claude Code lưu lại (token: {tokens}). Con số này có thể không chính xác và nhiều hơn mức bạn thực sự dùng. Những ngày không có trong thống kê vẫn bị thiếu.",
+  "data.note.gemini": "Mức sử dụng Gemini CLI trước ngày {date} có thể thấp hơn thực tế: theo mặc định, Gemini CLI xóa các cuộc trò chuyện sau 30 ngày.",
+  "data.flag.stats": "Có thể không chính xác",
+  "data.source.claude-stats": "Thống kê do Claude Code lưu (chỉ dùng cho ngày đã bị xóa)",
+  "data.bar.stats": "{name}: {value}, có thể không chính xác",
+  "data.bar.bothStats": "{name}: {value}, tháng chưa kết thúc, có thể không chính xác",
+  "data.tag.stats": "có thể không chính xác",
+  "data.via.stats": "thống kê"
 }

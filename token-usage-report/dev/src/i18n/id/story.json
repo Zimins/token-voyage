@@ -114,5 +114,12 @@
   "story.actions.share": "Simpan kartu",
   "story.actions.explore": "Jelajahi",
   "story.actions.replay": "Tonton lagi",
-  "story.actions.link": "Bagikan tautan"
+  "story.actions.link": "Bagikan tautan",
+  "story.total.contextApprox": "{period}: Anda memakai sekitar",
+  "story.summary.heroApprox": {
+    "other": "Sekitar {tokens} token · {distance}"
+  },
+  "story.note.stats": "Sebagian berasal dari statistik Claude Code dan mungkin tidak akurat.",
+  "story.here.dateAbout": "Tercapai sekitar {date}.",
+  "story.note.shared": "Dihitung dari catatan di komputer masing-masing, jadi mungkin tidak akurat."
 }

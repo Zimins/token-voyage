@@ -134,5 +134,13 @@
   "story.actions.share": "कार्ड सेव करें",
   "story.actions.explore": "एक्सप्लोर करें",
   "story.actions.replay": "फिर से देखें",
-  "story.actions.link": "लिंक शेयर करें"
+  "story.actions.link": "लिंक शेयर करें",
+  "story.total.contextApprox": "{period}: आपने इस्तेमाल किए लगभग",
+  "story.summary.heroApprox": {
+    "one": "लगभग {tokens} टोकन · {distance}",
+    "other": "लगभग {tokens} टोकन · {distance}"
+  },
+  "story.note.stats": "इसका कुछ हिस्सा Claude Code के आँकड़ों से है और गलत हो सकता है।",
+  "story.here.dateAbout": "{date} के आसपास पहुँचे।",
+  "story.note.shared": "हर व्यक्ति के अपने कंप्यूटर के रिकॉर्ड से गिना गया, इसलिए गलत हो सकता है।"
 }

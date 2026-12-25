@@ -10,7 +10,7 @@ import { farText, isolate, percentText } from '../share/words.js';
 import { publicModels } from '../util/names.js';
 
 // 이 파일이 쓰는 문장. 서버는 열네 언어의 표에서 이것만 묶는다 (다른 문장을 쓰게 되면 여기에도 넣는다: tools/meta.test.mjs 가 확인한다)
-export const META_KEYS = /^(web\.|signals\.meta\.|share\.far\.|share\.card\.(models|under|unknownModel)$|story\.records\.hero$|rank\.other\.model$|shell\.title$|format\.)/;
+export const META_KEYS = /^(web\.|signals\.meta\.|share\.far\.|share\.card\.(models|under|unknownModel)$|story\.records\.hero$|story\.note\.shared$|rank\.other\.model$|shell\.title$|format\.)/;
 const MODEL_ROWS = 5;
 
 // ?l= 이 열네 언어 가운데 하나면 그것, 아니면 Accept-Language 에서 가장 가까운 것, 그것도 없으면 영어
@@ -60,6 +60,7 @@ export function shareMeta({ name, models, lang, origin, id }) {
     tokens: total, metres: reach.m, log: reach.log,
     big: amount, distance, sentence,
     total: fmt.full(total), totalText: t('story.records.hero', { count: total, tokens: fmt.full(total) }),
+    noteText: t('story.note.shared'), // 링크에는 통계로 채운 값이 있었는지가 남지 않는다: 늘 적는다
     modelsText: t('share.card.models'),
     models: publicModels(model.models, t('share.card.unknownModel')).slice(0, MODEL_ROWS)
       .map((m) => ({ name: m.name === 'other' ? t('rank.other.model') : m.name, share: percentText(t, fmt, m.tokens / total) })),

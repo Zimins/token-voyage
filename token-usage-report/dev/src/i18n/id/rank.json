@@ -127,5 +127,7 @@
   "rank.withdrawn.title": "Anda tidak lagi ikut serta",
   "rank.withdrawn.text": "Layanan telah mengonfirmasi bahwa baris Anda sudah dihapus. Baris itu hilang dari angka bersama pada perhitungan harian berikutnya, dan dari riwayat pemulihan database setelah paling lama 30 hari.",
   "rank.withdrawn.local": "Browser ini sudah melupakan ID acak dan angka yang tersimpan.",
-  "rank.withdrawn.mock": "Mode pratinjau: tidak ada yang pernah dikirim, jadi tidak ada yang perlu dihapus."
+  "rank.withdrawn.mock": "Mode pratinjau: tidak ada yang pernah dikirim, jadi tidak ada yang perlu dihapus.",
+  "rank.block.filled": "Pemakaian 30 hari sampai {date} diisi dari statistik Claude Code. Data itu tidak dikirim ke peringkat, jadi tidak ada yang dikirim.",
+  "rank.shares.youFilled": "30 hari ini hanya berisi nilai dari statistik Claude Code, yang tidak dihitung dalam peringkat."
 }

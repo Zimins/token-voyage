@@ -94,13 +94,19 @@ export function buildModel(payload, { from = null, to = null } = {}) {
   const currentStreak = run && daysBetween(run.end, today) <= 1 ? run : null;
 
   const best = (list) => list.reduce((b, x) => (!b || x.total > b.total ? x : b), null);
+  // Claude Code 통계로 채운 날이 이 기간에 있으면 합계는 "약"이다: 채운 값은 실제보다 클 수 있어서 "적어도"라고 할 수 없다.
+  const stats = payload.claudeStats;
+  const claudeStats = stats && (!from || stats.to >= from) && (!to || stats.from <= to) ? stats : null;
+  const geminiCompleteFrom = payload.geminiCompleteFrom ?? null;
   const model = {
     generatedAt: payload.generatedAt ?? null,
     today, from, to,
     claudeCompleteFrom: payload.claudeCompleteFrom ?? null,
+    claudeStats, geminiCompleteFrom,
+    approximate: Boolean(claudeStats),
     days, months, agents, models, modelNames, totals,
     // 합계가 하한인가: 지워진 기록이 있을 수 있는 달이 들어 있거나, 이 컴퓨터의 도구 가운데 세지 못한 것이 있거나, 이번에 읽지 못한 소스가 있다 (SPEC §4 coverage · sources)
-    lowerBound: months.some((m) => m.incomplete) || (Array.isArray(payload.coverage) && payload.coverage.some((c) => c?.status === 'partial' || c?.status === 'unavailable')) || (Array.isArray(payload.sources) && payload.sources.some((x) => x?.status === 'error')),
+    lowerBound: !claudeStats && (months.some((m) => m.incomplete) || Boolean(geminiCompleteFrom && days.length) || (Array.isArray(payload.coverage) && payload.coverage.some((c) => c?.status === 'partial' || c?.status === 'unavailable')) || (Array.isArray(payload.sources) && payload.sources.some((x) => x?.status === 'error'))),
     firstDate: days[0]?.date ?? null,
     lastDate: days.at(-1)?.date ?? null,
     activeDays: days.length,

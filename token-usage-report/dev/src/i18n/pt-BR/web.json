@@ -83,5 +83,6 @@
   "web.own.cosmos.fact.milkyWay": "Daqui, a Via Láctea inteira, com cerca de {distance} de diâmetro, encolhe até virar uma única mancha de luz. Tudo o que está nesta viagem aconteceu dentro dela.",
   "web.own.cosmos.fact.here": "Esta linha, todos os tokens já impressos e a Via Láctea inteira cabem neste único ponto. A borda do que se pode ver fica a cerca de {distance} em todas as direções.",
   "web.own.galaxy.fact.here": "O Sol, a Terra e toda a linha de tokens estão neste único ponto, a {distance} do centro da Via Láctea: pouco mais de meio caminho até a borda do disco.",
-  "web.privacy": "Privacidade"
+  "web.privacy": "Privacidade",
+  "web.own.story.total.contextApprox": "{period}: o total é de cerca de"
 }

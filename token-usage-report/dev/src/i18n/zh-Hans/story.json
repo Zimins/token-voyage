@@ -114,5 +114,12 @@
   "story.actions.share": "保存卡片",
   "story.actions.explore": "探索",
   "story.actions.replay": "再看一遍",
-  "story.actions.link": "分享链接"
+  "story.actions.link": "分享链接",
+  "story.total.contextApprox": "{period}，你大约用了",
+  "story.summary.heroApprox": {
+    "other": "约 {tokens} Token · {distance}"
+  },
+  "story.note.stats": "其中一部分来自 Claude Code 统计数据，可能不准确。",
+  "story.here.dateAbout": "{date}前后到达。",
+  "story.note.shared": "数字来自各人电脑上的记录，可能不准确。"
 }

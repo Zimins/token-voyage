@@ -147,7 +147,8 @@ export function coverageGroups(payload, model) {
   const info = payload?.agentInfo ?? {};
   return {
     known: Boolean(sources || coverage),
-    counted: (sources ?? []).filter((s) => s.status === 'ok' && !FEEDS_COVERAGE.includes(s.id)).map((s) => ({ id: s.id })),
+    // 통계 파일은 읽었어도 채운 날이 없으면 "센 곳"에 올리지 않는다.
+    counted: (sources ?? []).filter((s) => s.status === 'ok' && !FEEDS_COVERAGE.includes(s.id) && (s.id !== 'claude-stats' || payload?.claudeStats)).map((s) => ({ id: s.id })),
     failed: (sources ?? []).filter((s) => s.status === 'error').map((s) => ({ id: s.id })),
     skipped: (sources ?? []).filter((s) => s.status === 'skipped').map((s) => ({ id: s.id, reason: s.reason ?? null })),
     partial: (coverage ?? []).filter((c) => c.status === 'partial').map((c) => ({ id: c.id, tokens: c.tokens > 0 ? c.tokens : null, from: c.from ?? null, to: c.to ?? null })),

@@ -188,5 +188,9 @@
   "share.link.error.server": "服务器出了问题。请稍后再试。",
   "share.link.error.storage": "此浏览器无法保存记录，所以没有创建链接，否则你以后就无法删除它。请改用 Chrome 或 Edge。",
   "share.image.title": "保存为图片",
-  "share.link.error.blocked": "运营者已关闭这个链接，所以无法再打开。如有疑问，请联系 contact@lightsoft.dev"
+  "share.link.error.blocked": "运营者已关闭这个链接，所以无法再打开。如有疑问，请联系 contact@lightsoft.dev",
+  "share.card.approx": "约",
+  "share.card.inaccurate": "可能不准确",
+  "share.card.stampAbout": "{date}前后",
+  "share.link.inaccurate": "这个总数包含用 Claude Code 统计数据补上的值，可能不准确。"
 }

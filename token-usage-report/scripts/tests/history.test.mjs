@@ -119,7 +119,8 @@ test('저장하고 다시 읽는다 (임시 파일이 남지 않는다)', (t) =>
   assert.equal(loadHistory(dir), null);
   saveHistory(file, { firstRun: '2026-12-01', timeZone: 'Asia/Seoul', days: V1.days, seen: SEEN, ledgers: LEDGERS });
   assert.deepEqual(readdirSync(dir), [HISTORY_FILE]);
-  const h = loadHistory(dir);
+  const { savedAt, ...h } = loadHistory(dir);
+  assert.ok(Math.abs(Date.now() - savedAt) < 60_000, '파일을 마지막으로 쓴 시각');
   assert.deepEqual(h, { version: 2, firstRun: '2026-12-01', timeZone: 'Asia/Seoul', days: V1.days, seen: SEEN, ledgers: LEDGERS, legacy: null, file, migratedFrom: null });
   const legacy = { firstRun: '2026-12-01', lastRun: 7, excess: { '2026-11-30': 3 } };
   saveHistory(file, { firstRun: '2026-12-01', timeZone: 'UTC', days: {}, seen: h.seen, legacy });

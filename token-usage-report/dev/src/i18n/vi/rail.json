@@ -11,5 +11,6 @@
   "rail.stageNext": "{distance} · điểm tiếp theo, còn {tokens} token",
   "rail.stageAhead": "{distance} · chưa tới",
   "rail.ring": "{tokens} token · {distance}",
-  "rail.ringEstimate": "khoảng {tokens} token · {distance} (ước tính)"
+  "rail.ringEstimate": "khoảng {tokens} token · {distance} (ước tính)",
+  "rail.stageReachedAbout": "{distance} · đã tới khoảng ngày {date}"
 }

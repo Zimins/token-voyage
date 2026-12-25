@@ -159,5 +159,14 @@
   "passport.card.about": "Всё ваше путешествие на одном изображении: его можно сохранить или отправить.",
   "passport.card.alt": "Предпросмотр карточки с итогами. Расстояние: {distance}. Токены: {tokens}. Самый дальний штамп: {stage}.",
   "passport.card.pending": "Карточка с итогами ещё не готова.",
-  "passport.card.noStamp": "пока нет"
+  "passport.card.noStamp": "пока нет",
+  "passport.history.stats": "Дни с {from} по {to} восполнены по статистике Claude Code и могут быть неточными, поэтому даты штампов и значков тоже могут отличаться.",
+  "passport.cover.approx": {
+    "one": "Примерно {n} токен",
+    "few": "Примерно {n} токена",
+    "many": "Примерно {n} токенов",
+    "other": "Примерно {n} токена"
+  },
+  "passport.reachedAbout": "Пройдено примерно {date}",
+  "passport.earnedAbout": "Получено примерно {date}"
 }

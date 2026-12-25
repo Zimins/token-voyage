@@ -225,5 +225,9 @@
   "share.link.error.server": "Something went wrong on the server. Try again in a moment.",
   "share.link.error.storage": "This browser could not save the record, so no link was created: you would not be able to delete it later. Try Chrome or Edge.",
   "share.image.title": "Save as an image",
-  "share.link.error.blocked": "The operator closed this link, so it cannot be opened again. Questions: contact@lightsoft.dev"
+  "share.link.error.blocked": "The operator closed this link, so it cannot be opened again. Questions: contact@lightsoft.dev",
+  "share.card.approx": "About",
+  "share.card.inaccurate": "may be inaccurate",
+  "share.card.stampAbout": "≈ {date}",
+  "share.link.inaccurate": "This total includes values filled in from Claude Code statistics, so it may be inaccurate."
 }

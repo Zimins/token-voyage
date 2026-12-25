@@ -114,5 +114,11 @@
   "passport.card.about": "Satu gambar perjalanan Anda, siap disimpan atau dibagikan.",
   "passport.card.alt": "Pratinjau kartu ringkasan. Jarak: {distance}. Token: {tokens}. Stempel terjauh: {stage}.",
   "passport.card.pending": "Kartu ringkasan belum siap.",
-  "passport.card.noStamp": "belum ada"
+  "passport.card.noStamp": "belum ada",
+  "passport.history.stats": "Hari dari {from} sampai {to} diisi dari statistik Claude Code dan mungkin tidak akurat, jadi tanggal stempel dan lencana juga bisa meleset.",
+  "passport.cover.approx": {
+    "other": "Sekitar {n} token"
+  },
+  "passport.reachedAbout": "Tercapai sekitar {date}",
+  "passport.earnedAbout": "Diraih sekitar {date}"
 }

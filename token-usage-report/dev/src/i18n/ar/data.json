@@ -217,5 +217,13 @@
   "data.tool.windsurf": "Windsurf",
   "data.tool.copilot-chat": "GitHub Copilot Chat",
   "data.tool.devin": "Devin",
-  "data.tool.kiro": "Kiro"
+  "data.tool.kiro": "Kiro",
+  "data.note.stats": "سجل Claude Code المحذوف من {from} إلى {to} استُكمل من الإحصاءات التي يحتفظ بها Claude Code (الرموز: {tokens}). قد يكون غير دقيق وقد يعدّ أكثر مما استخدمته فعلًا. أما الأيام التي لا توجد في الإحصاءات فما زالت ناقصة.",
+  "data.note.gemini": "قد يكون استخدام Gemini CLI قبل {date} أقل من استخدامك الفعلي: يحذف Gemini CLI المحادثات افتراضيًا بعد 30 يومًا.",
+  "data.flag.stats": "قد يكون غير دقيق",
+  "data.source.claude-stats": "إحصاءات يحتفظ بها Claude Code (للأيام المحذوفة فقط)",
+  "data.bar.stats": "{name}: {value}، قد يكون غير دقيق",
+  "data.bar.bothStats": "{name}: {value}، الشهر لم ينتهِ بعد، وقد يكون غير دقيق",
+  "data.tag.stats": "قد يكون غير دقيق",
+  "data.via.stats": "الإحصاءات"
 }

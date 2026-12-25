@@ -118,7 +118,7 @@ details .scroll { margin-top: 12px; }
 <script>
 const DATA = JSON.parse(document.getElementById('data').textContent);
 const $ = (id) => document.getElementById(id);
-const NAMES = { claude: 'Claude Code', codex: 'Codex', gemini: 'Gemini CLI', grok: 'Grok Build', pi: 'Pi', kimi: 'Kimi', opencode: 'OpenCode', openclaw: 'OpenClaw', copilot: 'Copilot CLI', amp: 'Amp', droid: 'Droid', qwen: 'Qwen', goose: 'Goose', kilo: 'Kilo', hermes: 'Hermes', codebuff: 'Codebuff', cline: 'Cline', antigravity: 'Antigravity' };
+const NAMES = { claude: 'Claude Code', 'claude-stats': 'Claude Code · 통계', codex: 'Codex', gemini: 'Gemini CLI', grok: 'Grok Build', pi: 'Pi', kimi: 'Kimi', opencode: 'OpenCode', openclaw: 'OpenClaw', copilot: 'Copilot CLI', amp: 'Amp', droid: 'Droid', qwen: 'Qwen', goose: 'Goose', kilo: 'Kilo', hermes: 'Hermes', codebuff: 'Codebuff', cline: 'Cline', antigravity: 'Antigravity' };
 const METRICS = {
   all: { label: '전체 토큰', get: (x) => x.i + x.o + x.w + x.r + (x.x || 0) },
   fresh: { label: '캐시 읽기 제외', get: (x) => x.i + x.o + x.w + (x.x || 0) },
@@ -130,6 +130,7 @@ const PERIODS = { 6: '최근 6개월', 12: '최근 12개월', 0: '전체' };
 const rows = Object.entries(DATA.days).flatMap(([date, agents]) =>
   Object.entries(agents).flatMap(([agent, models]) => models.map((m) => ({ date, month: date.slice(0, 7), agent, ...m }))));
 const sumBy = (list, get) => list.reduce((n, x) => n + get(x), 0);
+const noPrice = (list) => list.length > 0 && list.every((x) => x.agent === 'claude-stats'); // 통계로 채운 값에는 가격이 없다: $0 로 보이지 않게
 const group = (list, key) => { const g = new Map(); for (const x of list) { const k = key(x); if (!g.has(k)) g.set(k, []); g.get(k).push(x); } return g; };
 
 // 색은 에이전트에 고정한다. 필터를 바꿔도 같은 에이전트는 같은 색이고, 8번째부터는 '기타'로 묶는다.
@@ -170,6 +171,9 @@ const usd = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD',
 const usd2 = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD' });
 const short = (n) => (isCost() ? (n > 0 && n < 10 ? usd2 : usd).format(n) : compact(n));
 const full = (n) => (isCost() ? usd2.format(n) : int.format(n));
+// 비용을 고른 때, 통계로 채운 값만 있는 칸은 $0 이 아니라 '—' 로 적는다.
+const unpriced = (list) => isCost() && noPrice(list);
+const shownOf = (list, format) => (unpriced(list) ? '—' : format(sumBy(list, val)));
 const pct = (n) => (n > 0 && n < 0.001 ? '0.1% 미만' : `${(n * 100).toFixed(1)}%`);
 
 const el = (tag, props = {}, ...kids) => { const e = Object.assign(document.createElement(tag), props); e.append(...kids); return e; };
@@ -292,12 +296,12 @@ function render() {
   const allTok = sumBy(cur, METRICS.all.get), byDay = group(cur, (r) => r.date);
   const top = [...byDay].map(([d, l]) => [d, sumBy(l, val)]).sort((a, b) => b[1] - a[1])[0];
   const partial = state.month === DATA.today.slice(0, 7) ? `, ${+DATA.today.slice(8)}일까지` : '';
-  const change = DATA.year && state.month === `${DATA.year}-01` ? '이 리포트의 첫 달' : !before ? '지난달 기록 없음' : now >= before * 2 ? `지난달의 ${(now / before).toFixed(1)}배${partial}` : `지난달보다 ${Math.abs((now / before - 1) * 100).toFixed(0)}% ${now >= before ? '증가' : '감소'}${partial}`;
+  const change = unpriced(cur) ? '통계로 채운 값에는 가격이 없음' : DATA.year && state.month === `${DATA.year}-01` ? '이 리포트의 첫 달' : prevKey && unpriced(of(prevKey)) ? '지난달은 가격이 없는 값뿐' : !before ? '지난달 기록 없음' : now >= before * 2 ? `지난달의 ${(now / before).toFixed(1)}배${partial}` : `지난달보다 ${Math.abs((now / before - 1) * 100).toFixed(0)}% ${now >= before ? '증가' : '감소'}${partial}`;
   const tile = (label, value, sub) => el('div', { className: 'card' }, el('div', { className: 'sub', textContent: label }), el('div', { className: 'value', textContent: value }), el('div', { className: 'sub', textContent: sub }));
   $('tiles').replaceChildren(
-    tile(metric, short(now), change),
-    isCost() ? tile('전체 토큰', compact(allTok), '캐시 읽기 포함') : tile('비용 추정', usd.format(sumBy(cur, METRICS.cost.get)), 'API 단가 환산'),
-    tile('가장 많이 쓴 날', top ? short(top[1]) : '없음', top ? dayName(top[0]) : '기록 없음'),
+    tile(metric, shownOf(cur, short), change),
+    isCost() ? tile('전체 토큰', compact(allTok), '캐시 읽기 포함') : noPrice(cur) ? tile('비용 추정', '—', '통계로 채운 값에는 가격이 없음') : tile('비용 추정', usd.format(sumBy(cur, METRICS.cost.get)), 'API 단가 환산'),
+    tile('가장 많이 쓴 날', unpriced(cur) ? '—' : top ? short(top[1]) : '없음', unpriced(cur) ? '통계로 채운 값에는 가격이 없음' : top ? dayName(top[0]) : '기록 없음'),
     tile('캐시 읽기 비중', allTok ? pct(sumBy(cur, (r) => r.r) / allTok) : '없음', '전체 토큰 기준'));
 
   const nDays = new Date(+state.month.slice(0, 4), +state.month.slice(5), 0).getDate();
@@ -316,24 +320,28 @@ function render() {
     const bar = el('div', { className: 'bar' }); bar.style.background = color(x.s); bar.style.width = `calc((100% - 150px) * ${x.v / maxV})`;
     const n = el('div', { className: 'name', textContent: x.m }); if (x.a) n.append(el('small', { textContent: name(x.a) }));
     return el('div', { className: 'model', title: full(x.v) }, n, el('div', { className: 'track' }, bar, el('span', { className: 'num', textContent: `${short(x.v)} (${pct(x.v / now)})` })));
-  }) : [el('p', { className: 'empty', textContent: '선택한 조건에 맞는 기록이 없습니다.' })]));
+  }) : [el('p', { className: 'empty', textContent: unpriced(cur) ? '이 달은 통계로 채운 값뿐이라 비용을 알 수 없습니다.' : '선택한 조건에 맞는 기록이 없습니다.' })]));
 
   // 표
   const cols = [(r) => r.i, (r) => r.o, (r) => r.w, (r) => r.r, METRICS.all.get];
   const extra = cur.some((r) => r.x); if (extra) cols.splice(4, 0, (r) => r.x || 0);
-  const line = (first, l) => [first, ...cols.map((f) => int.format(sumBy(l, f))), usd2.format(sumBy(l, METRICS.cost.get))];
+  const line = (first, l) => [first, ...cols.map((f) => int.format(sumBy(l, f))), noPrice(l) ? '—' : usd2.format(sumBy(l, METRICS.cost.get))];
   const byAgent = [...group(cur, (r) => r.agent)].sort((a, b) => sumBy(b[1], METRICS.all.get) - sumBy(a[1], METRICS.all.get));
   table($('detail'), ['에이전트', '입력', '출력', '캐시 쓰기', '캐시 읽기', ...(extra ? ['분류 안 됨'] : []), '합계', '비용 추정'],
     [...byAgent.map(([a, l]) => ({ cells: line([key(l[0].s), name(a)], l) })), { sum: true, cells: line('합계', cur) }]);
   const active = series.filter((s) => state.on.has(s));
-  const grid = (host, first, list) => table(host, [first, ...active.map(name), '합계'], list.map(([label, l]) => ({ cells: [label, ...active.map((s) => full(sumBy(l.filter((r) => r.s === s), val))), full(sumBy(l, val))] })));
+  const grid = (host, first, list) => table(host, [first, ...active.map(name), '합계'], list.map(([label, l]) => ({ cells: [label, ...active.map((s) => shownOf(l.filter((r) => r.s === s), full)), shownOf(l, full)] })));
   grid($('daily-table'), `날짜 (${metric})`, dates.filter((d) => byDay.has(d)).map((d) => [dayName(d), byDay.get(d)]));
   grid($('monthly-table'), `월 (${metric})`, [...months].reverse().map((m) => [monthName(m), of(m)]));
 }
 
 if (DATA.year) $('title').textContent = document.title = `${DATA.year}년 월별 토큰 사용량`;
 $('range').textContent = `이 컴퓨터에 남아 있는 AI 에이전트 기록 기준, ${new Date(DATA.generatedAt).toLocaleString('ko-KR', { dateStyle: 'long', timeStyle: 'short' })} 집계`;
-if (DATA.claudeCompleteFrom && Object.keys(DATA.days)[0] && allMonths[0] <= DATA.claudeCompleteFrom.slice(0, 7)) {
+if (DATA.claudeStats) {
+  $('note').hidden = false;
+  const short = (d) => dayName(d).replace(/ \(.\)/, '');
+  $('note').textContent = `${short(DATA.claudeStats.from)}부터 ${short(DATA.claudeStats.to)}까지의 지워진 Claude Code 기록은 Claude Code가 남긴 통계로 채웠습니다(토큰 ${DATA.claudeStats.tokens.toLocaleString('ko-KR')}개). 부정확할 수 있고, 실제보다 많게 잡혔을 수 있습니다. 통계에도 없는 날은 빠져 있습니다. 채운 토큰은 비용에 들어 있지 않습니다.`;
+} else if (DATA.claudeCompleteFrom && Object.keys(DATA.days)[0] && allMonths[0] <= DATA.claudeCompleteFrom.slice(0, 7)) {
   $('note').hidden = false;
   const over = DATA.year && DATA.today > `${DATA.year}-12-31`; // 그 해가 끝났다: 앞으로 실행해도 이 리포트는 채워지지 않는다
   const when = DATA.year && DATA.claudeCompleteFrom > `${DATA.year}-12-31` ? `${DATA.year}년` : `${DATA.claudeCompleteFrom.slice(0, 4)}년 ${dayName(DATA.claudeCompleteFrom).replace(/ \(.\)/, '')} 이전`;

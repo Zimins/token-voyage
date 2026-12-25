@@ -114,5 +114,11 @@
   "passport.card.about": "あなたの旅を1枚の画像にまとめました。そのまま保存や共有ができます。",
   "passport.card.alt": "サマリーカードのプレビュー。距離：{distance}。トークン：{tokens}。最も遠いスタンプ：{stage}。",
   "passport.card.pending": "サマリーカードはまだ準備できていません。",
-  "passport.card.noStamp": "まだなし"
+  "passport.card.noStamp": "まだなし",
+  "passport.history.stats": "{from}から{to}まではClaude Codeの統計で補った値のため、不正確な場合があります。スタンプやバッジを獲得した日付も実際と違うことがあります。",
+  "passport.cover.approx": {
+    "other": "約{n}トークン"
+  },
+  "passport.reachedAbout": "{date}ごろ到達",
+  "passport.earnedAbout": "{date}ごろ獲得"
 }

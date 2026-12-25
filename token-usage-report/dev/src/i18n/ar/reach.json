@@ -56,5 +56,13 @@
     "many": "لو امتد سطر من نحو {tokens} رمزًا لانتهى هنا: {distance}. عدد الرموز تقديري.",
     "other": "لو امتد سطر من نحو {tokens} رمز لانتهى هنا: {distance}. عدد الرموز تقديري."
   },
-  "reach.ringKicker": "{kind} · {basis}"
+  "reach.ringKicker": "{kind} · {basis}",
+  "reach.fact.stageReachedAbout": {
+    "zero": "سطر من {tokens} رمز يصل إلى هذا الحد: {distance}. تجاوزه سطرك نحو {date}.",
+    "one": "سطر من رمز واحد يصل إلى هذا الحد: {distance}. تجاوزه سطرك نحو {date}.",
+    "two": "سطر من رمزين يصل إلى هذا الحد: {distance}. تجاوزه سطرك نحو {date}.",
+    "few": "سطر من {tokens} رموز يصل إلى هذا الحد: {distance}. تجاوزه سطرك نحو {date}.",
+    "many": "سطر من {tokens} رمزًا يصل إلى هذا الحد: {distance}. تجاوزه سطرك نحو {date}.",
+    "other": "سطر من {tokens} رمز يصل إلى هذا الحد: {distance}. تجاوزه سطرك نحو {date}."
+  }
 }

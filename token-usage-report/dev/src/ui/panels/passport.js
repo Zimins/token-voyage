@@ -5,7 +5,7 @@ import { el, icon } from '../../util/dom.js';
 import { buildStamps, drawStamp } from '../../passport/stamps.js';
 import { evaluateBadges } from '../../passport/badges.js';
 import { drawBadge } from '../../passport/badges.art.js';
-import { stageName, stampText, tokensText, historyIncomplete } from '../../passport/stamps.text.js';
+import { stageName, stampText, tokensText, historyIncomplete, dateAbout } from '../../passport/stamps.text.js';
 import { badgeText } from '../../passport/badges.text.js';
 import { renderShareCard } from '../share.js';
 import { missionSection } from './missions.js';
@@ -98,14 +98,14 @@ export function init(app) {
           el('span', { class: 'passport__eyebrow', text: year ? t('passport.cover.eyebrow.period', { year }) : t('passport.cover.eyebrow') }), ' ',
           el('span', { class: 'passport__reach', text: fmt.distance(journey.reach.m, { long: true }) }),
         ),
-        el('p', { class: 'passport__total', text: model.lowerBound ? t('passport.cover.atLeast', { count: fmt.count(journey.reach.tokens), n: fmt.compactLong(journey.reach.tokens) }) : tokensText(app, journey.reach.tokens, true) }),
+        el('p', { class: 'passport__total', text: model.approximate ? t('passport.cover.approx', { count: fmt.count(journey.reach.tokens), n: fmt.compactLong(journey.reach.tokens) }) : model.lowerBound ? t('passport.cover.atLeast', { count: fmt.count(journey.reach.tokens), n: fmt.compactLong(journey.reach.tokens) }) : tokensText(app, journey.reach.tokens, true) }),
       );
       if (year) facts.append(el('p', { class: 'passport__period', text: t('passport.period.note', { year }) }));
       if (!(model.totals.total > 0)) facts.append(el('p', { class: 'passport__empty', text: t('passport.empty') }));
       if (current) {
         facts.append(el('p', { class: 'passport__line' },
           el('span', { class: 'passport__line-main', text: t('passport.cover.furthest', { stage: stageName(app, current.stage) }) }),
-          current.date ? el('span', { class: 'passport__line-sub', text: t(approx ? 'passport.reachedBy' : 'passport.reachedOn', { date: fmt.date(current.date) }) }) : null,
+          current.date ? el('span', { class: 'passport__line-sub', text: t(dateAbout(model, current.date) ? 'passport.reachedAbout' : approx ? 'passport.reachedBy' : 'passport.reachedOn', { date: fmt.date(current.date) }) }) : null,
         ));
       }
       if (next) {
@@ -128,7 +128,7 @@ export function init(app) {
 
       // ── 스탬프: 닿은 것(날짜) → 다음 것(남은 양) → 잠긴 것(실루엣과 거리만)
       const tile = (s) => {
-        const text = stampText(app, s, { approx });
+        const text = stampText(app, s, { approx, about: dateAbout(model, s.date) });
         const isNext = s.state === 'next';
         // 닿은 스탬프: 타일에는 날짜만 보이고, 낭독기는 통문장("…에 도달")을 읽는다.
         return el('li', { class: `passport__stamp passport__stamp--${s.state}` },
@@ -158,11 +158,13 @@ export function init(app) {
           })),
         );
       }
-      if (approx) stampSection.append(el('p', { class: 'passport__note', text: t('passport.history.note', { date: fmt.date(model.claudeCompleteFrom) }) }));
+      if (model.claudeStats) stampSection.append(el('p', { class: 'passport__note', text: t('passport.history.stats', { from: fmt.date(model.claudeStats.from), to: fmt.date(model.claudeStats.to) }) }));
+      else if (approx && model.claudeCompleteFrom && model.firstDate < model.claudeCompleteFrom) stampSection.append(el('p', { class: 'passport__note', text: t('passport.history.note', { date: fmt.date(model.claudeCompleteFrom) }) }));
+      else if (approx) stampSection.append(el('p', { class: 'passport__note', text: t('data.note.gemini', { date: fmt.date(model.geminiCompleteFrom) }) })); // Gemini CLI만 지웠을 때
 
       // ── 배지: 얻은 것 먼저(규칙 순서), 그다음 아직인 것
       const card = (b) => {
-        const text = badgeText(app, b, { approx });
+        const text = badgeText(app, b, { approx, about: dateAbout(model, b.date) });
         return el('li', { class: `passport__badge${b.earned ? ' is-earned' : ''}${b.gold ? ' passport__badge--gold' : ''}` },
           art(drawBadge, b, b.earned, 'badge'),
           el('div', { class: 'passport__badge-text' },
@@ -199,7 +201,7 @@ export function init(app) {
       if (picture) {
         picture.classList.add('passport__card-image');
         picture.setAttribute('role', 'img');
-        picture.setAttribute('aria-label', t('passport.card.alt', { distance: fmt.distance(journey.reach.m, { long: true }), tokens: [model.lowerBound ? t('share.card.atLeast') : '', fmt.compactLong(journey.reach.tokens)].filter(Boolean).join(' '), stage: current ? stageName(app, current.stage) : t('passport.card.noStamp') }));
+        picture.setAttribute('aria-label', t('passport.card.alt', { distance: fmt.distance(journey.reach.m, { long: true }), tokens: [model.approximate ? t('share.card.approx') : model.lowerBound ? t('share.card.atLeast') : '', fmt.compactLong(journey.reach.tokens)].filter(Boolean).join(' '), stage: current ? stageName(app, current.stage) : t('passport.card.noStamp') }));
         cardSection.append(picture);
       } else cardSection.append(el('p', { class: 'passport__card-blank', text: t('passport.card.pending') }));
 

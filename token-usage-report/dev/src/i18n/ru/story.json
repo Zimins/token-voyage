@@ -170,5 +170,15 @@
   "story.actions.share": "Сохранить карточку",
   "story.actions.explore": "Обзор",
   "story.actions.replay": "Смотреть ещё раз",
-  "story.actions.link": "Поделиться ссылкой"
+  "story.actions.link": "Поделиться ссылкой",
+  "story.total.contextApprox": "{period}: вы использовали примерно",
+  "story.summary.heroApprox": {
+    "one": "Примерно {tokens} токен · {distance}",
+    "few": "Примерно {tokens} токена · {distance}",
+    "many": "Примерно {tokens} токенов · {distance}",
+    "other": "Примерно {tokens} токена · {distance}"
+  },
+  "story.note.stats": "Часть данных взята из статистики Claude Code и может быть неточной.",
+  "story.here.dateAbout": "Пройдено примерно {date}",
+  "story.note.shared": "Посчитано по записям на компьютере автора, поэтому возможна неточность."
 }

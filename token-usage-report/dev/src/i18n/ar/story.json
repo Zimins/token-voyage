@@ -206,5 +206,17 @@
   "story.actions.share": "حفظ البطاقة",
   "story.actions.explore": "استكشاف",
   "story.actions.replay": "مشاهدة مجددًا",
-  "story.actions.link": "مشاركة رابط"
+  "story.actions.link": "مشاركة رابط",
+  "story.total.contextApprox": "{period}: استخدمت نحو",
+  "story.summary.heroApprox": {
+    "zero": "نحو {tokens} رمز · {distance}",
+    "one": "نحو رمز واحد · {distance}",
+    "two": "نحو رمزين · {distance}",
+    "few": "نحو {tokens} رموز · {distance}",
+    "many": "نحو {tokens} رمزًا · {distance}",
+    "other": "نحو {tokens} رمز · {distance}"
+  },
+  "story.note.stats": "جزء من ذلك مأخوذ من إحصاءات Claude Code وقد يكون غير دقيق.",
+  "story.here.dateAbout": "بلغتها نحو {date}.",
+  "story.note.shared": "محسوب من سجلات كل حاسوب على حدة، لذلك قد يكون غير دقيق."
 }

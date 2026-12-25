@@ -11,5 +11,6 @@
   "rail.stageNext": "{distance} · berikutnya, {tokens} token lagi",
   "rail.stageAhead": "{distance} · belum tercapai",
   "rail.ring": "{tokens} token · {distance}",
-  "rail.ringEstimate": "sekitar {tokens} token · {distance} (perkiraan)"
+  "rail.ringEstimate": "sekitar {tokens} token · {distance} (perkiraan)",
+  "rail.stageReachedAbout": "{distance} · tercapai sekitar {date}"
 }
