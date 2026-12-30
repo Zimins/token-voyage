@@ -34,7 +34,7 @@
 // actions: { at } — 그 슬라이드에서 at 초부터 문장 아래에 단추 줄(카드 저장 · 둘러보기 · 다시 보기)을 보인다. 화면에만 있는 DOM 이고 영상에는 없다.
 // aria: 화면 낭독기에 알릴 문장(줄 + 그림의 내용).
 // 이름(단계·고리·모델·에이전트)은 문장 안에 끼우지 않고 쌍점 뒤나 제 줄에 둔다 (SPEC A.11).
-// 모델 이름은 모두 publicModels 를 거친다: 영상으로 내보내는 그림이라 파일 경로 · 조직 · 계정 번호가 들어가면 안 된다.
+// 모델 이름은 모두 publicModels 를 거친다: 영상으로 내보내는 그림이라 파일 경로 · 조직 · 계정 번호 · 직접 지은 이름이 들어가면 안 된다.
 // 환산한 값(책·읽는 시간·몇 배)은 유효숫자 두 자리로 적는다: 환산 비율이 어림이라 더 자세히 적으면 없는 정밀도를 말하게 된다.
 import { clamp, ease as easeOf, inOutSine, smoothstep } from '../util/ease.js';
 import { THEME } from '../util/color.js';
@@ -163,9 +163,9 @@ export function buildTimeline(app) {
   const day = (iso) => (years ? fmt.date(iso) : fmt.dateShort(iso)); // 짧은 날짜: 여러 해에 걸친 기록이면 해까지 적는다
   const approx = historyIncomplete(model); // 지워진 기록이 있을 수 있으면 날짜는 "늦어도 그날"이다 (여권과 같은 기준)
   const models = publicModels(model.models, t('share.card.unknownModel'));
-  // 공유된 자료에는 이름을 올리지 않은 모델을 모은 줄('other')이 있을 수 있다: 이름 있는 모델들의 뒤에 놓는다. 그것뿐이면 말할 모델이 없다.
-  const rest = model.undated ? models.findIndex((m) => m.name === 'other') : -1;
-  if (rest !== -1) { const [other] = models.splice(rest, 1); if (models.length) models.push({ ...other, name: t('rank.other.model') }); }
+  const modelLabel = (name) => (name === 'other' ? t('rank.other.model') : name || t('share.card.unknownModel'));
+  // 알려지지 않은 이름은 맨 뒤의 한 줄('other')로 모여 있다 (publicModels). 그것뿐이면 말할 모델이 없다.
+  if (models.at(-1)?.name === 'other') { const other = models.pop(); if (models.length) models.push({ ...other, name: modelLabel(other.name) }); }
   const tag = (at, id, text, tone = 'line') => ({ at, type: 'tag', id, duration: TAG_LEN, data: { text, tone } });
 
   if (!(total > 0)) {
@@ -335,7 +335,7 @@ export function buildTimeline(app) {
   const stats = app.rank?.stats, place = percentView(stats);
   if (place) {
     const pct = percentTexts(fmt, place);
-    const rows = (stats.models ?? []).slice(0, 5).map((m, i) => ({ name: publicModelName(m.model) || t('share.card.unknownModel'), value: share(m.share), share: m.share, color: i === 0 ? THEME.violet : '#7f93ad' }));
+    const rows = (stats.models ?? []).slice(0, 5).map((m, i) => ({ name: modelLabel(publicModelName(m.model)), value: share(m.share), share: m.share, color: i === 0 ? THEME.violet : '#7f93ad' }));
     const basis = `rank.basis.${stats.basis}`;
     const lines = [
       { style: 'context', text: t('story.rank.context'), at: 0.2 },

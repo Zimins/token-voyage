@@ -75,7 +75,7 @@ The internet is used for two more things: downloading [ccusage](https://github.c
 - **Costs are estimates.** They use API prices, so they differ from what a subscription costs. Usage without a known price is left out and marked, so the real amount can be higher.
 - **Some tools cannot be counted.** Cursor keeps only part of its records, so it is not in the total. Grok Bot, Windsurf, Kiro, Copilot Chat, Devin and older versions of Antigravity leave no token counts on your computer. Usage on the web (claude.ai, ChatGPT) and on other computers is missing too.
 - **Early ranks are rough.** While few people take part, the rank is estimated from public leaderboards. It gets more accurate with more participants.
-- **Look before you share.** Pictures and videos contain no conversations or project names, but model names you made up yourself are visible. A video also shows a region guessed from your time zone.
+- **Look before you share.** Pictures and videos contain no conversations or project names, and model names that are not publicly known appear as "Other models". The Data screen and its CSV files show every model name as it is. A video also shows a region guessed from your time zone.
 
 ## Remove
 

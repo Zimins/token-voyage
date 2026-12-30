@@ -1,6 +1,6 @@
 {
   "share.title": "Share",
-  "share.about": "The image shows your token total, how far your line reaches, your top models and agents, your records and your stamps, and no name, place, time zone or project name except inside a model name you made up yourself.",
+  "share.about": "The image shows your token total, how far your line reaches, your top models and agents, your records and your stamps, and no name, place, time zone or project name. Unknown model names appear as “Other models”.",
   "share.aboutRank": "Because you joined the ranking, it also shows your percentile with its likely range.",
   "share.size.label": "Image size",
   "share.size.post": "Post",

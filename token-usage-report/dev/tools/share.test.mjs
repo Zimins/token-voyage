@@ -380,7 +380,7 @@ test('그리기: 긴 번역(+35%)과 순위가 함께 있어도 들어간다', (
 });
 
 test('그리기: 아주 긴 모델 이름 · 낯선 도구 · 아주 큰 수에도 숫자는 온전하고 이름만 줄인다', () => {
-  const names = { 'claude-opus-5-5': 'anthropic/claude-opus-5-5-20261101-extended-thinking-preview-with-a-very-long-suffix', 'gemini-3-pro-preview': 'google/gemini-3-pro-preview-experimental-0925-long-context-window-edition', 'gpt-6.3-astra': '초거대언어모델-한국어-특화-미세조정-버전-2026-12-아주-긴-이름-그리고-더-긴-꼬리표' };
+  const names = { 'claude-opus-5-5': 'anthropic/claude-opus-5-5-extended-thinking-preview-experimental-long-context-latest', 'gemini-3-pro-preview': 'google/gemini-3-pro-preview-experimental-0925-long-context-multimodal-latest', 'gpt-6.3-astra': '초거대언어모델-한국어-특화-미세조정-버전-2026-12-아주-긴-이름-그리고-더-긴-꼬리표' };
   const payload = load('medium'), days = {};
   for (const [date, agents] of Object.entries(payload.days)) {
     days[date] = {};
@@ -396,8 +396,9 @@ test('그리기: 아주 긴 모델 이름 · 낯선 도구 · 아주 큰 수에�
     assert.ok(report.clipped.length >= 1 && report.clipped.every((id) => /^list0\.name\d$/.test(id)), `${where}: 모델 이름만 줄인다 (${report.clipped.join(', ')})`);
     const drawn = texts.map((x) => x.text);
     assert.ok(drawn.includes(card.total) && drawn.includes(card.distance), `${where}: 합계와 거리는 온전히`);
-    assert.ok(drawn.some((x) => x.endsWith('…') && x.startsWith('claude-opus-5-5-2026')), `${where}: 긴 이름은 말줄임`);
+    assert.ok(drawn.some((x) => x.endsWith('…') && x.startsWith('claude-opus-5-5-ext')), `${where}: 긴 이름은 말줄임`);
     assert.ok(!drawn.some((x) => /anthropic\/|google\//.test(x)), `${where}: 이름 앞의 경로는 뗀다`);
+    assert.ok(!drawn.some((x) => x.includes('초거대')), `${where}: 직접 지은 이름은 싣지 않는다`);
     assert.ok(card.tools.rows.some((x) => x.name === 'My-own-agent-harness'), `${where}: 모르는 도구는 id 를 이름으로`);
     for (const x of texts) assert.ok(x.left >= 40 && x.right <= w - 40, `${where}: "${x.text}" 가 옆으로 나간다`);
   }
@@ -483,26 +484,32 @@ test('사생활: 모델 id 의 계정 · 조직 · 프로젝트 · 경로는 카
   const { publicModelName } = await import('../src/util/names.js');
   for (const [id, name] of [
     ['claude-opus-5-5', 'claude-opus-5-5'],
-    ['arn:aws:bedrock:us-east-1:123456789012:inference-profile/us.anthropic.claude-sonnet-4-20250514-v1:0', 'us.anthropic.claude-sonnet-4-20250514-v1:0'],
-    ['arn:aws:bedrock:us-east-1:123456789012:application-inference-profile/k3x9', 'k3x9'],
-    ['ft:gpt-4o-mini-2024-07-18:acme-corp:project-apollo:9xYz12', 'ft:gpt-4o-mini-2024-07-18'],
-    ['accounts/acme-corp/models/llama-v3p1-70b', 'llama-v3p1-70b'],
+    ['arn:aws:bedrock:us-east-1:123456789012:inference-profile/us.anthropic.claude-sonnet-4-20250514-v1:0', 'claude-sonnet-4'],
+    ['arn:aws:bedrock:us-east-1:123456789012:application-inference-profile/k3x9', 'other'],
+    ['ft:gpt-4o-mini-2024-07-18:acme-corp:project-apollo:9xYz12', 'ft:gpt-4o-mini'],
+    ['accounts/acme-corp/models/llama-v3p1-70b', 'other'], // 목록이 모르는 판 표기
+    ['accounts/acme-corp/models/llama-3.1-70b', 'llama-3.1-70b'],
     ['projects/my-secret-project/locations/us-central1/publishers/google/models/gemini-2.5-pro', 'gemini-2.5-pro'],
     ['anthropic/claude-opus-4', 'claude-opus-4'],
-    ['/Users/jane.doe/models/qwen.gguf', 'qwen.gguf'], ['C:\\Users\\jane\\models\\phi.gguf', 'phi.gguf'],
-    ['  padded  ', 'padded'], ['', ''], [undefined, ''], [null, ''], ['team/', ''],
+    ['/Users/jane.doe/models/qwen.gguf', 'other'], ['C:\\Users\\jane\\models\\phi.gguf', 'other'],
+    // 직접 지은 이름: 통째로 가리거나, 아는 이름 뒤에 붙인 말을 자른다
+    ['acme-crm-bot', 'other'], ['acme-corp-internal-crm-bot', 'other'], ['acmecorp/secret-project-x', 'other'], ['ft:acme-base:acme:payroll:1', 'other'], ['김하늘-모델', 'other'],
+    ['gpt-6-acme-payments', 'gpt-6'], ['claude-acme', 'other'],
+    // 이미 거른 이름은 그대로다 (공유 링크와 다른 사람들의 신호는 서버가 거른 이름을 받는다)
+    ['other', 'other'], ['claude-sonnet-4', 'claude-sonnet-4'], ['gpt-6.3-astra', 'gpt-6.3-astra'], ['Claude-Opus-5-5[1m]', 'claude-opus-5-5'],
+    ['  gpt-5.5  ', 'gpt-5.5'], ['', ''], [undefined, ''], [null, ''], ['team/', ''],
   ]) assert.equal(publicModelName(id), name, String(id));
 
   // 카드까지: 같은 이름이 된 것은 합치고, 이름이 없는 모델은 자리 표시 이름으로, 떼어 낸 부분은 글자에도 그림에도 없다
   const row = (m, i) => ({ m, i, o: 0, w: 0, r: 0, c: 0 });
   const payload = { today: '2026-12-22', days: {
-    '2026-12-21': { claude: [row('arn:aws:bedrock:us-east-1:123456789012:inference-profile/claude-opus-5-5', 500), row('acme-corp/claude-opus-5-5', 300), row('', 40)] },
+    '2026-12-21': { claude: [row('arn:aws:bedrock:us-east-1:123456789012:inference-profile/claude-opus-5-5', 500), row('acme-corp/claude-opus-5-5', 300), row('', 40), row('acme-crm-bot', 600), row('acme-payroll', 400)] },
     '2026-12-22': { codex: [row('ft:gpt-4o-mini-2024-07-18:acme-corp:project-apollo:9xYz12', 150), row('projects/my-secret-project/models/gemini-3-pro', 10)] } } };
   for (const [lang, locale] of LANGS) {
     const app = makeApp('tiny', { lang, locale, payload });
     const { card, texts, report } = paint(app, '9:16');
-    assert.deepEqual(card.models.rows.map((x) => [x.name, x.value]), [['claude-opus-5-5', 0.8], ['ft:gpt-4o-mini-2024-07-18', 0.15], [app.t('share.card.unknownModel'), 0.04]], lang); // 도구가 둘뿐이라 세 줄까지
-    assert.equal(card.models.count, app.t('share.card.outOf', { n: app.fmt.full(4) }), lang);
+    assert.deepEqual(card.models.rows.map((x) => [x.name, x.value]), [['claude-opus-5-5', 0.4], ['ft:gpt-4o-mini', 0.075], [app.t('share.card.unknownModel'), 0.02]], lang); // 도구가 둘뿐이라 세 줄까지
+    assert.equal(card.models.count, app.t('share.card.outOf', { n: app.fmt.full(5) }), lang); // 가린 이름 둘은 가장 많아도 맨 뒤의 한 줄이다
     const seen = [...strings(card), ...texts.map((x) => x.text)].join('\n');
     for (const word of ['123456789012', 'acme', 'apollo', '9xYz12', 'my-secret-project', 'us-east-1', 'arn:']) assert.ok(!seen.includes(word), `${lang}: "${word}" 가 카드에 있다`);
     assert.deepEqual([report.clipped, report.overflow], [[], 0], lang);

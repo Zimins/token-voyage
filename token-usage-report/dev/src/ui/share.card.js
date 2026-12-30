@@ -2,7 +2,7 @@
 // 그림은 share.draw.js 가 이 결과만 보고 그린다: 같은 app 상태(데이터 · 언어 · 단위 · 기간 · 랭킹) → 같은 내용 → 같은 픽셀.
 // 사람을 알아볼 정보는 넣지 않는다: 이름 · 사는 도시 · 시간대 · 프로젝트 이름. 나라별 단계(도시 쌍)도 쓰지 않는다(사는 나라가 드러난다):
 // 도시 쌍이 없는 사다리(app.journey.neutral)로 단계 · 다음 목적지 · 스탬프를 센다.
-// 모델 id 는 계정 · 조직 · 프로젝트가 들어갈 수 있는 앞부분을 떼고 적는다 (publicModelName).
+// 모델 id 는 계정 · 조직 · 프로젝트가 들어갈 수 있는 앞부분을 떼고, 알려지지 않은 이름은 '그 밖의 모델'로 모아 적는다 (publicModels).
 import { buildStamps } from '../passport/stamps.js';
 import { rankIsGold } from '../passport/badges.js';
 import { historyIncomplete, dateAbout } from '../passport/stamps.text.js';
@@ -65,7 +65,7 @@ export function buildCardModel(app, { size = '4:5' } = {}) {
   };
 
   // ── 모델(같은 이름은 합친다)과 도구(계열로 합친다) 순위
-  const allModels = publicModels(data?.models, t('share.card.unknownModel')), allTools = app.series.tools(data?.agents).map((x) => ({ name: x.name, tokens: x.total, color: x.color }));
+  const allModels = publicModels(data?.models, t('share.card.unknownModel')).map((m) => (m.name === 'other' ? { ...m, name: t('rank.other.model') } : m)), allTools = app.series.tools(data?.agents).map((x) => ({ name: x.name, tokens: x.total, color: x.color }));
   // 두 목록의 줄 수를 맞춘다: 짧은 쪽에 맞추되 셋까지는 긴 쪽을 따른다 (세로 카드는 다섯 줄까지)
   const rows = Math.min(tall ? 5 : 3, Math.max(Math.min(allModels.length, allTools.length), Math.min(3, Math.max(allModels.length, allTools.length))));
   const list = (title, all) => ({

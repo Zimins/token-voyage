@@ -848,7 +848,9 @@ state → { time, index, id, slide, local, progress, duration,
   that stage and leaves the name to the captions. A `tag` is the small neon chip under a sentence, a
   `ring` lights a row of the comparison list on `beyond` (`data`: name, amount, value, exceeded).
 - Every model name in the story goes through `publicModelName` / `publicModels` (`util/names.js`): file
-  paths, organisations and account numbers in a model id must not reach a video.
+  paths, organisations, account numbers and home-made model names must not reach a video. The names pass
+  the server's list of public model names (`token-usage-ranking/src/names.ts`), as in a share link; all
+  others are one row, "Other models", at the end of the list. The data panel and its CSV keep the real names.
 - The `rank` slide is added only when `app.rank?.stats` is set. The director rebuilds the
   timeline on `lang`, `period` and `rank`. `lang` and `rank` keep the current slide; `period` starts the
   story again (from its first second when playing, from the settled intro when paused).
@@ -894,8 +896,8 @@ engine.setFixedSize(null); engine.start();
   time. `shareCard(app, { size })` is the same picture, cached until data, language, unit, period or
   `app.rank.stats` change; that canvas is shared, so only draw *from* it. Both carry `canvas.card =
   { size, alt, scale, clipped, overflow }`. The 9:16 card keeps its content between y 200 and y 1736
-  (what Stories cover). The card uses `journey.neutral` (no city pair), strips accounts and
-  organisations from model ids (`publicModelName`), and leaves out record tiles that say nothing. It shows
+  (what Stories cover). The card uses `journey.neutral` (no city pair), shows only
+  public model names (`publicModels`), and leaves out record tiles that say nothing. It shows
   the last four stamps and the next one; its smallest text is 15 px of 1080 and every colour of text has a
   contrast of at least 4.5:1 (tested).
 

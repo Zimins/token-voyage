@@ -692,7 +692,7 @@ for (const fixture of ['tiny', 'huge']) {
 
 test('자막 배치: 아주 긴 모델·에이전트 이름도 두 줄 안에서 끝난다', () => {
   const days = {
-    '2026-12-21': { claude: [{ m: 'provider/some-model-family-5-5-20260101-preview-extended-thinking-long-context-window', i: 900000, o: 50000, w: 0, r: 0, c: 1 }] },
+    '2026-12-21': { claude: [{ m: 'anthropic/claude-opus-5-5-preview-extended-thinking-long-context-experimental-latest', i: 900000, o: 50000, w: 0, r: 0, c: 1 }] },
     '2026-12-22': { 'an-agent-with-a-very-long-identifier-for-testing': [{ m: 'x', i: 1200, o: 850, w: 9000, r: 31000, c: 0.06 }] },
   };
   for (const lang of ['en', 'ko', 'ar']) {
@@ -829,7 +829,7 @@ test('자막 배치: 자리를 넘겨주는 줄(swap)은 앞 줄과 같은 자�
 });
 
 test('모델 이름: 이야기에는 계정 · 조직 · 프로젝트 · 파일 경로가 나오지 않는다 (영상으로 나갈 수 있다)', () => {
-  const ids = ['/Users/jane.doe/models/secret-client/llama-4.gguf', 'ft:gpt-5-mini:acme-legal:contract-review:9abc', 'arn:aws:bedrock:us-east-1:123456789012:inference-profile/us.anthropic.claude-opus-4-8', 'projects/acme-prod-77/locations/us/publishers/google/models/gemini-3-pro', 'C:\\\\Users\\\\jane\\\\qwen3.gguf'];
+  const ids = ['/Users/jane.doe/models/secret-client/llama-4.gguf', 'ft:gpt-5-mini:acme-legal:contract-review:9abc', 'arn:aws:bedrock:us-east-1:123456789012:inference-profile/us.anthropic.claude-opus-4-8', 'projects/acme-prod-77/locations/us/publishers/google/models/gemini-3-pro', 'C:\\\\Users\\\\jane\\\\qwen3.gguf', 'acme-crm-bot'];
   const banned = ['jane', 'Users', 'secret-client', 'acme', 'contract-review', '9abc', '123456789012', 'arn:', 'projects/', '/', '\\'];
   for (const lang of ['en', 'ko']) {
     const payload = load('medium'), day = '2026-12-20';
@@ -838,12 +838,21 @@ test('모델 이름: 이야기에는 계정 · 조직 · 프로젝트 · 파일 
     app.rank = { stats: { ...MOCK_STATS, models: ids.map((model) => ({ model, share: 0.2 })) } };
     director.rebuild();
     const model = director.timeline.slides.find((s) => s.id === 'model');
-    assert.ok(model.exhibit.rows.some((r) => r.name === 'llama-4.gguf') && model.exhibit.rows.some((r) => r.name === 'ft:gpt-5-mini'), JSON.stringify(model.exhibit.rows.map((r) => r.name)));
+    assert.ok(model.exhibit.rows.some((r) => r.name === 'claude-opus-4-8') && model.exhibit.rows.some((r) => r.name === 'ft:gpt-5-mini'), JSON.stringify(model.exhibit.rows.map((r) => r.name)));
     for (const s of director.timeline.slides) {
       const seen = [s.aria, ...s.lines.map((l) => l.text), ...(s.exhibit?.rows ?? []).map((r) => r.name), ...s.events.map((e) => e.data?.label ?? e.data?.text ?? '')].join('\n');
       for (const word of banned) if (word !== '/' || s.id === 'model') assert.ok(!seen.includes(word), `${lang} ${s.id}: "${word}" ${seen}`);
     }
   }
+});
+
+test('모델 이름: 직접 지은 이름은 가장 많이 썼어도 "그 밖의 모델" 한 줄로 맨 뒤에 놓이고, 그것뿐이면 모델 장면이 없다', () => {
+  const row = (m, i) => ({ m, i, o: 0, w: 0, r: 0, c: null });
+  const slideOf = (rows, id) => { const { app, director } = make('medium', 'en', '', { ...load('medium'), days: { '2026-12-20': { claude: rows } } }); return { app, slide: director.timeline.slides.find((s) => s.id === id) }; };
+  const { app, slide } = slideOf([row('acme-crm-bot', 600), row('acme-payroll', 300), row('claude-opus-5-5', 100)], 'model');
+  assert.deepEqual(slide.exhibit.rows.map((r) => [r.name, r.share]), [['claude-opus-5-5', 0.1], [app.t('rank.other.model'), 0.9]]);
+  assert.equal(slide.lines.find((l) => l.style === 'hero').text, 'claude-opus-5-5');
+  assert.equal(slideOf([row('acme-crm-bot', 600), row('acme-payroll', 300)], 'model').slide, undefined);
 });
 
 test('디렉터: 기간을 바꾸면 이야기를 처음부터 들려준다 (멈춰 있었으면 첫 장면의 글이 다 나온 채로)', () => {

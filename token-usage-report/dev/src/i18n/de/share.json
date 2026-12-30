@@ -1,6 +1,6 @@
 {
   "share.title": "Teilen",
-  "share.about": "Das Bild zeigt deine Token-Summe, wie weit deine Linie reicht, deine Top-Modelle und Top-Agenten, deine Rekorde und deine Stempel. Es zeigt keinen Namen, keinen Ort, keine Zeitzone und keinen Projektnamen, außer in einem Modellnamen, den du selbst vergeben hast.",
+  "share.about": "Das Bild zeigt deine Token-Summe, wie weit deine Linie reicht, deine Top-Modelle und Top-Agenten, deine Rekorde und deine Stempel. Es zeigt keinen Namen, keinen Ort, keine Zeitzone und keinen Projektnamen. Modellnamen, die nicht öffentlich bekannt sind, erscheinen als „Andere Modelle“.",
   "share.aboutRank": "Weil du beim Ranking mitmachst, zeigt es auch deinen Prozentrang mit seiner wahrscheinlichen Spanne.",
   "share.size.label": "Bildgröße",
   "share.size.post": "Beitrag",
