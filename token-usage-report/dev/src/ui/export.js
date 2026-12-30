@@ -8,7 +8,7 @@
 import { append, clear, el, icon } from '../util/dom.js';
 import { VIDEO_FPS, canExportVideo, exportPlan, isAbort, isSupported, recordStory } from '../export/video.js';
 
-const SIZES = ['9:16', '16:9'];
+const SIZES = ['9:16', '16:9']; // 첫 번째가 처음 골라져 있는 모양이다: 영상은 대개 휴대폰에서 본다
 const KIND = { '9:16': 'portrait', '16:9': 'landscape' };
 const FILE = { '9:16': 'token-voyage-9x16', '16:9': 'token-voyage-16x9' };
 const ERRORS = { context: 'export.error.context', changed: 'export.error.changed', unsupported: 'export.unsupported', 'no-webgl': 'export.noWebgl' };
@@ -19,7 +19,7 @@ export function init(app) {
   if (app.web) return; // 남의 여행을 보는 화면에서는 영상을 만들지 않는다
   const { t, fmt } = app;
   const state = {
-    size: null,        // 고른 모양. 처음 열 때 화면 방향에서 정한다
+    size: null,        // 고른 모양. 처음 열 때는 세로(SIZES[0])
     phase: 'form',     // 'form' | 'working' | 'done'
     support: {},       // 모양 → isSupported() 의 답 (알아보는 중이면 없다)
     step: 'prepare', fraction: 0, frame: 0, frames: 0, realtime: false,
@@ -221,7 +221,7 @@ export function init(app) {
   app.ui.registerPanel({
     id: 'export', size: 'side', title: () => t('export.title'),
     render(body) {
-      state.size ??= (app.engine?.ok ? app.engine.size.h > app.engine.size.w : window.innerHeight > window.innerWidth) ? '9:16' : '16:9';
+      state.size ??= SIZES[0];
       view = { root: el('div', { class: 'export' }), work: null };
       body.append(view.root);
       paint();
