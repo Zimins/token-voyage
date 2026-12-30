@@ -147,8 +147,10 @@ const FAKE_CARD = `return { card: (app, { size }) => {
 // ── ui: 서랍을 눌러 가며 만든다
 async function viaUi(page, size, name, { shots = true } = {}) {
   const kind = KIND[size];
-  if (!(await page.$('.panel[data-panel="export"]'))) await page.click('.shell__tool[data-panel="export"]');
+  const fresh = !(await page.$('.panel[data-panel="export"]'));
+  if (fresh) await page.click('.shell__tool[data-panel="export"]');
   await page.waitForSelector(`.export [data-key="size-${kind}"]`);
+  if (fresh) check(`${name}: portrait is chosen when the drawer first opens`, await page.$eval('.export [data-key="size-portrait"]', (n) => n.checked));
   await page.click(`.export__size:has([data-key="size-${kind}"])`);
   await page.waitForTimeout(400); // 어느 길로 내보낼지 알아본 답이 온 뒤의 화면
   if (shots) await shot(page, `${name}-1-form`);

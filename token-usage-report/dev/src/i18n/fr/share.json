@@ -1,6 +1,6 @@
 {
   "share.title": "Partager",
-  "share.about": "L’image montre votre total de tokens, jusqu’où va votre ligne, vos principaux modèles et agents, vos records et vos tampons. Elle ne montre aucun nom, lieu, fuseau horaire ou nom de projet, sauf à l’intérieur d’un nom de modèle que vous avez inventé vous-même.",
+  "share.about": "L’image montre votre total de tokens, jusqu’où va votre ligne, vos principaux modèles et agents, vos records et vos tampons. Elle ne montre aucun nom, lieu, fuseau horaire ou nom de projet. Les noms de modèles qui ne sont pas connus publiquement apparaissent sous « Autres modèles ».",
   "share.aboutRank": "Comme vous participez au classement, elle montre aussi votre percentile avec sa fourchette probable.",
   "share.size.label": "Taille de l’image",
   "share.size.post": "Publication",

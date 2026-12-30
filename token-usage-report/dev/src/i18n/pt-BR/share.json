@@ -1,6 +1,6 @@
 {
   "share.title": "Compartilhar",
-  "share.about": "A imagem mostra seu total de tokens, até onde sua linha chega, seus modelos e agentes mais usados, seus recordes e seus carimbos. Ela não mostra nome, lugar, fuso horário nem nome de projeto, a não ser dentro de um nome de modelo que você mesmo tenha inventado.",
+  "share.about": "A imagem mostra seu total de tokens, até onde sua linha chega, seus modelos e agentes mais usados, seus recordes e seus carimbos. Ela não mostra nome, lugar, fuso horário nem nome de projeto. Nomes de modelo que não são conhecidos publicamente aparecem como “Outros modelos”.",
   "share.aboutRank": "Como você entrou no ranking, ela também mostra seu percentil com o intervalo provável.",
   "share.size.label": "Tamanho da imagem",
   "share.size.post": "Post",

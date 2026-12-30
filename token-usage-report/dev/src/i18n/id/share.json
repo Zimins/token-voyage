@@ -1,6 +1,6 @@
 {
   "share.title": "Bagikan",
-  "share.about": "Gambar ini menampilkan total token Anda, sejauh mana garis Anda mencapai, model dan agen teratas Anda, rekor Anda, dan stempel Anda. Tidak ada nama orang, tempat, zona waktu, atau nama proyek, kecuali jika ada di dalam nama model yang Anda buat sendiri.",
+  "share.about": "Gambar ini menampilkan total token Anda, sejauh mana garis Anda mencapai, model dan agen teratas Anda, rekor Anda, dan stempel Anda. Tidak ada nama orang, tempat, zona waktu, atau nama proyek. Nama model yang tidak dikenal umum ditampilkan sebagai “Model lain”.",
   "share.aboutRank": "Karena Anda ikut dalam pemeringkatan, gambar ini juga menampilkan persentil Anda beserta kisaran kemungkinannya.",
   "share.size.label": "Ukuran gambar",
   "share.size.post": "Postingan",

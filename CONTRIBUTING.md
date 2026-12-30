@@ -25,7 +25,7 @@ The server runs locally without a Cloudflare account.
 
 - **A translation.** The strings are in `token-usage-report/dev/src/i18n/<language>/`. Most of the 14 languages have not been read by a native speaker yet, so every correction helps.
 - **An agent.** Most agents come from [ccusage](https://github.com/ccusage/ccusage). Others are read by one file each in `token-usage-report/scripts/sources/`.
-- **A model name.** The server knows public model names from `token-usage-ranking/src/names.ts`; unknown ones become `other`.
+- **A model name.** The server knows public model names from `token-usage-ranking/src/names.ts`; unknown ones become `other`. The videos and pictures of the report use the same list.
 - **A landmark.** Distances are in `dev/src/data/ladder.js`. Every number needs a source in `dev/SOURCES.md`.
 
 ## Join the crew

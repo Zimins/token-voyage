@@ -1,6 +1,6 @@
 {
   "share.title": "Chia sẻ",
-  "share.about": "Hình ảnh cho thấy tổng số token của bạn, dòng chữ của bạn vươn xa tới đâu, các mô hình và agent hàng đầu, kỷ lục và con dấu của bạn. Hình không có tên người, địa điểm, múi giờ hay tên dự án nào, trừ khi nằm trong tên mô hình do chính bạn đặt.",
+  "share.about": "Hình ảnh cho thấy tổng số token của bạn, dòng chữ của bạn vươn xa tới đâu, các mô hình và agent hàng đầu, kỷ lục và con dấu của bạn. Hình không có tên người, địa điểm, múi giờ hay tên dự án nào. Tên mô hình không được biết đến rộng rãi sẽ hiện là “Mô hình khác”.",
   "share.aboutRank": "Vì bạn đã tham gia xếp hạng, hình cũng cho thấy phân vị của bạn cùng khoảng giá trị có nhiều khả năng nhất.",
   "share.size.label": "Kích thước hình",
   "share.size.post": "Bài đăng",
